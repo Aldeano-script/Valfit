@@ -1,28 +1,52 @@
 # Valfit
 
-App web de entrenamiento y nutrición en español, pensada para iPhone.
+App web de entrenamiento y nutrición en español para iPhone, Android y computadora.
 
-- Evaluación inicial con objetivo, nivel, equipo disponible, molestias y dieta
-- 78 ejercicios con un modelo humano 3D, hombre o mujer, visto de lado, de frente y de espalda
-- Prioridad por músculo: lo que quieres desarrollar, lo rezagado y lo que ya destaca
-- Botón para cambiar cualquier ejercicio por uno similar, solo hoy o en todo el plan
-- Coach que responde y propone cambios de ejercicios y comidas
-- Series, repeticiones y peso sugerido según tus registros
-- Menú diario, registro de alimentos y lista de compras
-- Puntuación semanal del 1 al 10, gráficas y puntos a mejorar
+## Entrenamiento
 
-## Instalar en iPhone
+- Evaluación inicial con objetivo, experiencia, si entrenas ahora, qué trabajaste en los últimos días, equipo, molestias, sueño, estrés y preferencias
+- Método elegido según esas respuestas, entre 16 comparados con estudios (Heavy Duty, volumen moderado, 5/3/1, pirámides, ondulante y más)
+- 102 ejercicios con un modelo humano 3D visto de lado, de frente y de espalda, más los que agregues tú
+- Inicio y término por ejercicio, cronómetro de descanso y alarma en plancha y cardio
+- Peso y repeticiones editables: la app ajusta las series que faltan y la siguiente sesión
+- Color por día: rojo al máximo, naranja a ritmo normal y verde claro relajado
+- Gimnasios: equipo, pesos y rutinas de cada lugar, con cambio desde Entrenar
+- Comentarios al terminar cada sesión, que modifican las siguientes
+- Resumen al cerrar cada semana, con puntos a favor, en contra y cómo mejorarlos
 
-Abre la app en Safari, toca Compartir y luego "Agregar a inicio".
+## Coach
+
+Cambia el entrenamiento de hoy o de la semana según tus molestias, tu cansancio o lo que ya entrenaste, con opción de deshacer. Cita los estudios en los que se apoya. Dentro de Claude usa la cuenta de quien lo abre. Fuera de Claude funciona con reglas propias, o con IA si la persona guarda su clave de la API de Anthropic en Perfil.
+
+## Nutrición
+
+- 453 alimentos y platillos, y 94 recetas
+- Registro de desayuno, comida, cena y colación escrito como lo dirías, con macros estimados
+- Análisis de foto con IA. En estudios el error ronda 36 %, así que los gramos se pueden corregir
 
 ## Datos
 
-Todo se guarda solo en el dispositivo de cada persona. No hay servidor ni cuentas. En Perfil puedes guardar y restaurar una copia.
+Todo se guarda en el dispositivo de cada persona, o en su espacio privado de Claude si la abre ahí. Una actualización no borra registros:
+
+- Antes de convertir datos al formato nuevo se guarda una copia intacta (`valfit-copia1`, o `copia-v1` en Claude)
+- Cada día se guarda una copia del estado anterior (`valfit-copia`)
+- Los ejercicios que se retiren conservan su historial
+
+En Perfil puedes guardar una copia y restaurarla en otro dispositivo. La clave de la API nunca se incluye en las copias.
+
+Si cambias el formato de los datos, sube `VER` en `plan.js` y agrega el paso en `migrate`, sin borrar campos.
+
+## Instalar
+
+- iPhone: abre la app en Safari, toca Compartir y luego "Agregar a inicio".
+- Android: abre la app en Chrome y elige "Instalar app" en el menú.
 
 ## Aviso
 
 Valfit da orientación general y no sustituye a un médico, nutriólogo o entrenador. Las fuentes están en la sección Aprende.
 
-Los cuerpos 3D derivan de recursos de [MakeHuman](https://static.makehumancommunity.org) que su comunidad publica bajo CC0, modificados para esta app.
+## Créditos
 
-Animaciones con [three.js](https://threejs.org) (licencia MIT, ver `LICENSE-three.txt`).
+- Los cuerpos 3D derivan de recursos de [MakeHuman](https://static.makehumancommunity.org) que su comunidad publica bajo CC0, modificados para esta app.
+- Animaciones con [three.js](https://threejs.org) (licencia MIT, ver `LICENSE-three.txt`).
+- Valores nutricionales de USDA SR Legacy, tomados de tempo-food-db, de TempoLife ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)), con nombres, porciones y platillos adaptados para esta app.
