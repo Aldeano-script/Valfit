@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde">#04483b</color>
+    <color name="fondo">#ffffff</color>
+    <style name="Valfit" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/verde</item>
+        <item name="android:colorAccent">#0a8f62</item>
+        <item name="android:windowBackground">@color/verde</item>
+        <item name="android:statusBarColor">@color/verde</item>
+        <item name="android:navigationBarColor">@color/verde</item>
+    </style>
+</resources>

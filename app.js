@@ -255,7 +255,7 @@ const A={
  open:d=>{if(d.s=='coach'){Coach.init();push({s:'coach'});requestAnimationFrame(()=>{const s=$('#ov .sheet');if(s&&Coach.any)s.scrollTop=1e6});return}push({s:d.s,id:d.id,i:d.i==null?undefined:+d.i,k:d.k,g:d.g,t:d.t,m:d.m})},close:()=>{if(!cur()||cur().s=='fb')return;Fx.leave($('#ov .sheet'));if(cur().s=='coach')Coach.stop();if(cur().s=='wo')ui.sh=[];else ui.sh.pop();sheets(cur()?0:1);render();if(!cur())setTimeout(queue,420)},home:()=>{close();go('hoy');setTimeout(queue,420)},undo:()=>{const f=undo;$('#toast').innerHTML='';undo=null;f&&f()},
  figplay:()=>{fig.on=!fig.on;sheets()},fv:d=>{fig.v=d.v;document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===d.v));figs(1)},
  eqt:d=>{const c=eqCtx(),q=c.o[c.k]||[];c.o[c.k]=q.includes(d.v)?q.filter(x=>x!=d.v):[...q,d.v];eqSave();redraw()},eqa:d=>{const c=eqCtx();c.o[c.k]=+d.v?[...ALLEQ,...((ob?ob.v:S.p).cq||[]).map(x=>x.id)]:[];eqSave();redraw()},
- share:async()=>{const u=location.href.split('#')[0];try{await navigator.share({title:'Valfit',text:'Tu plan de ejercicio y comida, día con día',url:u})}catch(e){if(e.name!='AbortError')try{await navigator.clipboard.writeText(u);toast('Enlace copiado')}catch{toast(u)}}},
+ share:async()=>{const u=Nat.on?'https://aldeano-script.github.io/Valfit/':location.href.split('#')[0];if(Nat.share('Valfit, tu plan de ejercicio y comida, día con día: '+u))return;try{await navigator.share({title:'Valfit',text:'Tu plan de ejercicio y comida, día con día',url:u})}catch(e){if(e.name!='AbortError')try{await navigator.clipboard.writeText(u);toast('Enlace copiado')}catch{toast(u)}}},
  bak:()=>saveFile(`Valfit copia ${today()}.json`,JSON.stringify(S)),figsp:()=>{fig.sp=fig.sp<1?1:.45;sheets()},
  start:d=>{if(ui.tab=='ent'&&!cur())ui.day=today();const k=ui.day,s=sess(k),t=d.t;openWo(t?TPL[t][0]:s.name,t?build(Pk(k),t,0,k):s.ids)},
  wo:()=>{if(ui.tab=='ent'&&!cur())ui.day=today();const w=day(ui.day).wo,i=w.ex.findIndex(e=>e.sets.some(s=>!s.ok));ui.wi=i<0||w.done?0:i;push({s:'wo'})},
@@ -274,7 +274,7 @@ const A={
  addex:d=>{const w=day(ui.day).wo;w.ex.push(newX(d.id));ui.wi=w.ex.length-1;saveD();ui.sh=[{s:'wo'}];sheets(1)},
  dodrop:()=>{delete dayW(ui.day).wo;setClk(null);saveD();close();render()},
  fin:()=>{const w=day(ui.day).wo;if(!w.done&&w.ex.some(e=>e.sets.some(s=>!s.ok)))return push({s:'endw'});A.fin2()},
- close1:()=>pop(),fin2:()=>{const w=day(ui.day).wo;if(!w.done)w.done=Date.now();setClk(null);saveD();if(w.n2&&!day(ui.day).fb&&setsOk(w)){ui.fb=null;ui.sh=[{s:'fb'}];sheets(1);render();Fx.play('ex');return}ui.sh=[{s:'sum'}];sheets(1);render();Fx.play('win');Fx.burst($('#ov .hero'))},
+ close1:()=>pop(),fin2:()=>{const w=day(ui.day).wo;if(!w.done)w.done=Date.now();setClk(null);awake(0);saveD();if(w.n2&&!day(ui.day).fb&&setsOk(w)){ui.fb=null;ui.sh=[{s:'fb'}];sheets(1);render();Fx.play('ex');return}ui.sh=[{s:'sum'}];sheets(1);render();Fx.play('win');Fx.burst($('#ov .hero'))},
  restwalk:()=>{const x=dayW(ui.day);x.wo={name:'Caminata',start:Date.now(),done:0,c:'v',cy:[],ex:[]};x.wo.ex=[newX('walk')];x.wo.ex[0].sets[0].r=20;ui.wi=0;saveD();push({s:'wo'})},
  ate:d=>{const i=+d.i,x=menuOf(ui.day)[i],o=dayW(ui.day);o.food=o.food||[];const j=o.food.findIndex(f=>f.i===i);if(j>=0)o.food.splice(j,1);else{const s=sum(x.items.map(b=>nut(b.f,b.g)));o.food.push({id:'p'+Date.now(),i,n:x.m.n,m:x.t,k:Math.round(s.k),p:rnd(s.p,.1),c:rnd(s.c,.1),f:rnd(s.f,.1),fi:rnd(s.fi,.1)})}saveD();const add=j<0;Fx.play(add?'ok':'off');if(cur())pop();render();if(add)Fx.pop($(`#app [data-a=ate][data-i="${i}"]`))},
  doms:d=>{const o=dayW(ui.day);o.food=(o.food||[]).filter(f=>f.i!==+d.i);o.ms={...(o.ms||{}),[d.i]:d.m};saveD();close();render();toast('Receta cambiada')},
@@ -322,11 +322,11 @@ function tick(n){requestAnimationFrame(tick);if(n-last<30)return;const dt=Math.m
 let dg=null;addEventListener('pointerdown',e=>{const c=e.target.closest('canvas[data-v=main]');if(c){const v=Fig.ang(fig.v,c.closest('[data-live]').dataset.live);dg={x:e.clientX,y:e.clientY,v:[...v]}}});
 addEventListener('pointermove',e=>{if(!dg)return;const dx=e.clientX-dg.x;if(Math.abs(dx)<4&&typeof fig.v=='string')return;fig.v=[dg.v[0]+dx*.7,cl(dg.v[1]+(e.clientY-dg.y)*.25,2,60)];document.querySelectorAll('.views button').forEach(b=>b.setAttribute('aria-pressed','false'));if(!fig.on)figs(1)});for(const k of['pointerup','pointercancel'])addEventListener(k,()=>dg=null);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&tick.day!=today()){tick.day=today();ui.day=today();if(!ui.sh.length&&!ob){render();queue()}}else if(!document.hidden&&inWo())awake(1)});tick.day=today();
-function ready(){if(booted){render();return}booted=true;try{const d=JSON.parse(localStorage.getItem('valfit-ob'));if(d&&(!S.p||d.up)&&!ob)ob=d}catch{}fixOb();render();if(ui.sh.length)sheets(1);requestAnimationFrame(tick);weekNote();setTimeout(queue,700)}
+function ready(){if(booted){render();return}booted=true;try{const d=JSON.parse(localStorage.getItem('valfit-ob'));if(d&&(!S.p||d.up)&&!ob)ob=d}catch{}fixOb();render();if(ui.sh.length)sheets(1);requestAnimationFrame(tick);weekNote();Nat.ok();setTimeout(queue,700)}
 // una evaluación que quedó a medias en la versión anterior conserva sus respuestas
 function fixOb(){if(!ob||!ob.v)return;const v=ob.v;if(!ob.n2){ob.n2=1;ob.i=Math.min(ob.i,0);delete ob.p;if(v.place)v.plc=v.place=='g'?'g':'c';if(v.eq)v[v.place=='g'?'eqg':'eqc']=v.eq}for(const q of v.cq||[])EQN2[q.id]=q.n;if(ob.i>=stL().length)ob.p=mk()}
 const boot=d=>{if(d&&d.ui)ui={...ui,...d.ui};if(d&&d.ob)ob=d.ob;if(d&&d.clk&&!clk)clk=d.clk;if(S.p)ready();connect();drawRest()};
 const hot=window.claude&&window.claude.hot;hot?.snapshot?.(()=>({ui,ob,clk}));if(hot?.ready)hot.ready(boot);else boot(hot?.data);
 
 window.addEventListener('load',()=>figs(1));
-if(WEB&&'serviceWorker'in navigator&&location.protocol=='https:'){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l);navigator.serviceWorker.register('sw.js').catch(()=>{})}
+if(WEB&&!Nat.on&&'serviceWorker'in navigator&&location.protocol=='https:'){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l);navigator.serviceWorker.register('sw.js').catch(()=>{})}

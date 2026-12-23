@@ -39,7 +39,15 @@ Si cambias el formato de los datos, sube `VER` en `plan.js` y agrega el paso en 
 ## Instalar
 
 - iPhone: abre la app en Safari, toca Compartir y luego "Agregar a inicio".
-- Android: abre la app en Chrome y elige "Instalar app" en el menú.
+- Android: instala el APK, o abre la app en Chrome y elige "Instalar app" en el menú.
+
+## App de Android
+
+`android/` contiene una app mínima que abre estos mismos archivos sin internet y agrega lo que un sitio no puede hacer: alarma del cronómetro con la pantalla apagada, aviso del resumen semanal, cámara y guardado de copias.
+
+Al abrirse consulta `version.txt` en el sitio publicado. Si hay una versión más nueva, descarga los archivos que cambiaron, comprueba su huella y la usa en la siguiente apertura. Si esa versión no arranca, vuelve a la incluida.
+
+Antes de publicar cualquier cambio corre `android/version.sh`. Para generar otro APK usa `android/build.sh`, con un `VCODE` mayor y **siempre la misma llave de firma**: con otra, Android obliga a desinstalar y se pierden los datos. La llave es privada y no va en este repositorio.
 
 ## Aviso
 

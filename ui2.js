@@ -7,7 +7,9 @@ const chip=(a,on,t,x='')=>`<button class="chip in2" data-a="${a}" ${x} aria-pres
 const row=(a,t,s,x='',l='')=>`<button class="li" data-a="${a}" ${x}>${l}<span class="grow"><h3>${t}</h3>${s?`<small>${s}</small>`:''}</span>${ic('fwd')}</button>`;
 const srcC=a=>`<div class="srcs">${uniq(a).map(i=>STUDY.find(s=>s.id==i)).filter(Boolean).map(s=>`<button data-a="open" data-s="study" data-id="${s.id}">${s.n}${s.y?', '+s.y:''}</button>`).join('')}</div>`;
 /* ---- Puente con la app de Android: avisos, vibración y archivos ---- */
-const Nat=(()=>{const n=window.ValfitAndroid;return{on:!!n,at(id,t,b,ms){try{n&&n.notifyAt(id,t,b,ms)}catch{}},off(id){try{n&&n.cancel(id)}catch{}},vib(){try{if(n)n.vibrate(900);else navigator.vibrate&&navigator.vibrate([260,120,260,120,420])}catch{}},file(f,t){try{if(n){n.saveFile(f,t);return true}}catch{}return false},ask(){try{n&&n.askNotify()}catch{}}}})();
+const Nat=(()=>{const n=window.ValfitAndroid;return{on:!!n,at(id,t,b,ms){try{n&&n.notifyAt(id,t,b,ms)}catch{}},off(id){try{n&&n.cancel(id)}catch{}},vib(){try{if(n)n.vibrate(900);else navigator.vibrate&&navigator.vibrate([260,120,260,120,420])}catch{}},file(f,t){try{if(n){n.saveFile(f,t);return true}}catch{}return false},ask(){try{n&&n.askNotify()}catch{}},ok(){try{n&&n.ready()}catch{}},awake(v){try{n&&n.awake(!!v)}catch{}},copy(t){try{if(n){n.copy(t);return true}}catch{}return false},share(t){try{if(n){n.share(t);return true}}catch{}return false}}})();
+// botón Atrás de Android: 1 si la app lo atendió
+window.vfBack=()=>{if(ob){if(ob.i<0||ob.i==0&&!S.p&&!ob.up)return 0;A.obb();return 1}const c=cur();if(c){if(c.s!='fb')A.close();return 1}if(ui.tab!='hoy'){go('hoy');return 1}return 0};
 // aviso del domingo con el resumen de la semana (solo en Android; en los demás aparece al abrir la app)
 function weekNote(){if(!Nat.on||!S.p)return;const d=toD(addD(monday(today()),6));d.setHours(19,0,0,0);if(d<new Date())d.setDate(d.getDate()+7);Nat.at(7,'Tu semana en Valfit','Ya está tu resumen: qué salió bien y qué mejorar.',d.getTime())}
 /* ---- Cronómetro: rest descanso, prep cuenta regresiva de 3, run plancha o cardio ---- */
@@ -16,13 +18,14 @@ const inWo=()=>cur()&&cur().s=='wo';
 function setClk(c){clk=c;try{c?localStorage.setItem('valfit-clk',JSON.stringify(c)):localStorage.removeItem('valfit-clk')}catch{}if(c&&c.end&&c.m!='prep')Nat.at(1,c.m=='rest'?'Se acabó el descanso':'Tiempo cumplido',c.m=='rest'?'Vamos con la siguiente serie.':c.n+' terminado.',c.end);else Nat.off(1);if(inWo())paintClk();drawRest()}
 // destello en pantalla, para quien tiene el teléfono en silencio
 const flash=()=>{document.body.classList.add('fl');setTimeout(()=>document.body.classList.remove('fl'),2100)};
-async function awake(on){try{if(on&&!wlk&&navigator.wakeLock){wlk=await navigator.wakeLock.request('screen');wlk.addEventListener('release',()=>wlk=null)}else if(!on&&wlk){wlk.release();wlk=null}}catch{}}
+async function awake(on){Nat.awake(on);try{if(on&&!wlk&&navigator.wakeLock){wlk=await navigator.wakeLock.request('screen');wlk.addEventListener('release',()=>wlk=null)}else if(!on&&wlk){wlk.release();wlk=null}}catch{}}
 const clkLeft=()=>!clk?0:clk.left!=null?clk.left/1e3:Math.max(0,(clk.end-Date.now())/1e3);
 function clkTick(){if(!clk){const e=$('#clkup');if(e&&inWo()){const x=curX();if(x&&x.q)e.textContent=mmss((Date.now()-x.q)/1e3)}return}
  if(clk.left!=null)return;const s=clkLeft();if(s>0){document.querySelectorAll('[data-clk]').forEach(e=>e.textContent=clk.m=='prep'?Math.ceil(s):mmss(Math.ceil(s)));const b=$('#clkbar');if(b)b.style.width=cl(100-s/clk.tot*100,0,100)+'%';if(clk.m=='prep'&&clk.lb!=Math.ceil(s)){clk.lb=Math.ceil(s);Fx.play('tick')}return}
  const c=clk;if(c.m=='prep'){Fx.play('go');setClk({...c,m:'run',tot:c.sec,end:Date.now()+c.sec*1e3});return}
- if(c.m=='rest'){Fx.play('bell');Nat.vib();clk=null;setClk(null);afterRest(c);toast('Listo, siguiente serie');return}
- Fx.play('alarm');flash();Nat.vib();clk=null;setClk(null);const d=ui.day,q=ui.wi;ui.day=c.k;ui.wi=c.wi;const x=(day(c.k).wo||{ex:[]}).ex[c.wi];if(x&&x.sets[c.j]&&!x.sets[c.j].ok){x.sets[c.j].r=c.goal;A.set({j:c.j});if(!inWo()){ui.day=d;ui.wi=q}}toast('Tiempo cumplido')}
+ const late=Nat.on&&Date.now()-c.end>2500; // Android ya avisó con la app en segundo plano
+ if(c.m=='rest'){if(!late){Fx.play('bell');Nat.vib()}clk=null;setClk(null);afterRest(c);toast('Listo, siguiente serie');return}
+ if(!late){Fx.play('alarm');flash();Nat.vib()}clk=null;setClk(null);const d=ui.day,q=ui.wi;ui.day=c.k;ui.wi=c.wi;const x=(day(c.k).wo||{ex:[]}).ex[c.wi];if(x&&x.sets[c.j]&&!x.sets[c.j].ok){x.sets[c.j].r=c.goal;A.set({j:c.j});if(!inWo()){ui.day=d;ui.wi=q}}toast('Tiempo cumplido')}
 function afterRest(c){const w=day(c.k).wo;if(!w||w.done)return;const x=w.ex[c.to];if(x&&x.s)x.q=Date.now();if((ui.wi||0)==c.wi||!inWo())ui.wi=c.to;if(inWo())sheets(ui.wi!=c.wi?1:0)}
 // qué sigue después de una serie: la pareja en superserie, la siguiente serie o el siguiente ejercicio
 function nextStop(w,i){const x=w.ex[i],pend=q=>q&&q.sets.some(s=>!s.ok),ok=q=>q.sets.filter(s=>s.ok).length;if(S.p.met=='ss'){const p=pairs(w.ex.map(e=>e.id))[x.id],j=w.ex.findIndex(e=>e.id==p);if(j>=0&&pend(w.ex[j])&&(ok(w.ex[j])<ok(x)||!pend(x)))return{to:j,ss:ok(w.ex[j])<ok(x)}}
@@ -184,7 +187,7 @@ const A2={
  lgs:()=>{const L=ui.lg,o=dayW(ui.day);o.food=o.food||[];L.it.forEach((x,i)=>{const n=nut(x.b,x.g);o.food.push({id:'l'+Date.now()+i,n:x.n,m:L.m,q:nf(x.g)+' g',k:Math.round(n.k),p:r1(n.p),c:r1(n.c),f:r1(n.f),fi:r1(n.fi),...(L.ai?{ai:1}:{})})});saveD();ui.lg=null;ui.sh=[];sheets();render();Fx.play('ok');toast('Comida guardada')},
  lgf:()=>{const L=ui.lg;S.c.fv=[...(S.c.fv||[]),{n:(L.ti||L.it.slice(0,2).map(x=>x.n).join(' y ')).slice(0,60),m:L.m,it:cln(L.it)}].slice(-30);save(S.c);sheets();toast('Guardada en frecuentes')},lgv:d=>{const v=S.c.fv[+d.i];ui.lg.it.push(...cln(v.it));ui.lg.ti=v.n;sheets(1)},lgx:d=>{const o=S.c.fv,i=+d.i;S.c.fv=o.filter((_,j)=>j!=i);save(S.c);sheets();toast('Eliminada',()=>{S.c.fv=o;save(S.c);sheets()})},
  iaks:()=>{const v=$('#iak').value.trim();if(!v)return toast('Pega tu clave');IA.setKey(v);sheets();toast('Clave guardada en este dispositivo')},iakd:()=>{IA.setKey('');sheets();toast('Clave eliminada')},
- bak1:()=>saveFile('Valfit antes de actualizar.json',localStorage.getItem('valfit-copia1')||''),bakc:async()=>{const t=JSON.stringify(S);try{await navigator.clipboard.writeText(t);toast('Copia en el portapapeles')}catch{const e=$('#bakt');e.value=t;e.select();toast('Selecciona y copia el texto')}},bakp:()=>restore($('#bakt').value),
+ bak1:()=>saveFile('Valfit antes de actualizar.json',localStorage.getItem('valfit-copia1')||''),bakc:async()=>{const t=JSON.stringify(S);if(Nat.copy(t))return toast('Copia en el portapapeles');try{await navigator.clipboard.writeText(t);toast('Copia en el portapapeles')}catch{const e=$('#bakt');e.value=t;e.select();toast('Selecciona y copia el texto')}},bakp:()=>restore($('#bakt').value),
  csweb:()=>Coach.search()
 };
 const r1=v=>Math.round(v*10)/10;
