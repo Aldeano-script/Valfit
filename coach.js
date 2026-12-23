@@ -5,16 +5,16 @@ const ser=n=>n+(n==1?' serie':' series');
 const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
 const cardioMin=d=>((d.wo?d.wo.ex:[]).reduce((a,e)=>a+(exBy[e.id]&&exBy[e.id].tm=='m'?e.sets.reduce((b,s)=>b+(s.ok?s.r:0),0):0),0))+(d.act||[]).reduce((a,x)=>a+x.min,0);
 function week(p,days,m,now,kgAt){
- const ks=[...Array(7)].map((_,i)=>addD(m,i)).filter(k=>k<=now),D=k=>days[k]||{},done=ks.filter(k=>{const w=D(k).wo;return w&&w.done&&setsOk(w)*3>=w.ex.reduce((a,e)=>a+e.sets.length,0)});
- const plan=ks.filter(k=>k>=p.start&&tplFor(p,k)&&(k<now||(D(k).wo&&D(k).wo.done)));
- const full=[...Array(7)].map((_,i)=>addD(m,i)).filter(k=>k>=p.start&&tplFor(p,k)).length;
- const need=plan.reduce((a,k)=>{const t=tplFor(p,k);return a+build(p,t.t,t.i,k).reduce((b,i)=>b+scheme(p,exBy[i]).sets,0)},0),sets=ks.reduce((a,k)=>a+setsOk(D(k).wo),0);
+ const ks=[...Array(7)].map((_,i)=>addD(m,i)).filter(k=>k<=now),D=k=>days[k]||{},done=ks.filter(k=>{const w=D(k).wo;return w&&w.done&&setsOk(w)*3>=w.ex.reduce((a,e)=>a+e.sets.length,0)}),ext=ks.filter(k=>(D(k).ext||{}).g&&D(k).ext.g.length&&!done.includes(k));
+ const plan=ks.filter(k=>k>=p.start&&(planAt(p,days,k)&&(k<now||(D(k).wo&&D(k).wo.done))||ext.includes(k)));
+ const full=[...Array(7)].map((_,i)=>addD(m,i)).filter(k=>k>=p.start&&(planAt(p,days,k)||ext.includes(k))).length;
+ const need=plan.filter(k=>!ext.includes(k)).reduce((a,k)=>{const w=D(k).wo;if(w&&w.c)return a+w.ex.reduce((b,e)=>b+e.sets.length,0);const t=planAt(p,days,k),q=pAt(p,days,k);return a+(t?build(q,t.t,t.i,k).reduce((b,i)=>b+scheme(q,exBy[i]).sets,0):0)},0),sets=ks.reduce((a,k)=>a+setsOk(D(k).wo),0);
  const mus={},up=[],stall=[];let hard=0,rated=0,cmp=0,good=0;
  for(const k of done)for(const e of D(k).wo.ex){const x=exBy[e.id];if(!x)continue;const s=e.sets.filter(q=>q.ok);if(!s.length)continue;mus[x.g]=(mus[x.g]||0)+s.length;if(e.rpe){rated++;if(e.rpe=='x')hard++}
-  const h=hist(days,e.id,k);if(h.length&&x.tm!='m'){cmp++;const b=best(x,s),o=best(x,h[0].s);if(b>=o*.995)good++;if(b>o*1.005)up.push(x);if(h.length>1&&b<=Math.max(best(x,h[0].s),best(x,h[1].s))*1.002&&b<=best(x,h[1].s)*1.002&&!stall.includes(x))stall.push(x)}}
- const g=guide(p),fd=ks.filter(k=>k<now&&(D(k).food||[]).length),T=targets(p,kgAt||p.kg),en=fd.map(k=>sum(D(k).food)),sl=ks.filter(k=>D(k).sleep).map(k=>D(k).sleep);
- const sess=Math.min(done.length,plan.length||done.length);
- const parts=[];if(plan.length||done.length){parts.push({id:'con',n:'Constancia',w:35,v:plan.length?cl(done.length/plan.length,0,1):1,t:plan.length?`${sess} de ${plan.length} ${plan.length==1?'sesión planeada':'sesiones planeadas'}`:`${done.length} ${done.length==1?'sesión':'sesiones'}`});
+  const h=hist(days,e.id,k).filter(q=>q.c!='v');if(h.length&&x.tm!='m'&&D(k).wo.c!='v'){cmp++;const b=best(x,s),o=best(x,h[0].s);if(b>=o*.995)good++;if(b>o*1.005)up.push(x);if(h.length>1&&b<=Math.max(best(x,h[0].s),best(x,h[1].s))*1.002&&b<=best(x,h[1].s)*1.002&&!stall.includes(x))stall.push(x)}}
+ const at=done.length+ext.length,g=guide(p),fd=ks.filter(k=>k<now&&(D(k).food||[]).length),T=targets(p,kgAt||p.kg),en=fd.map(k=>sum(D(k).food)),sl=ks.filter(k=>D(k).sleep).map(k=>D(k).sleep);
+ const sess=Math.min(at,plan.length||at);
+ const parts=[];if(plan.length||at){parts.push({id:'con',n:'Constancia',w:35,v:plan.length?cl(at/plan.length,0,1):1,t:plan.length?`${sess} de ${plan.length} ${plan.length==1?'sesión planeada':'sesiones planeadas'}`:`${at} ${at==1?'sesión':'sesiones'}`});
   if(need)parts.push({id:'vol',n:'Volumen',w:20,v:cl(sets/need,0,1),t:`${sets} de ${need} series`})}
  if(cmp)parts.push({id:'pro',n:'Progresión',w:15,v:good/cmp,t:`${good} de ${cmp} ejercicios igualados o mejorados`});
  const comp=ks.filter(k=>k<now).length;
@@ -22,13 +22,13 @@ function week(p,days,m,now,kgAt){
  if(!g&&en.length)parts.push({id:'nut',n:'Alimentación',w:20,v:avg(en.map(x=>.55*cl(x.p/T.p,0,1)+.45*near(x)))*(.5+.5*fd.length/Math.max(1,comp)),t:`${fd.length} ${fd.length==1?'día registrado':'días registrados'}, ${nf(avg(en.map(x=>x.p)))} g de proteína al día`});
  if(sl.length)parts.push({id:'sue',n:'Sueño',w:10,v:cl((avg(sl)-4)/3,0,1),t:`${nf(avg(sl),1)} h por noche`});
  const W=parts.reduce((a,x)=>a+x.w,0),score=parts.some(x=>x.id=='con')?Math.round((1+9*parts.reduce((a,x)=>a+x.v*x.w,0)/W)*10)/10:null;
- return{m,ks,done,plan,full,need,sets,mus,up:[...new Set(up)],stall,hard,rated,parts,score,T,en,fd,sl,g,kgv:done.reduce((a,k)=>a+kgVol(D(k).wo),0),car:ks.reduce((a,k)=>a+cardioMin(D(k)),0),days:ks.length}}
+ return{m,ks,done,ext,at,plan,full,need,sets,mus,up:[...new Set(up)],stall,hard,rated,parts,score,T,en,fd,sl,g,kgv:done.reduce((a,k)=>a+kgVol(D(k).wo),0),car:ks.reduce((a,k)=>a+cardioMin(D(k)),0),days:ks.length}}
 const word=s=>s>=9?'Semana excelente':s>=7.5?'Muy buena semana':s>=6?'Buena base, hay margen':s>=4?'Semana irregular':'Semana para retomar';
 function advice(p,days,w,prev,now){
- const out=[],ok=[],add=(pr,t,x,go,src)=>out.push({pr,t,x,go,src}),P=id=>w.parts.find(x=>x.id==id),miss=w.plan.length-w.done.length;
+ const out=[],ok=[],add=(pr,t,x,go,src)=>out.push({pr,t,x,go,src}),P=id=>w.parts.find(x=>x.id==id),miss=w.plan.length-w.at;
  if(P('con')){if(miss>0)add(100-(P('con').v*40),miss==1?'Recupera la sesión que faltó':`Faltaron ${miss} sesiones`,p.days.length>2&&P('con').v<.6?`Si ${p.days.length} días no caben en tu semana, repite la evaluación con menos. Un plan de ${p.days.length-1} días que sí cumples rinde más que uno que se queda a medias.`:'Hazla en uno de tus días de descanso o reparte sus ejercicios principales en las siguientes.','Constancia','acsm');else if(w.plan.length)ok.push('Cumpliste todas las sesiones planeadas hasta ahora.')}
  if(P('vol')&&P('vol').v<.8&&P('con').v>=.7)add(60,'Completa tus series',`Hiciste ${w.sets} de ${w.need} series. Si te falta tiempo, prioriza los primeros ejercicios de cada rutina, que son los que más aportan.`,'Volumen','vol');
- const wkDone=w.days==7||w.done.length>=w.full;
+ const wkDone=w.days==7||w.at>=w.full;
  if(wkDone&&w.done.length&&p.goal!='salud'){const lows=['pecho','espalda','pierna','gluteo','hombro'].filter(g=>(g!='gluteo'||(w.mus.pierna||0)<10)&&(w.mus[g]||0)<6).sort((a,b)=>(w.mus[a]||0)-(w.mus[b]||0)).slice(0,2);
   if(lows.length){const e=pool(p,{pecho:'pu',espalda:'ro',pierna:'sq',gluteo:'gl',hombro:'la'}[lows[0]])[0];add(55,`Trabaja más ${lows.map(g=>GROUPS[g].toLowerCase()).join(' y ')}`,`Llevas ${lows.map(g=>`${w.mus[g]||0} series de ${GROUPS[g].toLowerCase()}`).join(' y ')} esta semana; la referencia para ganar músculo es de unas 10.${e?` Agrega 2 o 3 series de ${e.n.toLowerCase()}.`:''}`,'Físico','acsm')}}
  if(w.stall.length){const e=w.stall[0];add(58,`${e.n}: llevas varias sesiones sin subir`,e.k?'Descansa 2 a 3 minutos entre series, baja el peso 5 a 10 % una semana y vuelve a subir. Si sigue igual, cámbialo por una variante.':'Prueba bajar más lento, agregar una pausa o pasar a una variante más difícil.','Rendimiento','over')}

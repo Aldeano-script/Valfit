@@ -9,8 +9,10 @@ const S={tap:()=>tone(620,0,.045,.022,480),sel:()=>tone(700,0,.06,.03,880),open:
  ok:()=>{tone(784,0,.11,.045);tone(1175,.07,.18,.04)},off:()=>tone(520,0,.09,.03,390),drop:()=>{tone(520,0,.07,.05,1050);tone(900,.07,.08,.02,1300)},
  swap:()=>{tone(494,0,.09,.035,587);tone(740,.08,.12,.032,659)},msg:()=>{tone(880,0,.09,.024);tone(1318,.06,.13,.02)},
  ex:()=>[659,880,1319].forEach((f,i)=>tone(f,i*.08,.22,.045)),win:()=>[523,659,784,1047,1319].forEach((f,i)=>tone(f,i*.1,.42,.05)),
- bell:()=>[0,.24,.48].forEach(t=>tone(988,t,.2,.12))};
-const play=k=>{if((!on&&k!='bell')||!ctx())return;try{S[k]()}catch{}};
+ bell:()=>[0,.24,.48].forEach(t=>tone(988,t,.2,.12)),tick:()=>tone(740,0,.08,.05),go:()=>tone(1175,0,.32,.1),
+ // alarma de cardio y plancha: tres tandas claras que se oyen aunque los sonidos de la interfaz estén apagados
+ alarm:()=>[0,1.05,2.1].forEach(q=>[0,.17,.34].forEach((t,i)=>{tone([880,1109,1319][i],q+t,.24,.2,0,'triangle')}))};
+const play=k=>{if(!on&&!['bell','alarm','go','tick'].includes(k)||!ctx())return;try{S[k]()}catch{}};
 const anim=(e,k,o)=>{if(!e||calm.matches||!e.animate)return null;return e.animate(k,o)};
 const ez='cubic-bezier(.2,.8,.2,1)';
 // entrada escalonada al cambiar de pantalla
