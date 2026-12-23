@@ -14,7 +14,7 @@ function week(p,days,m,now,kgAt){
   const h=hist(days,e.id,k);if(h.length&&x.tm!='m'){cmp++;const b=best(x,s),o=best(x,h[0].s);if(b>=o*.995)good++;if(b>o*1.005)up.push(x);if(h.length>1&&b<=Math.max(best(x,h[0].s),best(x,h[1].s))*1.002&&b<=best(x,h[1].s)*1.002&&!stall.includes(x))stall.push(x)}}
  const g=guide(p),fd=ks.filter(k=>k<now&&(D(k).food||[]).length),T=targets(p,kgAt||p.kg),en=fd.map(k=>sum(D(k).food)),sl=ks.filter(k=>D(k).sleep).map(k=>D(k).sleep);
  const sess=Math.min(done.length,plan.length||done.length);
- const parts=[];if(plan.length||done.length){parts.push({id:'con',n:'Constancia',w:35,v:plan.length?cl(done.length/plan.length,0,1):1,t:plan.length?`${sess} de ${plan.length} sesiones planeadas`:`${done.length} ${done.length==1?'sesión':'sesiones'}`});
+ const parts=[];if(plan.length||done.length){parts.push({id:'con',n:'Constancia',w:35,v:plan.length?cl(done.length/plan.length,0,1):1,t:plan.length?`${sess} de ${plan.length} ${plan.length==1?'sesión planeada':'sesiones planeadas'}`:`${done.length} ${done.length==1?'sesión':'sesiones'}`});
   if(need)parts.push({id:'vol',n:'Volumen',w:20,v:cl(sets/need,0,1),t:`${sets} de ${need} series`})}
  if(cmp)parts.push({id:'pro',n:'Progresión',w:15,v:good/cmp,t:`${good} de ${cmp} ejercicios igualados o mejorados`});
  const comp=ks.filter(k=>k<now).length;
