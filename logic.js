@@ -1,0 +1,68 @@
+// Lógica sin interfaz: metas, rutina, peso sugerido y menú.
+const exBy=Object.fromEntries(EX.map(e=>[e.id,e])),fdBy=Object.fromEntries(FOOD.map(f=>[f.id,f])),mlBy=Object.fromEntries(MEAL.map(m=>[m.id,m]));
+const pad=n=>String(n).padStart(2,'0'),key=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`,toD=k=>{const[y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d,12)},addD=(k,n)=>{const d=toD(k);d.setDate(d.getDate()+n);return key(d)},dayNo=k=>Math.round(Date.UTC(...k.split('-').map((v,i)=>i==1?v-1:+v))/864e5),wd=k=>(toD(k).getDay()+6)%7,monday=k=>addD(k,-wd(k));
+const rnd=(v,s)=>Math.round(v/s)*s,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),nf=(v,d=0)=>Number(v).toLocaleString('es-MX',{maximumFractionDigits:d});
+const has=(p,k)=>(p.health||[]).includes(k);
+// Modo guía: sin calorías ni metas numéricas de comida
+const guide=p=>has(p,'tca')||has(p,'preg')||has(p,'ren')||p.age<18;
+const soft=p=>has(p,'heart')||has(p,'dizzy')||has(p,'preg');
+function targets(p,kg){
+ const bmi=kg/(p.cm/100)**2,bmr=10*kg+6.25*p.cm-5*p.age+(p.sex=='h'?5:p.sex=='m'?-161:-78);
+ const af=[1.2,1.35,1.5,1.65][p.act]+.025*p.days.length,tdee=bmr*af;
+ let goal=p.goal,note='',k=tdee;if((goal=='grasa'||goal=='recomp')&&bmi<20){goal='salud';note='Tu peso ya está en la parte baja del rango saludable, así que no aplicamos déficit.'}
+ if(goal=='grasa'){const def=Math.min(tdee*.18,kg*.007*7700/7,500);k=Math.max(tdee-def,bmr,p.sex=='h'?1500:1200)}if(goal=='recomp')k=Math.max(tdee-Math.min(tdee*.1,300),bmr,p.sex=='h'?1500:1200);if(goal=='musculo')k=tdee*1.05;if(goal=='fuerza')k=tdee*1.05;
+ k=rnd(k,10);const ref=Math.min(kg,27*(p.cm/100)**2),pr=Math.round(ref*(p.age>=65?1.4:goal=='recomp'?2:goal=='grasa'?1.8:goal=='salud'?1.4:1.6)),f=Math.round(k*.28/9),c=Math.round((k-pr*4-f*9)/4);
+ return{k,p:pr,f,c,fi:Math.max(25,Math.round(k*.014)),w:p.sex=='h'?8:7,bmr:rnd(bmr,10),tdee:rnd(tdee,10),bmi,note,goal}}
+/* ---- Rutina ---- */
+const eqOf=p=>p.eq||PRESET[p.place]||[],avail=(p,e)=>{const q=eqOf(p);return!e.need||e.need.split(' ').every(g=>g.split('|').some(x=>q.includes(x)))};
+const perHand=e=>e.eq=='db'||(e.eq=='dbv');
+const can=(p,e)=>avail(p,e)&&e.l<=p.lvl&&!(p.lim||[]).some(x=>e.av.includes(x))&&!(e.jump&&(soft(p)||p.age>=65));
+// nivel 0: con carga o aparato, 1: ligas, 2: peso corporal o mochila; se usa el mejor nivel disponible
+const tier=e=>e.g=='core'||e.id=='pullup'||e.id=='dip_bar'?0:e.e=='band'?1:(e.k&&e.e!='bag')||e.need?0:2;
+function pool(p,s){const a=EX.filter(e=>e.s==s&&can(p,e));for(const t of[0,1]){const q=a.filter(e=>tier(e)<=t);if(q.length)return q}return a.sort((x,y)=>tier(x)-tier(y))}
+const block=(p,k)=>Math.max(0,Math.floor((dayNo(k)-dayNo(monday(p.start)))/28));
+function tplFor(p,k){const i=[...p.days].sort((a,b)=>a-b).indexOf(wd(k));return i<0?null:{t:WEEK[p.days.length][i],i}}
+function build(p,t,i,k){const n={30:4,45:5,60:7,75:8}[p.min],slots=TPL[t][1].split(' ').slice(0,n);if((['grasa','salud'].includes(p.goal)&&n>4)||(p.goal=='recomp'&&n>5))slots[n-1]='cd';const used=new Set(),out=[],b=block(p,k);
+ for(const s of slots){let q=pool(p,s).filter(e=>!used.has(e.id));if(!q.length){const g=(EX.find(e=>e.s==s)||{}).g;q=EX.filter(e=>e.g==g&&can(p,e)&&!used.has(e.id))}if(!q.length)continue;const e=q[(b+i)%q.length];used.add(e.id);out.push(e.id)}
+ for(const s of['gl','co','hm','ca','bi','ro','pi','la','tr','cd']){if(out.length>=n)break;const e=pool(p,s).find(e=>!used.has(e.id));if(e){used.add(e.id);out.push(e.id)}}
+ return out}
+const alts=(p,id,used)=>{const e=exBy[id];return EX.filter(x=>x.id!=id&&!used.includes(x.id)&&can({...p,lvl:Math.max(p.lvl,1)},x)&&(x.s==e.s||x.g==e.g)).sort((a,b)=>(b.s==e.s)-(a.s==e.s)||a.l-b.l)};
+/* ---- Historial y peso sugerido ---- */
+const e1=(w,r)=>w*(1+Math.min(r,15)/30);
+function hist(days,id,before){const o=[];for(const k of Object.keys(days).sort().reverse()){if(before&&k>=before)continue;const x=days[k].wo&&(days[k].wo.ex||[]).find(e=>e.id==id);if(x){const s=x.sets.filter(q=>q.ok&&q.r>0);if(s.length)o.push({k,s,rpe:x.rpe})}}return o}
+const stepW=e=>e.e=='db'?(w=>w<10?1:2):e.e=='bar'||e.e=='maq'?()=>2.5:()=>1;
+const roundW=(e,w)=>{const m=e.e=='bar'?10:e.e=='maq'?5:e.e=='kb'?4:1,s=e.e=='kb'?2:stepW(e)(w);return Math.max(m,rnd(w,s))};
+function scheme(p,e){const L=p.lvl,g=p.goal;let sets=[2,3,4][L]+(e.cp&&L<2?1:0),lo=8,hi=12,rest=90;
+ if(e.tm=='m')return{sets:1,lo:10,hi:20,rest:0,u:'min'};
+ if(e.tm=='s'){lo=20;hi=45;rest=60}else if(g=='fuerza'&&e.cp&&e.k){lo=L?4:6;hi=L?6:8;rest=180}else if(g=='fuerza'){lo=8;hi=10;rest=90}else if(g=='musculo'||g=='recomp'){lo=e.cp?8:10;hi=e.cp?12:15;rest=e.cp?120:75}else if(g=='grasa'){lo=8;hi=12;rest=e.cp?90:75}else{lo=10;hi=15;rest=75}
+ if(!e.k&&!e.tm){lo=8;hi=20}
+ if(e.s=='ca'||e.s=='co'&&!e.tm){lo=10;hi=e.k?15:20}
+ if(soft(p)||p.age>=65){sets=Math.min(sets,3);if(!e.tm&&lo<8){lo=8;hi=12;rest=120}}if(soft(p))sets=2;
+ return{sets,lo,hi,rest,u:e.tm=='s'?'s':'reps'}}
+function rec(p,days,id,kg,before){const e=exBy[id],s=scheme(p,e),h=hist(days,id,before)[0],o={...s,w:0,r:s.lo,why:''};
+ if(h){const ws=Math.max(...h.s.map(x=>x.w||0)),top=h.s.filter(x=>(x.w||0)==ws),mn=Math.min(...top.map(x=>x.r)),n=h.s.length;
+  if(!e.k){const best=Math.max(...h.s.map(x=>x.r));o.r=e.tm=='m'?Math.min(60,h.rpe=='f'?best+2:best):Math.min(s.hi,h.rpe=='x'?best:best+(e.tm=='s'?5:1));o.w=ws;o.why=`La última vez hiciste ${best} ${s.u=='reps'?'repeticiones':s.u=='s'?'segundos':'minutos'}. ${best>=s.hi&&e.tm!='m'?(e.e=='band'?'Ya dominas el rango: usa una liga más fuerte.':'Ya dominas el rango: prueba una versión más difícil.'):h.rpe=='x'?'Fue muy exigente, repite la marca.':'Busca un poco más.'}`;return o}
+  if(mn>=s.hi&&h.rpe!='x'&&n>=Math.min(2,s.sets)){let nw=roundW(e,ws+(e.inc||1));if(nw<=ws)nw=ws+(e.inc||1);o.w=nw;o.r=s.lo;o.why=`Completaste ${mn} repeticiones con ${nf(ws,1)} kg. Hoy sube a ${nf(nw,1)} kg.`}
+  else if(mn<s.lo&&h.rpe=='x'){o.w=Math.min(ws,roundW(e,ws*.93));o.why=`La última vez quedaste en ${mn} repeticiones y fue al límite. Baja un poco y cuida la técnica.`}
+  else{o.w=ws;o.r=cl(mn+1,s.lo,s.hi);o.why=`La última vez: ${nf(ws,1)} kg × ${mn}. Mantén el peso y busca ${o.r} repeticiones.`}
+  return o}
+ if(!e.k){o.why=e.tm?'Primera vez: empieza cómodo y registra lo que logres.':'Primera vez: haz las que puedas dejando 2 o 3 en reserva.';return o}
+ const lower=['pierna','gluteo'].includes(e.g)||e.id=='dead',sx=p.sex=='h'?1:lower?.75:.58,lv=[.55,.85,1.1][p.lvl],ag=p.age>=65?.7:p.age>=55?.85:1;let sc=sx*lv*ag;const rf=p.ref||{},base=Math.min(kg,28*(p.cm/100)**2);
+ const q=(lower?[['squat','sq_bar'],['dead','dead']]:[['bench','bench']]).filter(([a])=>rf[a]&&rf[a].w>0&&rf[a].r>0).map(([a,b])=>e1(rf[a].w,rf[a].r)/(exBy[b].k*base));
+ const known=q.length>0;if(known)sc=cl(q.reduce((a,b)=>a+b,0)/q.length,.25,2.2)*.95;
+ o.w=roundW(e,e.k*base*sc*(soft(p)?.7:1)/(1+(s.hi+3)/30));o.r=s.lo;o.why=known?'Calculado con las marcas de tu evaluación. Ajusta si no te quedan 2 repeticiones en reserva.':'Punto de partida prudente según tu evaluación. Ajusta para terminar con 2 o 3 repeticiones en reserva.';return o}
+/* ---- Menú ---- */
+const NOT={omni:'',veg:'mps',vegan:'mpslha'};
+const okTags=(p,t)=>{const x=(NOT[p.diet]||'')+(p.exc||[]).join('');return![...t].some(c=>x.includes(c))};
+const mealOk=(p,m)=>m.i.every(x=>okTags(p,fdBy[x.f].t)),mPool=(p,t)=>MEAL.filter(m=>m.t==t&&mealOk(p,m));
+const MT={d:'Desayuno',c:'Comida',n:'Cena',s:'Colación'},PLAN={3:[['d',.3],['c',.4],['n',.3]],4:[['d',.27],['c',.36],['s',.12],['n',.25]],5:[['d',.24],['s',.1],['c',.34],['s',.1],['n',.22]]};
+const nut=(f,g)=>({k:f.k*g/100,p:f.p*g/100,c:f.c*g/100,f:f.f*g/100,fi:(f.fi||0)*g/100}),sum=a=>a.reduce((s,x)=>({k:s.k+x.k,p:s.p+x.p,c:s.c+x.c,f:s.f+x.f,fi:s.fi+(x.fi||0)}),{k:0,p:0,c:0,f:0,fi:0});
+const TOL=['aceite','miel'];
+function portion(m,K,PR){const it=m.i.map(x=>({f:fdBy[x.f],g:x.g})),S=r=>sum(it.filter(x=>x.f.r==r).map(x=>nut(x.f,x.g))),A=S('P'),B=S('E'),V=S('V');
+ let a=1,b=1;if(A.k&&B.k){const det=A.k*B.p-A.p*B.k;const x=K-V.k,y=PR-V.p;a=Math.abs(det)>1?cl((x*B.p-y*B.k)/det,.55,1.9):1;b=cl((x-a*A.k)/B.k,.4,2.1);a=cl((x-b*B.k)/A.k,.55,1.9)}else if(A.k)a=cl((K-V.k)/A.k,.5,2);else if(B.k)b=cl((K-V.k)/B.k,.4,2.1);
+ const r=it.map(x=>{let g=x.g*(x.f.r=='P'?a:x.f.r=='E'?b:1);if(x.f.ug&&!['balm'].includes(x.f.id)){const s=['tortilla','tostada','huevo','fresa'].includes(x.f.id)?1:.5;g=Math.max(s,rnd(g/x.f.ug,s))*x.f.ug}else g=Math.max(5,rnd(g,TOL.includes(x.f.id)?1:x.g>50?10:5));return{f:x.f,g}});
+ return{m,items:r,tot:sum(r.map(x=>nut(x.f,x.g)))}}
+function menu(p,k,T,sw={}){const n=dayNo(k),seen={};return PLAN[p.meals].map(([t,sh],i)=>{const q=mPool(p,t);if(!q.length)return{t,i,none:1};const c=seen[t]=(seen[t]||0)+1;let m=q[(n*(q.length%2||q.length<3?1:3)+(c-1)*2+(p.seed||0)+i)%q.length];if(sw[i]&&mlBy[sw[i]]&&mealOk(p,mlBy[sw[i]]))m=mlBy[sw[i]];return{t,i,...portion(m,T.k*sh,T.p*(t=='s'?sh*.9:sh*1.03))}})}
+const pl=(n,u)=>`${nf(n,1)} ${u}${n>1?u.endsWith('ón')?'':'s':''}`.replace(/ porción$/,n>1?' porciones':' porción');
+const qty=(f,g)=>f.ug?pl(g/f.ug,f.u):`${nf(g)} g`;
+if(typeof module!='undefined')module.exports={};
