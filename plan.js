@@ -21,7 +21,7 @@ const gymOf=(p,days,k)=>{const L=p.gyms||[],d=days&&days[k]||{},id=k&&((d.wo||{}
 const syncGym=p=>{const g=(p.gyms||[]).find(x=>x.id==p.gym);if(g){p.eq=[...g.eq];p.sw={...(g.sw||{})};p.place=g.place}};
 const painOn=(p,k)=>(p.pain||[]).filter(x=>x.from<=k&&x.to>=k);
 // perfil visto desde un día: con el equipo del lugar, las molestias activas y el color de ese día
-function pAt(p,days,k){const g=gymOf(p,days,k),z=painOn(p,k).filter(x=>x.k!='doms'),t=tone(p,days,k);return{...p,eq:g.eq||[],sw:g.sw||{},lim:uniq([...(p.lim||[]),...z.filter(x=>x.lv>=6).map(x=>x.z)]),_g:g,_z:z.filter(x=>x.lv>=4&&x.lv<6).map(x=>x.z),_dm:painOn(p,k).filter(x=>x.k=='doms').map(x=>x.z),_t:t?t.c:'n'}}
+function pAt(p,days,k){const g=gymOf(p,days,k),z=painOn(p,k).filter(x=>x.k!='doms'),t=tone(p,days,k);return{...p,eq:g.eq||[],sw:g.sw||{},lim:uniq([...(p.lim||[]),...z.filter(x=>x.lv>=6).map(x=>x.z)]),_g:g,_z:z.filter(x=>x.lv>=4&&x.lv<6).map(x=>x.z),_dm:painOn(p,k).filter(x=>x.k=='doms').map(x=>x.z),_t:t?t.c:'n',...((days[k]||{}).tl?{_tl:days[k].tl}:{})}}
 const near=(L,w)=>{const a=[...L].sort((x,y)=>x-y),o=a.filter(x=>x<=w*1.03);return o.length?o.at(-1):a[0]};
 const wList=(p,e)=>{const q=(p._g||{}).w||{};return e.e=='db'&&q.db&&q.db.length?q.db:e.e=='kb'&&q.kb&&q.kb.length?q.kb:null};
 // ajusta el peso a lo que hay en el lugar donde entrena
@@ -56,6 +56,14 @@ function tone(p,days,k){const t=planAt(p,days,k),d=days[k]||{};if(d.wo&&d.wo.c)r
   const gs=trainedOn(p,days,ks[0]);if(c=='r'&&ovl(t.t,gs)>=.5)dn(1,'Trabajaste estos músculos hace menos de 48 horas.')}
  if(c=='r'&&painOn(p,k).some(x=>x.lv>=4))dn(1,'Tienes una molestia activa.');
  return{c,why:c==base?why:why.slice(1),base}}
+/* ---- Descanso: en compuestos llevados cerca del límite, 2 minutos no alcanzan para repetir las mismas repeticiones ---- */
+const bigE=e=>e.cp&&e.k>0&&(e.s=='sq'||e.s=='hi'||e.e=='bar'&&['pu','pi','ro','sh','gl'].includes(e.s));
+function restOf(p,e,o){const m=p.met||'',t=p._t||'n',mn=p._tl?p._tl.m:p.min;if(!o.rest||e.tm||soft(p)||p.age>=65||m=='ss'||m=='lig')return o.rest;
+ if(e.cp&&e.g!='cardio'){const hard=t=='r'||m=='hit'&&t!='v';if(hard)return Math.max(o.rest,mn<=45?(bigE(e)?180:150):bigE(e)&&mn>60?210:180);if(t=='n'&&bigE(e))return Math.max(o.rest,mn<=45?120:150)}else if(t=='r')return Math.max(o.rest,90);return o.rest}
+// si la última vez se cayeron las repeticiones con el mismo peso, esta vez descansa más
+function restHist(p,e,s,h){if(!h||!s.rest||e.tm||restPref(p,e)||s.rir>3||soft(p)||p.met=='ss'||p.met=='lig')return;const a=h.s[0],L=h.s.filter(x=>(x.w||0)==(a.w||0)),d=a.r-Math.min(...L.map(x=>x.r)),t=e.cp?180:120;if(L.length>1&&d>=3&&d/a.r>=.2&&s.rest<t)return{rest:t,rn:`La última vez bajaste de ${a.r} a ${a.r-d} repeticiones con el mismo peso. Hoy descansas más para que no pase.`}}
+// preferencia guardada: por ejercicio, para compuestos (cp) o para los demás (is)
+const restPref=(p,e)=>((p.ov||{})[e.id]||{}).rest||(e.tm=='m'?0:(p.rst||{})[e.cp?'cp':'is'])||0;
 /* ---- Series, repeticiones y esfuerzo según método, color, molestias y lo aprendido ---- */
 function adj(p,e,o){const m=p.met||'',t=p._t||'n',g=fg(e),S0=soft(p)||p.age>=65;o.rir=2;
  if(o.u=='min'){if(t=='v')o.hi=Math.max(o.lo,15);return o}
@@ -63,12 +71,16 @@ function adj(p,e,o){const m=p.met||'',t=p._t||'n',g=fg(e),S0=soft(p)||p.age>=65;
   else if(m=='dup'&&e.k&&e.s!='ca'&&e.s!='co'){if(t=='r'&&e.cp){o.lo=4;o.hi=8;o.rest=180}else if(t=='v'){o.lo=12;o.hi=15;o.rest=75}else{o.lo=8;o.hi=12}}
   else if(m=='lig'){o.lo=12;o.hi=25;o.rest=Math.min(o.rest,75)}else if(m=='ss')o.rest=Math.min(o.rest,60)}
  const a=(p.ad||{})[g]||0;if(a&&!S0){const n=(a>1||a==1&&e.cp)?1:(a<-1||a==-1&&!e.cp)?-1:0;if(n){const s=cl(o.sets+n,1,6);if(s!=o.sets){o.sets=s;o.foc=n>0?`Una serie extra de ${FOC[g].toLowerCase()} por tus comentarios.`:`Una serie menos de ${FOC[g].toLowerCase()} por tus comentarios.`}}}
- const ov=(p.ov||{})[e.id];if(ov){if(ov.sets)o.sets=ov.sets;if(ov.lo){o.lo=ov.lo;o.hi=Math.max(ov.lo,ov.hi||ov.lo+4)}if(ov.rest)o.rest=ov.rest;o.foc='Ajuste que hiciste con tu coach.'}
+ o.rest=restOf(p,e,o);o.ra=o.rest;const rp=restPref(p,e);if(rp)o.rest=rp;const ov=(p.ov||{})[e.id];if(ov&&(ov.sets||ov.lo)){if(ov.sets)o.sets=ov.sets;if(ov.lo){o.lo=ov.lo;o.hi=Math.max(ov.lo,ov.hi||ov.lo+4)}o.foc='Ajuste que hiciste con tu coach.'}
  if(t=='r')o.rir=p.lvl&&!S0?1:2;else if(t=='v'){o.sets=Math.max(o.sets>2?2:1,o.sets-1);o.rir=4;o.lt=m=='dup'?1:.9;if(e.tm=='s')o.hi=Math.round(o.hi*.8)}
+ if(p._tl&&p._tl.c&&!e.tm)o.sets=Math.min(o.sets,p._tl.c);
  if(m=='hit'&&t!='v')o.rir=t=='r'?0:1;if(m=='lig'&&t!='v')o.rir=1;if(m=='base')o.rir=Math.max(2,o.rir);
  const z=(p._z||[]).filter(x=>e.av.includes(x));if(z.length){o.sets=Math.max(1,o.sets-1);o.lt=Math.min(o.lt||1,.8);o.rir=4;o.foc=`Bajamos carga por tu molestia de ${ZN[z[0]].toLowerCase()}.`}
  if((p._dm||[]).includes(g)){o.lt=Math.min(o.lt||1,.9);o.rir=Math.max(3,o.rir);o.foc=`Un poco más ligero por tus agujetas de ${FOC[g].toLowerCase()}.`}
  return o}
+// minutos que toma la rutina con sus descansos: series, descansos, cambios de aparato y calentamiento
+const secT=s=>s>=60?`${Math.floor(s/60)}:${pad(s%60)}`:`${s} s`,minT=s=>s<60?`${s} segundos`:s%60?`${Math.floor(s/60)}:${pad(s%60)} minutos`:s==60?'1 minuto':`${s/60} minutos`;
+function estMin(p,ids){let t=300,pr=p.met=='ss'?pairs(ids):{};for(const i of ids){const e=exBy[i];if(!e)continue;const r=scheme(p,e);if(r.u=='min'){t+=r.lo*60;continue}const w=(r.u=='s'?r.hi:Math.round((r.lo+r.hi)/2)*3.5+8)*(e.side?2:1);t+=r.sets*w+(r.sets-(pr[i]?.5:1))*(pr[i]?r.rest/2:r.rest)+75}return Math.round(t/300)*5}
 /* ---- Método según la encuesta ---- */
 function pickMethod(p){const R={},add=(id,s,y)=>{const r=R[id]=R[id]||{id,s:0,y:[]};r.s+=s;if(y&&s>0)r.y.push(y)},S0=soft(p)||p.age>=65,L=p.lvl,mn=p.min;
  add('mod',3);add('base',0);add('fza',-1);add('dup',0);add('hit',-1);add('ss',0);add('lig',-1);
@@ -101,7 +113,7 @@ function learn(p,days,k){const d=days[k],f=d.fb,w=d.wo,ch=[],say=(t,s)=>ch.push(
  if(w&&T.includes('pes')){let n=0;for(const e of w.ex)if(!e.rpe&&e.sets.some(s=>s.ok)&&exBy[e.id]&&exBy[e.id].k){e.rpe='x';n++}if(n)say('Mantenemos o bajamos el peso la próxima vez en lo que se sintió pesado.','autoreg')}
  if(T.includes('tie')){p.tie=(p.tie||0)+1;if(p.tie>=2&&(p.met||'mod')!='ss'&&!soft(p)){p.sug='ss';say('Van varias sesiones sin tiempo suficiente. Te sugerimos superseries: resultados parecidos en menos tiempo.','super')}else say('La próxima vez empieza por los 3 primeros ejercicios: son los que más aportan.','minimo')}
  if(T.includes('nog')&&f.no&&exBy[f.no]){p.no=uniq([...(p.no||[]),f.no]);say(`Sacamos ${exBy[f.no].n.toLowerCase()} de tu plan y ponemos otro que trabaje lo mismo.`,'var')}
- const z=(f.pain||[]);for(const x of z)addPain(p,k,x.z,x.lv);const rz=!z.length&&f.x?readPain(f.x):null;if(rz){addPain(p,k,rz,4);z.push({z:rz,lv:4})}
+ const z=(f.pain||[]);for(const x of z)addPain(p,k,x.z,x.lv);const rz=!z.length&&f.x?readPain(f.x):null;if(rz){const lv=typeof Mente=='object'&&Mente.painLv(f.x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''))||4;addPain(p,k,rz,lv);z.push({z:rz,lv})}
  for(const x of z)say(x.lv>=6?`Evitamos ejercicios que cargan ${ZN[x.z].toLowerCase()} por 10 días.`:x.lv>=4?`Bajamos la carga en ejercicios que cargan ${ZN[x.z].toLowerCase()} por 7 días.`:`Vigilamos tu ${ZN[x.z].toLowerCase()}. Con molestia leve sigues entrenando.`,PAINR[x.z].s[0]);
  if(f.e>=5||f.en===0)say('Tu próxima sesión baja un nivel de intensidad para que te recuperes.','fallo48');
  if(!ch.length)say('Tu plan va bien así. Seguimos subiendo repeticiones y peso con tus registros.','over');

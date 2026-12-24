@@ -25,11 +25,11 @@ const gait=(p,o={})=>{const D=Math.PI/180,inc=o.inc||0,L=(ph)=>{const H=cyc(GH,p
  const sw=Math.sin(2*Math.PI*(p+.22));return{h:[0,y],t:(o.lean||3),p:2,pw:5*sw,tw:-6*sw,hd:-2,F:[r.ax,y+r.ay,8],F2:[l.ax,y+l.ay,8],fp:r.ft,fp2:l.ft,tg:r.tg,tg2:l.tg,ti:inc,gp:[inc?14.9:0,Math.tan(inc*Math.PI/180)],fy:6,kn:3,kn2:3,kp:[1,.15,0],kp2:[1,.15,0],hm:'r',ar:[14-30*sw,-54+Math.abs(sw)*3,26],ar2:[14+30*sw,-54+Math.abs(sw)*3,26],th:[1,.25,0],ep:[-1,-.4,.25],ep2:[-1,-.4,.25],...(o.x||{})}};
 const X3={
 sq_bar:['quad glute','ham lowb','rack','bar rack',{eq:'bar',bal:[1.5,5],d:{f:[0,17],fy:20,at:[-10.5,6.5,37],th:TIN,ep:[-.8,-1,.2],sc:-.6},F:[{h:[1.5,101.4],t:6,hd:2},{h:[-20,53],t:37,p:34,hd:-24}]}],
-sq_gob:['quad glute','abs bi','','db|kb',{eq:'dbc',side:1,d:{f:[0,21],fy:28,hm:'e',hd3:[.16,.88,.44],th:[-1,.2,.05],at:[23,-2,5.6],ep:[.3,-1,.22]},F:[{h:[-1,101.4],t:2},{h:[-15,48],t:20,p:14,hd:-10,kn:30}]}],
+sq_gob:['quad glute','abs bi','','db|kb',{eq:'dbc',dsd:1,d:{f:[0,21],fy:28,hm:'e',hd3:[.16,.88,.44],th:[-1,.2,.05],at:[23,-2,5.6],ep:[.3,-1,.22]},F:[{h:[-1,101.4],t:2},{h:[-15,48],t:20,p:14,hd:-10,kn:30}]}],
 sq_air:['quad glute','ham','','',{d:{f:[0,17],fy:20,hm:'o'},F:[{h:[-1.5,101.5],t:1,ar:[4,-62,30],th:FW,ep:[-1,-.2,.2]},{h:[-22,53],t:38,p:34,hd:-26,ar:[63,4,20],th:[.1,1,0],ep:[-.3,-1,.4]}]}],
 press_leg:['quad glute','ham','legp','legp',{eq:'plat',d:{rest:1,h:[-38,38],hf:[2.2,2],t:-42,p:-44,hd:16,fp:135,fy:10,kn:16,a:[-36,31,29],th:FW,ep:[-.8,.1,1.6]},F:[{F:[20,101,16]},{F:[-5,76,16]}]}],
 lunge:['quad glute','ham','','db|kb',{eq:'db',...LUNGEX,d:HANG,F:LUNGE}],
-bulg:['quad glute','ham','low','db|kb',{eq:'db',d:{...HANG,f:[12,8],F2:[-47,48.2,8],pf2:58,kn2:2},F:[{h:[4,97],t:7,p:4},{h:[-9,61],t:19,p:12,hd:-8}]}],
+bulg:['quad glute','ham','low','db|kb',{eq:'db',d:{...HANG,f:[12,8],F2:[-47,48.2,8],pf2:58,kn2:2},F:[{h:[4,97],t:7,p:4},{h:[-9,61],t:19,p:12,hd:-8,pf2:20}]}],
 lunge_bw:['quad glute','ham','','',{...LUNGEX,d:{hm:'r',at:[4,-40,23],th:[-1,.3,0],ep:[-.45,.1,1]},F:LUNGE}],
 step:['quad glute','ham calf','step','',{d:{...HANG,hm:'r'},ts:[1.3,1.7],arc:[[0,40],[0,40]],F:[{h:[12,97],t:14,p:8,f:[36,10],gy:40,f2:[-4,10],gy2:0,fl2:14},{h:[40,142],t:2,f:[36,10],gy:40,f2:[36,10],gy2:40,fl2:0}]}],
 legext:['quad','','seat','legext',{eq:'roll',d:{rest:1,h:[-33,57],t:-14,p:-9,hd:8,a:[-30,46,25],th:FW,ep:[-1,.2,.4],kn:3},F:[{F:[5,13,10],pf:-4},{F:[59,65,10],pf:-10}]}],
