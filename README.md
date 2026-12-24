@@ -6,7 +6,7 @@ App web de entrenamiento y nutrición en español para iPhone, Android y computa
 
 - Evaluación inicial con objetivo, experiencia, si entrenas ahora, qué trabajaste en los últimos días, equipo, molestias, sueño, estrés y preferencias
 - Método elegido según esas respuestas, entre 16 comparados con estudios (Heavy Duty, volumen moderado, 5/3/1, pirámides, ondulante y más)
-- 102 ejercicios con un modelo humano 3D visto de lado, de frente y de espalda, más los que agregues tú
+- 196 ejercicios, 45 de ellos de abdomen, con un modelo humano 3D visto de lado, de frente y de espalda, más los que agregues tú
 - Inicio y término por ejercicio, cronómetro de descanso y alarma en plancha y cardio
 - Peso y repeticiones editables: la app ajusta las series que faltan y la siguiente sesión
 - Color por día: rojo al máximo, naranja a ritmo normal y verde claro relajado

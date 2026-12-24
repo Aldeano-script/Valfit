@@ -24,9 +24,11 @@ const eqKs=e=>{const n=(e.need||'').split(/[ |]/),c=['cab','lat','rowm'].some(x=
 const peS=(p,e)=>{const m=p.pe;if(!m||e.g=='cardio')return 0;const v=eqKs(e).map(x=>m[x]||0);return v.includes(-1)?-1:v.includes(1)?1:0};
 // los ejercicios agregados en diciembre de 2026 entran a la rotación automática en la siguiente etapa de 4 semanas, para no cambiar la que ya va a la mitad
 const XPD='2026-12-24',xpOf=p=>p.start>=XPD?p.start:addD(monday(p.start),(block(p,XPD)+1)*28);
-function pool(p,s,k){const nw=e=>!e.xt||e.po&&(p.pe?peS(p,e)>=0:!!k&&k>=xpOf(p));let a=EX.filter(e=>e.s==s&&nw(e)&&can(p,e)&&!(p.no||[]).includes(e.id));if(!a.length)a=EX.filter(e=>e.s==s&&!e.old&&can(p,e)&&!(p.no||[]).includes(e.id));if(p.pe){const g=a.filter(e=>peS(p,e)>0),b=a.filter(e=>peS(p,e)>=0);a=g.length?g:b.length?b:a}
+// los de abdomen agregados el 24 de diciembre (v4) también esperan a la siguiente etapa, tengas o no equipo preferido
+const XP4='2026-12-25',x4Of=p=>p.start>=XP4?p.start:addD(monday(p.start),(block(p,XP4)+1)*28);
+function pool(p,s,k){const nw=e=>!e.xt||e.po&&(e.v4?!!k&&k>=x4Of(p)&&(!p.pe||peS(p,e)>=0):p.pe?peS(p,e)>=0:!!k&&k>=xpOf(p));let a=EX.filter(e=>e.s==s&&nw(e)&&can(p,e)&&!(p.no||[]).includes(e.id));if(!a.length)a=EX.filter(e=>e.s==s&&!e.old&&can(p,e)&&!(p.no||[]).includes(e.id));if(p.pe){const g=a.filter(e=>peS(p,e)>0),b=a.filter(e=>peS(p,e)>=0);a=g.length?g:b.length?b:a}
  // rota solo entre los mejor calificados: compuestos en jalones y con carga cuando la persona ya tiene experiencia
- if(k&&k>=xpOf(p)&&a.length>2){const m=SG[s];if(m){a=[...a].sort((x,y)=>tier(x)-tier(y)||rk(y,m)-rk(x,m));if(s=='ve'&&a.filter(e=>e.cp).length>1)a=a.filter(e=>e.cp);if(p.lvl>0&&!['ve','co'].includes(s)&&a.filter(e=>e.e!='no').length>1)a=a.filter(e=>e.e!='no');const t=rk(a[0],m);a=a.filter((e,i)=>i<3||rk(e,m)>=t-1.6).slice(0,5)}}
+ if(k&&k>=xpOf(p)&&a.length>2){const m=SG[s];if(m){a=[...a].sort((x,y)=>tier(x)-tier(y)||rk(y,m)-rk(x,m));if(s=='ve'&&a.filter(e=>e.cp).length>1)a=a.filter(e=>e.cp);if(p.lvl>0&&!['ve','co'].includes(s)&&a.filter(e=>e.e!='no').length>1)a=a.filter(e=>e.e!='no');if(s=='co'&&k>=x4Of(p)){const v=new Set,x=[],y=[];for(const e of a)(v.has(movOf(e))?y:(v.add(movOf(e)),x)).push(e);a=x.length>2?x:[...x,...y]}const t=rk(a[0],m);a=a.filter((e,i)=>i<3||rk(e,m)>=t-1.6).slice(0,5)}}
  for(const t of[0,1]){const q=a.filter(e=>tier(e)<=t);if(q.length)return q}return a.sort((x,y)=>tier(x)-tier(y))}
 /* ---- Enfoque muscular: lo que la persona quiere desarrollar, lo rezagado y lo que ya destaca ---- */
 const FOC={pecho:'Pecho',espalda:'Espalda',hombro:'Hombros',biceps:'Bíceps',triceps:'Tríceps',core:'Abdomen',gluteo:'Glúteos',cuad:'Cuádriceps',isq:'Isquiotibiales',pant:'Pantorrillas'};
