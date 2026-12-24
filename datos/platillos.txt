@@ -1,0 +1,597 @@
+# Nombre;unidad gramos;ingrediente gramos,...;otros nombres      los gramos son los de una pieza o porción ya servida
+## tacos y antojitos
+Taco de carnitas;pieza 100;tortilla 28,carnitas 55,cebolla 8,zsalsaverde 9
+Taco de barbacoa;pieza 100;tortilla 28,barbacoa 55,cebolla 8,zsalsaroja 9
+Taco de cochinita pibil;pieza 100;tortilla 28,cochinita 60,zcebollamoradaencurtida 12
+Taco de birria;pieza 100;tortilla 28,deshebrada 45,aceitev 4,cebolla 8,zsalsaroja 15
+Taco de chorizo;pieza 85;tortilla 28,chorizo 42,cebolla 7,zsalsaverde 8
+Taco campechano;pieza 100;tortilla 28,arrachera 35,chorizo 20,cebolla 8,zsalsaroja 9;campechano
+Taco de lengua;pieza 95;tortilla 28,zlenguaderes 50,cebolla 8,zsalsaverde 9
+Taco de cabeza;pieza 95;tortilla 28,zcachetederes 50,cebolla 8,zsalsaverde 9;taco de cachete
+Taco de tripa;pieza 95;tortilla 28,ztripaderes 50,cebolla 8,zsalsaroja 9
+Taco de guisado;pieza 110;tortilla 28,arrozrojo 25,bistecm 57;taco de bistec a la mexicana
+Taco de chicharrón en salsa verde;pieza 105;tortilla 28,chicsalsa 77
+Taco de papa con chorizo;pieza 105;tortilla 28,papa 50,chorizo 22,aceitev 5
+Taco dorado de papa;pieza 70;tortilla 28,papa 32,aceitev 7,repollo 3;taco dorado
+Taco de frijol;pieza 65;tortilla 28,frijolref 35,aceitev 2
+Taco de rajas con crema;pieza 95;tortilla 28,rajas 67
+Taco de nopales;pieza 95;tortilla 28,ensnopal 67
+Taco de huevo;pieza 90;tortilla 28,huevo 55,aceitev 3,salsa 4
+Taco de arrachera;pieza 100;tortilla 28,arrachera 58,cebolla 6,zsalsaroja 8
+Taco de camarón;pieza 120;tharina 30,camaronemp 50,repollo 22,mayonesa 8,salsa 10
+Taco gobernador;pieza 130;tharina 35,camaron 45,oaxaca 25,poblano 15,mantequilla 5,cebolla 5
+Taco de aguacate;pieza 80;tortilla 28,aguacate 50,cebolla 2
+Taco de soya;pieza 95;tortilla 28,zfrijoldesoyatexturizad 60,cebolla 7
+Taco árabe;pieza 180;pita 60,cerdo 90,yogurt 15,chipotle 10,aceitev 5
+Taco de cecina;pieza 95;tortilla 28,zcecinafresca 45,nopal 14,zsalsaverde 8
+Costra de queso con carne;pieza 120;oaxaca 50,arrachera 50,tortilla 20;costra
+Volcán;pieza 105;tostada 18,arrachera 45,oaxaca 30,salsa 12;volcán de asada,volcán de pastor
+Vampiro de asada;pieza 120;tostada 22,arrachera 48,oaxaca 30,aguacate 12,salsa 8
+Quesadilla de tinga;pieza 125;harinam 60,oaxaca 20,deshebrada 28,jitomate 12,aceitev 5
+Quesadilla de chicharrón prensado;pieza 125;harinam 60,chicharron 20,salsa 30,oaxaca 10,aceitev 5
+Quesadilla de champiñones;pieza 120;harinam 60,oaxaca 25,zchampinoncocido 30,aceitev 5
+Quesadilla de papa;pieza 120;harinam 60,papa 48,chorizo 6,aceitev 6
+Quesadilla de harina con queso;pieza 80;tharina 40,oaxaca 38,aceitev 2;quesadilla de tortilla de harina
+Quesadilla de atún con queso;pieza 125;tharina 40,atun 45,manchego 28,jitomate 8,mayonesa 4;quesadilla de atún
+Quesadilla de pollo con queso;pieza 125;tharina 40,pollo 45,oaxaca 35,aceitev 5;quesadilla de pollo
+Quesadilla frita de queso;pieza 110;harinam 65,oaxaca 32,aceitev 13;quesadilla frita
+Sope de bistec;pieza 160;harinam 65,frijolref 25,res 35,lechuga 10,fresco 10,cremaacida 8,aceitev 7
+Sope de chorizo;pieza 155;harinam 65,frijolref 25,chorizo 30,lechuga 12,fresco 8,cremaacida 8,aceitev 7
+Sope sencillo;pieza 130;harinam 65,frijolref 30,lechuga 10,fresco 10,cremaacida 8,aceitev 7;sope,picada,garnacha,pellizcada,memela
+Gordita de frijol con queso;pieza 150;harinam 90,frijolref 35,fresco 18,aceitev 7;gordita de frijol
+Gordita de picadillo;pieza 160;harinam 90,picadillo 60,aceitev 10
+Gordita de nopales;pieza 155;harinam 90,ensnopal 57,aceitev 8
+Gordita de harina con guisado;pieza 150;tharina 65,bistecm 80,aceitev 5;gordita de harina
+Tlacoyo de haba;pieza 180;harinam 95,haba 50,nopal 25,fresco 10
+Tlacoyo de requesón;pieza 180;harinam 95,ricotta 50,nopal 25,salsa 10
+Huarache sencillo;pieza 230;harinam 130,frijolref 45,fresco 20,aceitev 10,salsa 25;huarache de frijol
+Panucho;pieza 130;harinam 50,frijolref 25,cochinita 35,zcebollamoradaencurtida 12,aceitev 8;panucho de cochinita
+Salbute;pieza 115;harinam 50,pollo 35,lechuga 12,zcebollamoradaencurtida 10,aceitev 8
+Papadzules;plato 320;tortilla 84,huevo 110,pepita 35,jitomate 80,aceite 5,epazote 6
+Pambazo;pieza 260;bolillo 85,papa 80,chorizo 35,lechuga 20,cremaacida 15,fresco 12,aceitev 13
+Molote;pieza 120;harinam 70,papa 25,chorizo 12,aceitev 13
+Chimichanga;pieza 230;tharina 75,deshebrada 85,frijolref 35,oaxaca 20,aceitev 15
+Taquito dorado de pollo;pieza 45;tortilla 18,pollo 20,aceitev 7;tacos dorados de pollo,taco dorado de pollo
+Flauta de res;pieza 75;tortilla 28,deshebrada 26,aceitev 7,lechuga 7,cremaacida 7
+Flautas ahogadas;plato 380;tortilla 84,pollo 80,aceitev 20,salsa 170,cremaacida 26
+Tostada de pata;pieza 130;tostada 15,zpatadepollo 0,zmanitadecerdo 45,frijolref 25,lechuga 20,cremaacida 10,salsa 15
+Tostada de pollo;pieza 130;tostada 15,pollo 45,frijolref 25,lechuga 20,cremaacida 10,fresco 5,salsa 10;tostada preparada
+Tostada de atún;pieza 110;tostada 15,atunf 55,aguacate 20,mayonesa 12,pepino 8
+Tostada de frijol con queso;pieza 95;tostada 15,frijolref 45,fresco 15,lechuga 20
+Tostada de salpicón;pieza 125;tostada 15,deshebrada 50,lechuga 25,jitomate 20,aguacate 10,aceite 5
+Tostada de camarón;pieza 125;tostada 15,camaron 55,jitomate 25,aguacate 20,mayonesa 10
+Tostada de aguacate;pieza 90;tostada 15,aguacate 55,jitomate 20
+Infladita;pieza 90;harinam 45,frijolref 25,aceitev 12,fresco 8
+Enchiladas suizas;plato 400;tortilla 84,pollo 90,salsa 130,cremaacida 40,manchego 46,aceitev 10
+Enchiladas de mole;plato 390;tortilla 84,pollo 90,zmolepreparado 180,fresco 20,aceitev 8,cebolla 8;enmoladas
+Enchiladas potosinas;plato 220;harinam 120,fresco 45,chileseco 6,aceitev 20,cremaacida 20,cebolla 9
+Enchiladas mineras;plato 420;tortilla 84,fresco 60,papa 120,zanahoria 80,chileseco 10,aceitev 20,lechuga 46
+Enchiladas de pollo rojas;plato 390;tortilla 84,pollo 90,zsalsaroja 140,cremaacida 26,fresco 25,aceitev 15,cebolla 10;enchiladas rojas,enchiladas rojas de pollo
+Chilaquiles verdes sencillos;plato 320;totopo 80,zsalsaverde 180,cremaacida 25,fresco 25,cebolla 10;chilaquiles verdes
+Chilaquiles rojos sencillos;plato 320;totopo 80,zsalsaroja 180,cremaacida 25,fresco 25,cebolla 10;chilaquiles rojos
+Chilaquiles con bistec;plato 400;totopo 80,salsa 170,res 90,cremaacida 25,fresco 25,cebolla 10;chilaquiles con carne
+Chilaquiles con cecina;plato 390;totopo 80,salsa 170,zcecinafresca 80,cremaacida 25,fresco 25,cebolla 10
+Chilaquiles con huevo;plato 400;totopo 75,salsa 170,huevofrito 92,cremaacida 25,fresco 25
+Enfrijoladas con pollo;plato 390;tortilla 84,frijolref 160,pollo 80,fresco 30,cremaacida 20,aceitev 8
+Pastel azteca;porción 320;tortilla 75,pollo 80,salsa 90,elote 25,cremaacida 25,oaxaca 35;budín azteca
+Tamal de rajas con queso;pieza 140;harinam 80,manteca 12,oaxaca 22,poblano 26;tamal de rajas
+Tamal verde de pollo;pieza 140;harinam 80,manteca 12,pollo 28,zsalsaverde 20;tamal verde
+Tamal rojo de cerdo;pieza 140;harinam 80,manteca 12,cerdo 28,zsalsaroja 20;tamal rojo
+Tamal de mole;pieza 140;harinam 80,manteca 12,pollo 25,zmoleenpasta 10,caldo 13
+Tamal oaxaqueño;pieza 220;harinam 130,manteca 18,pollo 42,zmoleenpasta 14,caldo 16;tamal en hoja de plátano
+Tamal de elote;pieza 130;elote 95,mantequilla 10,azucar 10,harinam 15;uchepo
+Tamal de frijol;pieza 140;harinam 85,manteca 12,frijolref 43
+Tamal de chocolate;pieza 130;harinam 80,manteca 10,azucar 20,chocopolvo 20
+Corunda;pieza 90;harinam 75,manteca 10,ricotta 5
+Zacahuil;porción 250;harinam 150,manteca 20,cerdo 60,chileseco 10,caldo 10
+Elote con mayonesa y queso;pieza 200;elote 160,mayonesa 20,cotija 20;elote en vara
+Esquites con mayonesa y queso;vaso 240;elote 185,mayonesa 25,cotija 20,limon 10;esquites preparados,elote en vaso
+Burrito de deshebrada;pieza 230;tharina 80,deshebrada 110,frijolref 40
+Burrito de asada;pieza 260;tharina 80,arrachera 100,frijolref 40,aguacate 25,salsa 15
+Burrito de pollo;pieza 250;tharina 80,pollo 90,frijolref 40,arroz 30,salsa 10
+Burrito de chile relleno;pieza 260;tharina 80,chileq 150,frijolref 30
+Burrito de machaca con huevo;pieza 220;tharina 80,huevosm 110,frijolref 30
+Burrito de desayuno;pieza 240;tharina 80,huevo 85,papa 40,tocino 15,cheddar 20
+Burrito bowl;plato 420;arroz 150,frijol 80,pollo 100,guacamole 40,salsa 50;tazón de burrito
+Banderilla;pieza 90;salchicha 40,hotcake 40,aceitev 10;corn dog
+Banderilla coreana;pieza 120;mozza 45,hotcake 50,panblanco 12,aceitev 13
+Papa rellena;pieza 300;papa 210,cheddar 30,tocino 15,cremaacida 25,mantequilla 10,jamon 10;papa asada con todo
+Papas con chorizo;plato 220;papa 160,chorizo 50,aceitev 10
+Papas bravas;porción 200;papa 160,aceitev 18,catsup 22
+Papas a la francesa con queso;porción 180;papafrita 130,zquesoamarilloparanacho 50;papas con queso,cheese fries
+Papas a la francesa con carne;porción 280;papafrita 140,arrachera 70,oaxaca 40,cremaacida 20,salsa 10;carne asada fries
+Salchipulpos;porción 200;salchichac 90,papafrita 85,catsup 25;salchipapas
+Nachos con carne;porción 280;totopo 90,molida80 70,zquesoamarilloparanacho 70,frijolref 40,jalapeno 10;nachos supremos
+## tortas y panes
+Torta de jamón;pieza 230;bolillo 100,jamon 55,aguacate 25,jitomate 25,mayonesa 12,lechuga 13
+Torta de pierna;pieza 270;bolillo 100,cerdo 85,aguacate 25,jitomate 20,mayonesa 12,frijolref 28
+Torta de pastor;pieza 280;bolillo 100,zcarnealpastor 95,pina 20,cebolla 15,aguacate 25,oaxaca 25
+Torta de asada;pieza 280;bolillo 100,arrachera 95,frijolref 30,aguacate 25,jitomate 20,mayonesa 10;torta de bistec
+Torta de pollo;pieza 270;bolillo 100,pollo 90,aguacate 25,jitomate 25,mayonesa 12,lechuga 18
+Torta de milanesa de pollo;pieza 320;bolillo 105,milpollo 110,aguacate 30,jitomate 25,mayonesa 12,frijolref 25,oaxaca 13
+Torta de huevo con jamón;pieza 250;bolillo 100,huevosj 110,frijolref 25,aguacate 15;torta de huevo
+Torta de chilaquiles;pieza 290;bolillo 100,chilaq 170,cremaacida 20;tecolota
+Torta de cochinita;pieza 250;bolillo 100,cochinita 110,zcebollamoradaencurtida 20,frijolref 20
+Torta de carnitas;pieza 250;bolillo 100,carnitas 100,aguacate 25,salsa 25
+Torta de lomo;pieza 260;bolillo 100,cerdo 85,crema 0,frijolref 35,cebolla 15,aguacate 25;torta de lomo adobado
+Torta de salchicha;pieza 240;bolillo 100,salchichac 80,mayonesa 12,jitomate 25,aguacate 23
+Torta de chorizo con huevo;pieza 250;bolillo 100,huevosch 110,frijolref 40
+Torta de atún;pieza 250;bolillo 100,ensatun 110,lechuga 15,jitomate 25
+Torta hawaiana;pieza 290;bolillo 100,jamon 55,oaxaca 45,pina 45,mayonesa 12,jitomate 33
+Cemita poblana;pieza 380;bolillo 120,milanesa 110,oaxaca 60,aguacate 60,cebolla 15,chipotle 15;cemita
+Lonche;pieza 230;bolillo 100,jamonc 50,panela 30,aguacate 25,mayonesa 10,jitomate 15
+Guacamaya;pieza 230;bolillo 100,chicharron 35,salsa 60,aguacate 35
+Sándwich de jamón y queso;pieza 140;panblanco 56,jamon 35,amarillo 21,mayonesa 10,jitomate 18;sándwich,sándwich de jamón
+Sándwich de jamón y queso integral;pieza 150;pan 60,jamon 40,panela 25,jitomate 20,mostaza 5
+Sándwich de queso a la plancha;pieza 115;panblanco 56,cheddar 48,mantequilla 11;grilled cheese,sándwich de queso
+Sándwich de huevo;pieza 160;panblanco 56,huevo 80,mayonesa 14,lechuga 10
+Sándwich de crema de cacahuate y mermelada;pieza 110;panblanco 56,crema 32,mermelada 22;sándwich de cacahuate
+Sándwich de pavo;pieza 170;pan 60,zpavoahumado 55,panela 25,lechuga 10,jitomate 20
+Sándwich cubano;pieza 260;baguette 90,cerdo 65,jamonc 45,zquesosuizo 35,mostaza 10,mantequilla 15
+Baguette de jamón y queso;pieza 240;baguette 110,jamonc 55,manchego 35,lechuga 15,jitomate 25
+Panini de pollo con pesto;pieza 230;baguette 95,pollo 75,mozza 35,zsalsapesto 25;panini,chapata de pollo
+Bagel con queso crema;pieza 135;bagel 100,quesocrema 35
+Bagel con salmón;pieza 185;bagel 100,salmonah 50,quesocrema 35
+Croissant de jamón y queso;pieza 130;croissant 70,jamonc 30,manchego 30;cuernito de jamón y queso,cuernito con jamón
+Tostada francesa con fruta;porción 220;crepa 130,fresa 50,jarabe 25,platano 15;pan francés con fruta
+Pan con mantequilla y mermelada;rebanada 45;panblanco 27,mantequilla 5,mermelada 13;pan con mermelada
+Pan con crema de cacahuate;rebanada 45;pan 30,crema 15;tostada de crema de cacahuate
+Pan tostado con aguacate;pieza 100;pan 40,aguacate 55,limon 5;avocado toast,tostada de aguacate en pan
+Avocado toast con huevo;pieza 150;pan 40,aguacate 50,huevo 55,aceite 5;pan con aguacate y huevo
+Hot dog con tocino;pieza 170;bollo 45,salchichac 50,tocino 15,mayonesa 12,catsup 15,jitomate 20,cebolla 13;dogo,jocho,hot dog estilo sonora
+Hamburguesa con queso;pieza 210;bollo 55,molida80 90,amarillo 21,lechuga 10,jitomate 20,mayonesa 14;cheeseburger
+Hamburguesa con tocino y queso;pieza 240;bollo 58,molida80 100,amarillo 21,tocino 16,lechuga 10,jitomate 20,mayonesa 15;hamburguesa bbq
+Hamburguesa hawaiana;pieza 260;bollo 58,molida80 90,amarillo 21,pina 40,jamon 25,mayonesa 14,lechuga 12
+Hamburguesa de pollo a la plancha;pieza 220;bollo 58,pollo 110,lechuga 12,jitomate 25,mayonesa 15
+Hamburguesa de camarón;pieza 230;bollo 58,camaronemp 110,lechuga 20,mayonesa 22,jitomate 20
+Hamburguesa de portobello;pieza 220;bollo 58,zportobello 100,mozza 30,lechuga 12,jitomate 20
+Hamburguesa vegetariana con pan;pieza 230;bollo 58,zhamburguesavegetal 113,lechuga 14,jitomate 25,mayonesa 20
+Sloppy joe;pieza 220;bollo 58,molida80 100,catsup 40,cebolla 22
+## huevos y desayunos
+Huevos a la mexicana;plato 190;huevo 120,jitomate 45,cebolla 15,jalapeno 4,aceitev 6;huevo a la mexicana
+Huevos divorciados;plato 280;huevofrito 92,tortilla 56,zsalsaverde 50,zsalsaroja 50,frijolref 32
+Huevos motuleños;plato 340;huevofrito 92,tostada 24,frijolref 70,jamon 30,chicharo 30,platanofr 44,salsa 50
+Huevos ahogados;plato 330;huevo 110,salsa 180,nopal 40
+Huevos con salchicha;plato 180;huevo 115,salchicha 58,aceitev 7;huevo con salchicha
+Huevos con tocino;plato 160;huevo 115,tocino 40,aceitev 5;huevo con tocino
+Huevos con nopales;plato 200;huevo 115,nopal 78,aceitev 7;nopales con huevo
+Huevos con ejotes;plato 200;huevo 115,ejote 78,aceitev 7;huevo con ejotes
+Huevos con papas;plato 210;huevo 115,papa 85,aceitev 10
+Huevos con frijoles;plato 210;huevo 115,frijolref 88,aceitev 7;huevos tirados
+Huevos con espinacas;plato 190;huevo 115,espinaca 69,aceitev 6;huevo con espinacas
+Huevos con champiñones;plato 190;huevo 115,champ 69,aceitev 6
+Huevos con queso;plato 160;huevo 115,oaxaca 39,aceitev 6;huevo con queso
+Huevos con chilorio;plato 180;huevo 110,carnitas 65,aceitev 5
+Huevos en salsa verde;plato 250;huevo 115,zsalsaverde 128,aceitev 7;huevos en salsa
+Huevos benedictinos;porción 230;huevo 100,bagel 55,jamonc 40,mantequilla 25,zyemadehuevo 10
+Huevos al albañil;plato 260;huevo 115,zsalsaroja 105,fresco 33,aceitev 7
+Migas con huevo;plato 210;huevo 110,tortilla 50,jitomate 35,aceitev 15;migas
+Omelette de champiñones;pieza 190;huevo 120,champ 45,oaxaca 20,mantequilla 5
+Omelette de espinacas;pieza 190;huevo 120,espinaca 45,panela 20,mantequilla 5
+Omelette de claras;pieza 180;clara 140,espinaca 35,aceitev 5;omelette de claras con verdura
+Omelette vegetariano;pieza 210;huevo 120,pimiento 35,champ 30,oaxaca 20,mantequilla 5
+Frittata;rebanada 150;huevo 95,espinaca 25,oaxaca 20,papa 10
+Quiche;rebanada 150;huevo 45,cremaacida 35,manchego 25,jamonc 15,harina 0,mantequilla 12,panblanco 18;quiche lorraine
+Machaca con huevo y tortillas;plato 260;huevosm 200,tharina 60
+Hot cakes con miel y mantequilla;plato 230;hotcake 180,jarabe 40,mantequilla 10;hot cakes con miel,pancakes con maple
+Hot cakes de avena;plato 180;avena 50,clara 70,platano 60;hotcakes de avena,pancakes de avena
+Hot cakes de proteína;plato 180;hotcake 90,whey 30,clara 60;pancakes de proteína
+Waffles con fruta;plato 220;waffle 130,fresa 60,jarabe 30
+Crepa de jamón y queso;pieza 170;hotcake 80,jamonc 40,manchego 40,mantequilla 10;crepas saladas
+Avena con fruta;taza 300;avenaleche 220,platano 50,fresa 30;avena con plátano
+Avena con canela y miel;taza 260;avenaleche 240,miel 20
+Avena con proteína;taza 300;avenaleche 270,whey 30;proats
+Yogur con granola;taza 220;yogurtn 180,granola 40;yogurt con granola
+Yogur griego con fruta y granola;taza 250;yogurt 170,fresa 50,granola 30;yogurt griego con fruta,parfait
+Tazón de açaí;tazón 350;zacaienpulpa 150,platano 100,granola 40,fresa 60;açaí bowl
+Smoothie bowl;tazón 350;platano 120,fresa 100,yogurt 90,granola 40
+Cereal con leche;tazón 280;cornflakes 40,lechent 240;zucaritas con leche,hojuelas de maíz con leche
+Cereal de chocolate con leche;tazón 280;zcerealdechocolate 40,lechent 240
+Cereal con leche descremada;tazón 280;cornflakes 40,leche 240
+Granola con leche;tazón 250;granola 60,lechent 190
+Pudín de chía;vaso 220;chia 30,leche 170,miel 10,fresa 10;chia pudding
+Pan dulce con café con leche;porción 310;concha 70,cafeleche 240
+## sopas y caldos
+Caldo tlalpeño;tazón 420;pollo 70,garbanzo 50,chipotle 5,zanahoria 40,aguacate 25,caldo 225,oaxaca 5
+Caldo de camarón;tazón 400;camaron 80,papa 50,zanahoria 40,chileseco 6,aceitev 4,caldo 220
+Caldo de pescado;tazón 420;tilapia 110,papa 50,zanahoria 40,jitomate 40,caldo 180
+Siete mares;tazón 450;zmariscosmixtoscocidos 150,tilapia 50,jitomate 60,papa 40,caldo 150;caldo de siete mares,sopa de mariscos,cazuela de mariscos
+Caldo de queso;tazón 380;papa 100,fresco 60,poblano 40,jitomate 50,leche 60,caldo 70
+Caldo de birria;tazón 400;birria 400;consomé de birria
+Consomé de barbacoa;tazón 300;cordero 25,garbanzo 30,arroz 25,caldo 215,manteca 5;consomé
+Consomé de pollo;tazón 300;caldo 285,pollo 15;caldito de pollo
+Mole de olla;tazón 450;deshebrada 90,elote 70,calabacita 50,ejote 40,chileseco 8,caldo 192;mole de olla de res
+Cocido de res;tazón 450;deshebrada 90,papa 50,zanahoria 50,repollo 50,elote 60,caldo 150;puchero
+Carne en su jugo;tazón 400;res 110,frijol 90,tocino 15,tomatillo 50,caldo 135
+Pozole blanco;tazón 450;maizpoz 170,cerdo 90,lechuga 25,rabano 15,caldo 150
+Pozole de pollo;tazón 450;maizpoz 170,pollo 90,lechuga 25,rabano 15,caldo 150
+Menudo blanco;tazón 420;zpanzaderes 140,maizpoz 90,caldo 185,cebolla 5
+Sopa de pasta con verduras;tazón 300;pasta 90,zanahoria 30,calabacita 30,jitomate 40,aceitev 5,caldo 105;sopa de letras,sopa de estrellitas,sopa de codito,sopa aguada
+Sopa de fideo seco;plato 220;pasta 140,jitomate 40,cremaacida 15,fresco 10,aceitev 10,chipotle 5;fideo seco
+Sopa de frijol con tortilla;tazón 330;frijol 150,totopo 25,cremaacida 15,fresco 10,caldo 130;sopa tarasca
+Sopa de lima;tazón 350;pollo 65,totopo 25,jitomate 40,lima 0,zlimadulce 15,caldo 205
+Sopa azteca con pollo;tazón 380;totopo 40,pollo 50,jitomate 100,aguacate 25,fresco 20,cremaacida 12,caldo 133;sopa azteca
+Sopa de hongos;tazón 320;champ 130,cebolla 20,aceitev 5,caldo 165
+Sopa de flor de calabaza;tazón 320;flordecal 70,elote 40,calabacita 40,aceitev 4,caldo 166
+Sopa de habas;tazón 330;haba 180,jitomate 30,aceite 5,caldo 115
+Sopa de garbanzo;tazón 330;garbanzo 130,jitomate 40,zanahoria 30,aceite 5,caldo 125
+Sopa de papa;tazón 330;papa 150,cebolla 15,leche 80,mantequilla 6,caldo 79
+Sopa minestrone;tazón 330;pasta 40,frijol 40,zanahoria 30,calabacita 40,jitomate 50,aceite 5,caldo 125;minestrone
+Sopa de cebolla;tazón 330;cebolla 110,panblanco 25,zquesosuizo 25,mantequilla 10,caldo 160
+Sopa miso;tazón 250;zmiso 15,tofu 35,zalgawakame 5,caldo 195;sopa de miso
+Sopa wantán;tazón 350;ravioles 0,zravioles 80,bruselas 0,caldo 250,camaron 20;sopa wonton
+Sopa instantánea preparada;vaso 300;ramen 64,caldo 236;maruchan,sopa maruchan,maruchan de camarón,sopa maruchan de camarón,maruchan de pollo,sopa maruchan de pollo,maruchan de res,sopa maruchan de res,vaso de maruchan,cup noodles,sopa nissin
+Ramen de pollo;tazón 550;zfideoschinos 170,pollo 70,huevo 50,germen 30,caldo 225,zaceitedeajonjoli 5
+Pho;tazón 600;fideoarroz 180,res 80,germen 40,caldo 300;pho de res
+Tom yum;tazón 350;camaron 80,champ 40,jitomate 40,caldo 185,limon 5
+Gazpacho;tazón 280;jitomate 170,pepino 45,pimiento 30,aceite 10,panblanco 15,cebolla 10
+Crema de champiñones;tazón 280;champ 90,lechent 100,mantequilla 10,atolemaiz 8,caldo 72
+Crema de brócoli;tazón 280;brocoli 110,lechent 90,mantequilla 9,atolemaiz 6,caldo 65;crema de brócoli con queso
+Crema de zanahoria;tazón 280;zanahoria 120,lechent 70,mantequilla 8,caldo 82
+Crema de calabaza;tazón 280;calabaza 150,lechent 70,mantequilla 8,caldo 52;crema de calabacita
+Crema de poblano;tazón 280;poblano 80,elote 30,lechent 110,mantequilla 9,atolemaiz 6,caldo 45;crema de chile poblano
+Crema de espárragos;tazón 280;esparrago 110,lechent 90,mantequilla 9,atolemaiz 6,caldo 65
+Crema de papa;tazón 280;papa 130,lechent 90,mantequilla 9,caldo 51
+Crema de tomate;tazón 280;jitomate 160,lechent 60,mantequilla 8,azucar 4,caldo 48;crema de jitomate
+Crema de frijol;tazón 280;frijolref 150,lechent 50,caldo 80
+Crema de almeja;tazón 280;almeja 45,papa 60,lechent 120,mantequilla 9,tocino 6,caldo 40;clam chowder
+## guisados con pollo
+Pollo en salsa verde;plato 260;muslo 140,zsalsaverde 115,aceitev 5
+Pollo en salsa roja;plato 260;muslo 140,zsalsaroja 115,aceitev 5;pollo en chile rojo
+Pollo a la mexicana;plato 250;pollo 140,jitomate 70,cebolla 25,jalapeno 7,aceitev 8
+Pollo en chipotle;plato 260;pollo 140,cremaacida 60,chipotle 15,leche 37,aceitev 8;pollo al chipotle,pollo en crema de chipotle,pechuga al chipotle
+Pollo con crema y champiñones;plato 260;pollo 140,champ 50,cremaacida 60,mantequilla 10;pechuga en crema de champiñones,pollo con champiñones
+Pollo en crema poblana;plato 270;pollo 140,poblano 50,cremaacida 60,elote 15,aceitev 5;pechuga en salsa poblana
+Pollo en pipián;plato 270;pollo 140,zpipianpreparado 130
+Pollo en mole;plato 260;pollo 140,zmolepreparado 120;mole con pollo,pollo con mole
+Pollo en adobo;plato 230;muslo 150,zadobo 72,aceitev 8;pollo adobado
+Pollo pibil;plato 230;muslo 150,zachioteenpasta 15,naranja 45,zcebollamoradaencurtida 15,aceitev 5
+Pollo al ajillo;plato 190;pollo 155,ajo 10,aceite 15,chileseco 10
+Pollo con verduras;plato 300;pollo 130,brocoli 55,zanahoria 50,calabacita 55,aceite 10;pollo con brócoli
+Pollo al limón;plato 190;pollo 160,limon 15,aceite 10,ajo 5
+Pollo al horno con papas;plato 320;polloasado 170,papa 135,aceite 10,zanahoria 5;pollo horneado
+Pollo a la barbecue;plato 200;muslo 150,bbq 50;pollo bbq
+Pollo agridulce;plato 280;pollofrito 130,zsalsaagridulce 80,pimiento 35,pina 35
+Pollo a la naranja;plato 260;pollofrito 170,zsalsaagridulce 80,naranja 10;pollo naranja,orange chicken
+Pollo teriyaki;plato 220;pollo 170,zsalsateriyaki 40,aceitev 10
+Pollo kung pao;plato 270;pollo 130,cacahuate 20,pimiento 60,soyasalsa 20,aceitev 12,azucar 8,cebolla 20
+Pollo cordon bleu;pieza 220;pollo 130,jamonc 30,zquesosuizo 25,panblanco 20,aceitev 15
+Pollo parmesana;plato 280;milpollo 170,mozza 40,zsalsaparapasta 70;pollo a la parmesana
+Pechuga rellena;pieza 220;pollo 150,panela 35,espinaca 30,aceitev 5;pechuga rellena de queso y espinacas
+Pechuga empanizada;pieza 150;milpollo 150;pechuga de pollo empanizada
+Pollo rostizado con papas;porción 350;polloasado 200,papa 130,aceitev 10,tortilla 10
+Tinga de pollo;porción 200;pollo 110,jitomate 50,cebolla 25,chipotle 8,aceitev 7;tinga
+Salpicón de pollo;plato 220;pollo 100,lechuga 50,jitomate 40,aguacate 20,aceite 10
+Ensalada de pollo con mayonesa;taza 200;pollo 90,papa 40,mayonesa 30,zanahoria 25,chicharo 15;ensalada de pollo
+Alitas buffalo;orden 220;alita 185,zsalsabuffaloparaalitas 35;alitas picantes,alitas enchiladas
+Alitas bbq;orden 220;alita 180,bbq 40
+Alitas mango habanero;orden 220;alita 180,zsalsaagridulce 40
+Boneless bbq;orden 230;zboneless 190,bbq 40;boneless buffalo,boneless con salsa
+Mole de guajolote;plato 280;pavo 140,zmolepreparado 140;pavo en mole
+Pavo relleno;porción 250;pavo 140,panblanco 50,tocino 10,manzana 30,mantequilla 10,caldo 10;pavo navideño
+Mixiote de pollo;pieza 220;muslo 150,nopal 40,chileseco 8,aceitev 5,cebolla 17;mixiote,mixiote de pollo en penca
+Mixiote de carnero;pieza 220;cordero 150,nopal 40,chileseco 8,aceitev 5,cebolla 17;mixiote de borrego,mixiote de res
+## guisados con res
+Bistec encebollado;plato 200;res 140,cebolla 50,aceitev 10
+Bistec en salsa verde;plato 260;res 140,zsalsaverde 80,papa 32,aceitev 8;carne en salsa verde
+Bistec en salsa roja;plato 260;res 140,zsalsaroja 80,papa 32,aceitev 8;carne en salsa roja,carne en chile rojo
+Bistec en pasilla;plato 260;res 140,chileseco 12,salsa 68,papa 32,aceitev 8;carne en chile pasilla
+Bistec con nopales;plato 270;res 140,nopal 90,salsa 30,aceitev 10
+Bistec con papas;plato 280;res 140,papa 100,salsa 30,aceitev 10;carne con papas,bisteces con papas
+Tinga de res;porción 200;deshebrada 110,jitomate 50,cebolla 25,chipotle 8,aceitev 7
+Salpicón de res;plato 220;deshebrada 100,lechuga 45,jitomate 40,aguacate 25,aceite 10;salpicón
+Ropa vieja;plato 240;deshebrada 140,pimiento 45,jitomate 40,aceite 8,cebolla 7
+Machaca con verdura;plato 170;cecina 45,jitomate 65,cebolla 35,poblano 17,aceitev 8;machaca guisada
+Carne asada con guarnición;plato 380;arrachera 170,frijol 80,guacamole 50,nopal 50,tortilla 30;plato de carne asada
+Carne tampiqueña;plato 420;arrachera 150,enchroja 120,frijolref 60,guacamole 50,rajas 40;tampiqueña
+Puntas de res a la mexicana;plato 250;res 140,jitomate 65,cebolla 25,poblano 12,aceitev 8
+Puntas al albañil;plato 260;res 130,chorizo 20,salsa 90,cebolla 15,aceitev 5
+Fajitas de res;plato 250;arrachera 145,pimiento 60,cebolla 35,aceitev 10;fajitas
+Fajitas mixtas;plato 280;arrachera 75,pollo 75,pimiento 70,cebolla 45,aceitev 15
+Alambre de pollo;plato 260;pollo 130,oaxaca 40,pimiento 45,cebolla 25,tocino 12,aceitev 8
+Alambre de pastor;plato 270;zcarnealpastor 140,oaxaca 45,pimiento 40,cebolla 25,pina 20
+Albóndigas en salsa de jitomate;plato 300;molida80 130,arroz 25,huevo 15,jitomate 126,aceitev 4;albóndigas
+Albóndigas de pollo;plato 290;zpollomolido 130,arroz 25,huevo 15,jitomate 116,aceitev 4
+Carne molida con papas;plato 250;molida 130,papa 75,jitomate 38,aceitev 7;molida con papas,picadillo con papas
+Pastel de carne;rebanada 150;molida80 110,panblanco 15,huevo 12,catsup 13;meatloaf
+Tortitas de carne;pieza 80;molida80 60,panblanco 8,huevo 8,aceitev 4;tortita de carne,carne para hamburguesa
+Tortitas de carne en salsa;plato 260;molida80 120,huevo 20,salsa 110,aceitev 10
+Milanesa con ensalada y papas;plato 380;milanesa 150,papafrita 110,lechuga 70,jitomate 50
+Milanesa napolitana;pieza 230;milanesa 150,mozza 40,jamonc 20,zsalsaparapasta 20
+Estofado de res;plato 320;deshebrada 130,papa 70,zanahoria 50,vinotinto 20,jitomate 45,aceite 5;res en caldo con verduras,guiso de res
+Carne a la bourguignon;plato 320;deshebrada 140,champ 45,zanahoria 45,vinotinto 50,tocino 12,mantequilla 8,cebolla 20
+Stroganoff;plato 320;res 110,champ 45,cremaacida 50,pasta 105,mantequilla 10;strogonoff,res stroganoff
+Carne con chile;tazón 300;molida80 100,frijol 100,jitomate 85,cebolla 15;chili con carne
+Res con brócoli;plato 280;res 120,brocoli 120,soyasalsa 18,aceitev 12,atolemaiz 5,ajo 5;beef and broccoli
+Mongolian beef;plato 260;res 160,soyasalsa 25,azucar 20,aceitev 15,cebolla 40
+Hígado encebollado;plato 190;higadores 130,cebolla 50,aceitev 10
+Barbacoa de res;porción 150;deshebrada 135,chileseco 5,manteca 10
+Discada;plato 250;arrachera 90,chorizo 30,tocino 25,salchichac 25,pimiento 35,cebolla 30,jitomate 15
+Aporreadillo;plato 260;zcecinafresca 60,huevo 90,salsa 105,aceitev 5
+Filete de res con papas;plato 330;filete 180,papa 140,mantequilla 10;corte con papa al horno
+Parrillada mixta;plato 400;arrachera 130,pollo 90,chorizo 45,cebolla 35,nopal 60,tortilla 40;parrillada
+Brochetas de res;pieza 130;res 90,pimiento 20,cebolla 15,aceite 5;brocheta de carne
+Brochetas de pollo;pieza 130;pollo 90,pimiento 20,cebolla 15,aceite 5;brocheta de pollo
+## guisados con cerdo
+Cerdo en salsa verde;plato 260;cerdo 140,zsalsaverde 115,aceitev 5;puerco en salsa verde,carne de puerco en salsa verde
+Cerdo en salsa roja;plato 260;cerdo 140,zsalsaroja 115,aceitev 5;puerco en salsa roja
+Cerdo con verdolagas;plato 280;cerdo 140,verdolaga 70,zsalsaverde 65,aceitev 5;verdolagas con carne de puerco,verdolagas con puerco
+Cerdo en adobo;plato 240;cerdo 150,zadobo 80,aceitev 10;adobo de puerco
+Asado de boda;plato 240;cerdo 145,chileseco 18,naranja 30,manteca 12,caldo 35;asado de puerco
+Chilorio;porción 150;cerdo 120,chileseco 10,manteca 14,ajo 6
+Lomo en salsa de ciruela;plato 230;cerdo 145,zciruelapasa 30,azucar 10,caldo 40,mantequilla 5;lomo de cerdo en salsa
+Lomo al horno;plato 180;cerdo 170,aceite 10;lomo adobado
+Pierna adobada;plato 200;zpiernadecerdo 160,zadobo 35,aceitev 5
+Chuleta ahumada;pieza 100;jamonc 90,manteca 5,azucar 5
+Chuletas en salsa;plato 240;chuleta 140,salsa 95,aceitev 5;chuleta en salsa verde
+Costillas bbq;porción 250;costilla 195,bbq 55;costillas a la bbq,ribs
+Costillas en salsa roja;plato 280;costilla 150,zsalsaroja 125,aceitev 5
+Longaniza en salsa verde;plato 230;zlonganiza 110,zsalsaverde 120
+Chorizo con papas;plato 200;chorizo 70,papa 120,aceitev 10
+Cochinita pibil con arroz y frijoles;plato 380;cochinita 150,arroz 110,frijol 90,zcebollamoradaencurtida 30
+Pork belly;porción 120;zcueritos 0,tocino 40,cerdo 65,manteca 15;panceta
+Rollo primavera;pieza 70;repollo 28,cerdo 14,harina 0,panblanco 18,aceitev 10;rollito primavera,egg roll
+## pescados y mariscos
+Pescado a la veracruzana;plato 280;huachi 150,jitomate 80,aceituna 15,cebolla 25,aceite 10
+Pescado empanizado;pieza 160;tilapia 110,panblanco 25,huevo 10,aceitev 15;filete empanizado,filete de pescado empanizado
+Pescado al mojo de ajo;pieza 170;tilapia 150,ajo 8,mantequilla 12;filete al mojo de ajo
+Pescado a la diabla;plato 220;tilapia 150,chipotle 15,catsup 25,salsa 20,mantequilla 10
+Pescado al ajillo;plato 180;tilapia 150,ajo 10,aceite 12,chileseco 8
+Pescado zarandeado;porción 220;huachi 180,mayonesa 18,chileseco 8,soyasalsa 14;zarandeado
+Pescado en salsa verde;plato 250;tilapia 150,zsalsaverde 95,aceitev 5
+Pescado tikin xic;porción 220;huachi 185,zachioteenpasta 15,naranja 15,aceite 5;tikin xic
+Pescado frito;pieza 220;mojarra 220
+Fish and chips;plato 330;palitopes 170,papafrita 140,mayonesa 20
+Salmón a la plancha con verduras;plato 300;salmon 150,brocoli 70,esparrago 70,aceite 10;salmón con verduras
+Salmón teriyaki;plato 200;salmon 160,zsalsateriyaki 40
+Atún a la mexicana;plato 200;atun 110,jitomate 50,cebolla 25,jalapeno 5,aguacate 10;atún con verduras
+Atún con mayonesa;taza 200;atun 120,mayonesa 30,elote 25,zanahoria 25
+Tortitas de atún;pieza 70;atun 45,papa 12,huevo 8,aceitev 5;tortita de atún
+Croquetas de atún;pieza 50;atun 25,papa 15,panblanco 5,aceitev 5;croqueta de atún,croquetas
+Croquetas de pollo;pieza 50;pollo 20,papa 18,panblanco 6,aceitev 6
+Tortitas de camarón con romeritos;plato 300;zromeritoscocidos 120,camaron 25,huevo 25,zmolepreparado 110,papa 20;romeritos con mole,romeritos,revoltijo
+Bacalao a la vizcaína;plato 280;bacalao 120,jitomate 80,papa 40,aceituna 15,aceite 20,pimiento 5
+Camarones al mojo de ajo;plato 180;camaron 155,ajo 8,mantequilla 17;camarones al ajo
+Camarones empanizados con papas;plato 330;camaronemp 170,papafrita 130,catsup 30
+Camarones a la mantequilla;plato 180;camaron 155,mantequilla 20,ajo 5
+Camarones a la mexicana;plato 240;camaron 145,jitomate 60,cebolla 25,aceitev 10
+Camarones en crema de chipotle;plato 240;camaron 145,cremaacida 65,chipotle 15,mantequilla 10,ajo 5;camarones al chipotle
+Camarones momia;pieza 40;camaron 20,tocino 12,oaxaca 8;camarones envueltos en tocino
+Camarones roca;orden 220;camaronemp 180,mayonesa 30,zsalsaagridulce 10;rock shrimp
+Coctel de pulpo;vaso 300;pulpo 110,catsup 60,jitomate 40,cebolla 20,aguacate 25,caldo 45
+Coctel de ostión;vaso 280;ostion 120,catsup 55,jitomate 40,cebolla 15,caldo 50
+Vuelve a la vida;vaso 340;camaron 50,pulpo 50,ostion 40,catsup 60,jitomate 45,aguacate 25,caldo 70;coctel campechano,campechana de mariscos,coctel de mariscos
+Ceviche de camarón;taza 250;camaron 110,jitomate 60,cebolla 25,pepino 30,aguacate 15,limon 10
+Ceviche de atún;taza 250;atunf 110,jitomate 55,cebolla 25,pepino 35,aguacate 15,soyasalsa 10
+Ceviche mixto;taza 250;camaron 45,tilapia 45,pulpo 30,jitomate 60,cebolla 25,pepino 30,limon 15
+Ceviche peruano;porción 280;robalo 140,camote 60,elote 30,cebolla 30,limon 20
+Aguachile verde;porción 260;camaron 125,pepino 60,cebolla 25,limon 45,jalapeno 5;aguachile rojo,aguachile negro
+Pulpo a las brasas;porción 180;pulpo 150,aceite 12,papa 18;pulpo asado,pulpo a la gallega
+Pulpo enamorado;porción 220;pulpo 140,mayonesa 25,chipotle 10,cebolla 25,aceite 5,aguacate 15
+Tacos de marlin;pieza 110;tharina 30,zmarlinahumado 45,oaxaca 20,jitomate 10,aceitev 5;taco de marlin
+Tostada de marlin;pieza 110;tostada 15,zmarlinahumado 60,mayonesa 10,jitomate 20,cebolla 5
+Empanada de camarón;pieza 110;harinam 60,camaron 25,oaxaca 13,aceitev 12
+Ostiones rockefeller;pieza 40;ostion 20,espinaca 8,oaxaca 7,mantequilla 5
+Sushi empanizado;pieza 32;zarrozparasushi 14,camaron 4,quesocrema 5,aguacate 3,panblanco 3,aceitev 3;rollo empanizado,sushi mar y tierra
+Sushi california;pieza 28;zarrozparasushi 16,surimi 5,aguacate 4,pepino 2,ajonjoli 1;california roll,rollo california
+Sushi de salmón;pieza 28;zarrozparasushi 16,salmonah 0,salmon 6,quesocrema 4,pepino 2;philadelphia roll,rollo philadelphia
+Nigiri;pieza 35;zarrozparasushi 20,salmon 15;nigiri de salmón,nigiri de atún
+Sashimi;pieza 20;atunf 20;sashimi de salmón
+Kushiage;pieza 45;oaxaca 25,panblanco 10,aceitev 10;kushiage de queso
+## verduras y sin carne
+Calabacitas con queso;plato 230;calabacita 150,elote 25,jitomate 25,fresco 20,aceitev 10;calabacitas a la mexicana,calabacitas con elote
+Calabacitas con carne de puerco;plato 280;calabacita 130,cerdo 90,elote 30,jitomate 22,aceitev 8;calabacitas con puerco
+Calabacitas rellenas;pieza 180;calabacita 125,panela 30,jitomate 20,aceite 5
+Chayotes con crema;plato 220;chayote 170,cremaacida 25,elote 25
+Ejotes con huevo;plato 200;ejote 110,huevo 80,aceitev 10
+Tortitas de papa;pieza 70;papa 50,oaxaca 8,huevo 6,aceitev 6;tortita de papa
+Tortitas de coliflor;pieza 80;coliflor 50,huevo 15,oaxaca 8,aceitev 7;coliflor capeada,tortita de coliflor
+Tortitas de brócoli;pieza 70;brocoli 45,huevo 15,oaxaca 5,aceite 5;tortita de brócoli
+Tortitas de papa en caldillo;plato 260;papa 130,oaxaca 20,huevo 20,jitomate 75,aceitev 15
+Tortitas de huauzontle;plato 230;zhuauzontlecocido 110,oaxaca 30,huevo 25,jitomate 50,aceitev 15;huauzontles capeados
+Chile en nogada;pieza 380;poblano 110,molida 70,manzana 25,pera 25,nuezcast 25,cremaacida 50,fresco 25,granada 25,huevo 15,aceitev 10;chiles en nogada
+Chile relleno de atún;pieza 200;poblano 100,atun 70,mayonesa 20,elote 10
+Chile relleno en caldillo;pieza 260;chileq 200,jitomate 60;chile relleno
+Papas con rajas;plato 230;papa 140,poblano 45,cebolla 20,cremaacida 15,aceitev 10
+Nopales con frijoles;plato 250;nopal 110,frijol 130,cebolla 10
+Nopales asados con queso;plato 170;nopal 120,panela 45,aceite 5;nopal con queso
+Champiñones al ajillo;plato 160;champ 140,ajo 6,aceite 10,chileseco 4
+Hongos a la mexicana;plato 200;champ 130,jitomate 45,cebolla 17,aceitev 8;champiñones a la mexicana
+Queso fundido con chorizo;porción 180;oaxaca 135,chorizo 45;choriqueso
+Queso en salsa;plato 230;panela 110,salsa 115,aceitev 5;queso en salsa verde,panela en salsa
+Soya a la mexicana;plato 200;zfrijoldesoyatexturizad 130,jitomate 45,cebolla 17,aceitev 8;picadillo de soya,tinga de soya
+Tofu salteado con verduras;plato 280;tofu 130,brocoli 60,pimiento 45,zanahoria 25,soyasalsa 10,aceitev 10;tofu con verduras
+Berenjena a la parmesana;plato 280;berenjena 150,mozza 45,zsalsaparapasta 60,panblanco 10,aceite 15;berenjena parmesana
+Ratatouille;plato 250;berenjena 70,calabacita 70,pimiento 40,jitomate 58,aceite 12;pisto
+Lentejas guisadas;plato 250;lenteja 190,jitomate 30,cebolla 15,aceitev 5,zanahoria 10;lentejas
+Lentejas con chorizo;plato 280;lenteja 200,chorizo 30,jitomate 35,cebolla 15
+Lentejas con plátano;plato 280;lenteja 200,platanomacho 60,jitomate 20
+Frijoles con chorizo;taza 220;frijolref 170,chorizo 50;frijoles maneados
+Frijoles con puerco;plato 330;frijol 210,cerdo 100,cebolla 20;frijol con puerco
+Garbanzos guisados;plato 250;garbanzo 180,jitomate 45,cebolla 15,aceite 10
+Habas con nopales;plato 250;haba 150,nopal 70,jitomate 25,aceite 5
+Rajas poblanas;porción 120;poblano 80,cebolla 20,cremaacida 15,aceitev 5;rajas con crema
+Verduras con mantequilla;taza 170;zmezcladeverdurascocida 160,mantequilla 10
+Puré de papa con gravy;taza 220;pure 180,mantequilla 5,caldo 35
+Puré de camote;taza 200;camote 185,mantequilla 10,leche 5
+Papa al horno con crema;pieza 220;papa 175,cremaacida 30,mantequilla 10,tocino 5
+Aros de cebolla;orden 100;cebolla 45,panblanco 30,aceitev 25
+Dedos de queso;pieza 30;mozza 17,panblanco 8,aceitev 5;mozzarella sticks,palitos de queso
+Jalapeños rellenos;pieza 40;jalapeno 18,quesocrema 14,tocino 8;chiles toreados con queso,jalapeño popper
+## ensaladas
+Ensalada verde;plato 160;lechuga 80,pepino 40,jitomate 40;ensalada sencilla,ensalada de lechuga
+Ensalada verde con aderezo;plato 185;lechuga 85,pepino 40,jitomate 40,zaderezoitaliano 20;ensalada con aderezo
+Ensalada mixta;plato 200;lechuga 70,jitomate 45,pepino 40,zanahoria 25,elote 20
+Ensalada de atún con verduras;plato 260;atun 110,lechuga 60,jitomate 40,pepino 30,elote 20;ensalada de atún sin mayonesa
+Ensalada de pollo a la plancha;plato 300;pollo 120,lechuga 80,jitomate 45,pepino 35,aceite 10,aguacate 10;ensalada con pollo
+Ensalada césar sin pollo;plato 180;lechuga 110,parmesano 15,panblanco 25,zaderezocesar 30;ensalada césar
+Ensalada griega;plato 230;jitomate 80,pepino 70,feta 40,aceituna 20,aceite 12,cebolla 8
+Ensalada caprese;plato 200;jitomate 110,mozza 75,aceite 12,zalbahaca 3;caprese
+Ensalada de papa;taza 220;papa 160,mayonesa 30,huevo 20,zanahoria 10
+Ensalada rusa;taza 200;papa 90,zanahoria 35,chicharo 30,mayonesa 30,huevo 15
+Ensalada de manzana;taza 200;manzana 120,cremaacida 30,leched 20,nuez 15,pasas 15;ensalada navideña,ensalada dulce de manzana
+Ensalada de betabel;taza 180;betabel 120,naranja 45,cacahuate 10,azucar 5;ensalada de nochebuena
+Ensalada de col;taza 160;repollo 110,zanahoria 25,mayonesa 25;coleslaw
+Ensalada de pasta;taza 220;pasta 130,mayonesa 30,jamon 30,elote 20,cremaacida 10;ensalada de codito,codito con jamón
+Ensalada de quinoa;taza 220;quinoa 130,pepino 30,jitomate 35,aceite 10,feta 15
+Ensalada de lentejas;taza 220;lenteja 140,jitomate 35,cebolla 15,pepino 20,aceite 10
+Ensalada de garbanzos;taza 220;garbanzo 130,jitomate 35,pepino 30,cebolla 15,aceite 10
+Ensalada de surimi;taza 200;surimi 110,mayonesa 25,elote 25,apio 40
+Ensalada de frutas;taza 180;frutamix 180;ensalada de fruta
+Ensalada de espinaca con fresas;plato 200;espinaca 80,fresa 70,cabra 25,nuez 15,aceite 10;ensalada de espinacas
+Ensalada cobb;plato 330;lechuga 100,pollo 90,huevo 50,tocino 15,aguacate 40,zquesoazul 15,zaderezoitaliano 20
+Tabulé;taza 180;bulgur 90,jitomate 45,zperejil 20,aceite 12,limon 13;tabbouleh
+Guacamole con totopos;porción 180;guacamole 120,totopo 60
+Pepinos con chile y limón;taza 150;pepino 140,limon 8,zchilelimonenpolvo 2;pepino con chile
+## arroz, pasta y masa
+Arroz con pollo;plato 320;arroz 170,pollo 100,chicharo 15,zanahoria 15,aceitev 10,jitomate 10
+Arroz con verduras;taza 180;arroz 130,zanahoria 20,chicharo 20,aceitev 5,elote 5;arroz primavera
+Arroz verde;taza 170;arroz 145,poblano 15,aceitev 7,epazote 3;arroz poblano
+Arroz con frijoles;plato 280;arroz 150,frijol 130;moros con cristianos,casamiento,gallo pinto,arroz y frijoles
+Arroz con huevo;plato 220;arrozrojo 160,huevofrito 60;arroz con huevo estrellado
+Arroz con mole;plato 230;arroz 150,zmolepreparado 80
+Arroz a la tumbada;plato 380;arroz 180,zmariscosmixtoscocidos 130,jitomate 60,aceite 10
+Arroz con camarones;plato 320;arroz 180,camaron 100,jitomate 28,aceite 12
+Arroz frito con camarón;plato 300;arroz 200,camaron 60,huevo 20,soyasalsa 8,aceitev 12;yakimeshi de camarón,arroz chino,yakimeshi,arroz frito,chaufa
+Yakimeshi mixto;plato 320;arroz 200,pollo 35,res 30,camaron 25,aceitev 14,soyasalsa 8,zanahoria 8
+Risotto;plato 280;arroz 190,parmesano 20,mantequilla 15,vinoblanco 0,zvinoblanco 20,caldo 35;risotto de champiñones
+Espagueti con mantequilla;plato 230;pasta 210,mantequilla 12,parmesano 8;pasta con mantequilla,espagueti blanco
+Espagueti rojo;plato 250;pasta 190,jitomate 40,cremaacida 12,aceitev 8;espagueti con jitomate,pasta con salsa de tomate,espagueti a la crema con chipotle
+Espagueti verde;plato 270;pasta 190,poblano 35,cremaacida 40,mantequilla 5;espagueti poblano,espagueti al poblano
+Espagueti a la carbonara;plato 280;pasta 200,tocino 25,huevo 25,parmesano 18,cremaacida 12;carbonara,pasta carbonara
+Espagueti con albóndigas;plato 380;pasta 200,molida80 90,zsalsaparapasta 85,parmesano 5
+Espagueti con camarones;plato 330;pasta 200,camaron 85,mantequilla 15,ajo 5,zsalsaparapasta 25;pasta con camarones
+Pasta alfredo;plato 300;pasta 200,zsalsaalfredo 90,parmesano 10;fettuccine alfredo
+Pasta alfredo con pollo;plato 370;pasta 200,zsalsaalfredo 90,pollo 80;fettuccine alfredo con pollo
+Pasta al pesto;plato 260;pasta 215,zsalsapesto 40,parmesano 5;pasta con pesto,espagueti al pesto
+Pasta a la boloñesa;plato 330;pasta 200,zsalsabolonesa 125,parmesano 5;pasta con carne molida
+Pasta con pollo y verduras;plato 330;pasta 170,pollo 85,brocoli 35,calabacita 30,aceite 10
+Pasta con atún;plato 300;pasta 190,atun 70,zsalsaparapasta 40;espagueti con atún
+Pasta aglio e olio;plato 240;pasta 215,aceite 18,ajo 7
+Ravioles con salsa;plato 300;zravioles 210,zsalsaparapasta 80,parmesano 10;ravioles en salsa de tomate,ravioles de queso
+Coditos con crema y jamón;taza 230;pasta 150,cremaacida 40,jamon 40;coditos con crema
+Lasaña de pollo;porción 280;pasta 100,pollo 70,zsalsablanca 60,mozza 40,zsalsaparapasta 10
+Pizza hawaiana;rebanada 120;pizza 95,jamon 12,pina 13
+Pizza mexicana;rebanada 130;pizza 95,chorizo 14,frijolref 12,jalapeno 9
+Pizza de carnes frías;rebanada 130;pizza 95,zpepperoni 10,jamonc 13,salchichac 12;pizza de carnes,meat lovers
+Pizza vegetariana;rebanada 125;pizza 90,champ 12,pimiento 12,cebolla 6,aceituna 5
+Pizza margarita;rebanada 110;zmasaparapizza 60,mozza 28,jitomate 20,aceite 2
+Pizza de champiñones;rebanada 120;pizza 95,champ 25
+Pizza suprema;rebanada 140;pizza 95,zpepperoni 8,salchichac 9,champ 12,pimiento 10,aceituna 6
+Calzone;pieza 280;zmasaparapizza 140,mozza 70,jamonc 45,zsalsaparapasta 25;stromboli
+Pan pizza;pieza 120;panblanco 40,mozza 40,zsalsaparapasta 25,jamon 15;pizza en pan de caja
+## cocina del mundo
+Chow mein;plato 320;zfideoschinos 180,pollo 60,repollo 35,zanahoria 20,soyasalsa 12,aceitev 13;lo mein,chow mein de pollo
+Pad thai;plato 330;fideoarroz 190,camaron 50,huevo 30,cacahuate 15,azucar 12,germen 20,aceitev 13
+Yakisoba;plato 330;zfideoschinos 190,cerdo 50,repollo 45,zanahoria 20,soyasalsa 12,aceitev 13
+Teppanyaki de pollo;plato 320;pollo 130,arroz 110,calabacita 35,champ 25,soyasalsa 10,aceitev 10;teppanyaki
+Teppanyaki de res;plato 320;res 130,arroz 110,calabacita 35,champ 25,soyasalsa 10,aceitev 10
+Tonkatsu;pieza 160;cerdo 105,panblanco 28,huevo 10,aceitev 17;katsu
+Katsudon;tazón 420;arroz 220,cerdo 90,huevo 45,panblanco 20,aceitev 15,soyasalsa 10,cebolla 20
+Gyudon;tazón 380;arroz 220,res 100,cebolla 35,soyasalsa 15,azucar 5,zyemadehuevo 5;tazón de res japonés
+Onigiri;pieza 110;zarrozparasushi 90,atun 14,mayonesa 4,zalganori 2
+Gyoza;pieza 22;harina 0,panblanco 8,cerdo 7,repollo 5,aceitev 2;dumpling,dumplings,empanada china
+Tempura;orden 180;camaron 70,calabacita 40,panblanco 45,aceitev 25;tempura de camarón,tempura de verduras
+Bibimbap;tazón 450;arroz 210,res 80,huevo 50,espinaca 35,zanahoria 30,germen 30,zaceitedeajonjoli 10,azucar 5
+Bulgogi;plato 200;res 160,soyasalsa 18,azucar 10,zaceitedeajonjoli 7,cebolla 5
+Kimbap;pieza 30;zarrozparasushi 18,huevo 4,zanahoria 3,jamon 4,zalganori 1;gimbap
+Tteokbokki;plato 250;zarrozparasushi 170,zsalsaagridulce 45,surimi 35
+Pollo tikka masala;plato 300;pollo 140,jitomate 70,cremaacida 60,mantequilla 15,cebolla 15;tikka masala,butter chicken
+Curry de garbanzo;plato 300;garbanzo 150,jitomate 60,zlechedecocoenlata 70,cebolla 15,aceitev 5;chana masala,curry de garbanzos
+Curry verde tailandés;plato 320;pollo 110,zlechedecocoenlata 110,berenjena 50,pimiento 40,aceitev 5,azucar 5
+Samosa;pieza 80;papa 35,panblanco 28,chicharo 7,aceitev 10
+Dal;tazón 250;lenteja 190,jitomate 30,mantequilla 10,cebolla 20
+Biryani;plato 350;arroz 210,pollo 100,yogurtn 15,aceitev 15,cebolla 10
+Gyro;pieza 260;pita 75,cordero 100,ztzatziki 40,jitomate 25,lechuga 20;gyros
+Kebab;pieza 280;pita 80,cordero 110,lechuga 30,jitomate 30,yogurt 30;kebab de pollo,döner
+Kibbe;pieza 80;molida 35,bulgur 32,aceitev 8,cebolla 5;kipe,kibbeh
+Moussaka;porción 300;berenjena 110,molida80 80,zsalsablanca 60,papa 35,aceite 15
+Hummus con pita;porción 160;hummus 90,pita 70
+Arepa de queso;pieza 150;harinam 105,fresco 35,mantequilla 10;arepa
+Arepa reina pepiada;pieza 220;harinam 110,pollo 55,aguacate 35,mayonesa 20
+Cachapa;pieza 200;elote 140,mozza 45,mantequilla 15
+Bandeja paisa;plato 600;frijol 150,arroz 130,molida 80,chicharron 30,huevofrito 50,platanofr 70,aguacate 60,chorizo 30
+Pabellón criollo;plato 420;deshebrada 120,arroz 140,frijol 90,platanofr 70
+Lomo saltado;plato 420;res 130,papafrita 90,arroz 120,cebolla 35,jitomate 30,aceitev 10,soyasalsa 5
+Ají de gallina;plato 350;pollo 110,lechent 70,panblanco 25,papa 80,parmesano 12,nuez 10,aceitev 8,cebolla 35
+Causa limeña;porción 220;papa 140,atun 35,mayonesa 20,aguacate 20,aceite 5
+Empanada argentina;pieza 100;panblanco 45,molida80 35,cebolla 10,manteca 10;empanada de carne
+Choripán;pieza 200;bolillo 95,chorizo 90,zsalsaverde 15
+Asado argentino;porción 250;zcostilladeres 120,arrachera 80,zchorizoespanol 0,chorizo 50
+Pupusa;pieza 130;harinam 85,oaxaca 20,frijolref 18,manteca 7;pupusa revuelta,pupusa de queso
+Baleada;pieza 180;tharina 80,frijolref 65,fresco 15,cremaacida 20
+Mofongo;porción 250;platanofr 190,chicharron 25,ajo 5,aceitev 10,caldo 20
+Feijoada;plato 350;frijol 210,cerdo 60,salchichac 40,tocino 15,cebolla 25
+Pan de queso brasileño;pieza 30;ztapioca 13,parmesano 7,huevo 5,aceitev 5;pão de queijo
+Fabada;plato 350;alubia 220,zchorizoespanol 35,zmorcilla 25,tocino 15,caldo 55;fabada asturiana
+Cocido madrileño;plato 420;garbanzo 130,deshebrada 70,zchorizoespanol 20,papa 60,zanahoria 40,repollo 40,caldo 60
+Gambas al ajillo;porción 150;camaron 120,aceite 22,ajo 8
+Croqueta de jamón;pieza 35;zsalsablanca 18,jamonc 6,panblanco 6,aceitev 5
+Bocadillo de jamón serrano;pieza 160;baguette 95,zjamonserrano 45,jitomate 15,aceite 5
+Shepherd pie;porción 300;pure 160,molida80 100,zanahoria 20,chicharo 20;pastel de papa con carne,pastel de papa
+Macarrones con queso y tocino;plato 280;macq 260,tocino 20
+Desayuno americano;plato 350;huevofrito 92,tocino 24,hotcake 120,papafrita 80,jarabe 20,mantequilla 14
+Desayuno inglés;plato 420;huevofrito 92,tocino 30,salchichac 60,alubia 110,panblanco 50,jitomate 60,champ 18
+Fondue de queso;porción 200;zquesosuizo 110,panblanco 70,zvinoblanco 20
+Goulash;plato 320;deshebrada 130,cebolla 60,papa 70,jitomate 50,aceite 10
+Pierogi;pieza 40;panblanco 18,papa 16,fresco 4,mantequilla 2
+Borscht;tazón 330;betabel 90,repollo 45,papa 50,deshebrada 40,cremaacida 15,caldo 90
+Poutine;porción 300;papafrita 190,mozza 60,caldo 50
+Tikka de pollo con arroz;plato 380;pollo 140,arroz 180,yogurtn 40,aceitev 10,cebolla 10
+Bowl de pollo con arroz y verduras;tazón 400;pollo 130,arroz 150,brocoli 60,zanahoria 40,aceite 10,soyasalsa 10;pollo con arroz y verduras,pollo con arroz,tazón de pollo,bowl de pollo
+Bowl mediterráneo;tazón 400;quinoa 130,pollo 100,pepino 50,jitomate 50,hummus 40,feta 20,aceite 10
+Bowl vegano;tazón 400;arrozi 130,garbanzo 80,camote 70,aguacate 50,espinaca 40,zanahoria 30;buddha bowl
+Atún con arroz;plato 300;atun 110,arroz 180,mayonesa 10
+Res con arroz;plato 320;res 130,arroz 180,aceitev 10
+Salmón con arroz;plato 330;salmon 140,arroz 180,limon 10
+Huevo con arroz y frijol;plato 330;huevofrito 92,arroz 130,frijol 108
+## bebidas y dulces preparados
+Licuado de mango;vaso 350;mango 110,lechent 225,azucar 15
+Licuado de papaya;vaso 350;papaya 125,lechent 215,azucar 10
+Licuado de avena;vaso 350;avena 30,lechent 290,azucar 12,platano 18;licuado de avena con plátano
+Licuado de manzana;vaso 350;manzana 110,lechent 228,azucar 12
+Licuado de mamey;vaso 350;zmameyrojo 110,lechent 228,azucar 12
+Licuado de guayaba;vaso 350;guayaba 90,lechent 245,azucar 15
+Licuado de nuez;vaso 350;nuez 25,lechent 310,azucar 15
+Licuado de aguacate;vaso 350;aguacate 70,lechent 265,azucar 15
+Licuado de proteína con plátano;vaso 400;whey 30,platano 100,leche 270;batido de proteína,licuado de proteína con plátano y avena
+Licuado de proteína con cacahuate;vaso 420;whey 30,platano 100,crema 20,leche 270;licuado con crema de cacahuate
+Smoothie de frutos rojos;vaso 350;zmezcladefrutosrojos 150,yogurt 100,leche 100;smoothie
+Smoothie verde;vaso 350;espinaca 40,platano 80,pina 80,leche 0,bavena 150;licuado verde
+Jugo verde con naranja;vaso 350;jugonaranja 230,nopal 40,apio 40,pina 40
+Jugo de naranja con zanahoria;vaso 350;jugonaranja 190,jugozana 160
+Jugo de naranja con betabel;vaso 350;jugonaranja 210,zjugodebetabel 140
+Agua de sandía;vaso 300;sandia 90,azucar 18
+Agua de melón;vaso 300;melon 80,azucar 18
+Agua de piña;vaso 300;pina 70,azucar 18
+Agua de mango;vaso 300;mango 80,azucar 18
+Agua de fresa;vaso 300;fresa 70,azucar 20
+Agua de guayaba;vaso 300;guayaba 55,azucar 20
+Agua de pepino con limón;vaso 300;pepino 60,limon 15,azucar 16
+Atole de vainilla;taza 240;leche 200,atolemaiz 15,azucar 18
+Atole blanco;taza 240;harinam 45,piloncillo 5
+Atole de avena;taza 240;avena 22,lechent 120,azucar 14
+Champurrado con agua;taza 240;harinam 35,chocopolvo 18,piloncillo 12
+Ponche navideño;taza 250;ztejocote 25,guayaba 30,manzana 25,cana 0,piloncillo 25,zciruelapasa 8;ponche,ponche de frutas
+Plátano con crema;porción 180;platano 130,cremaacida 40,azucar 10;plátanos con crema
+Plátano frito con crema;porción 180;platanofr 140,cremaacida 30,azucar 10
+Plátano con crema de cacahuate;pieza 135;platano 118,crema 17
+Manzana con crema de cacahuate;pieza 200;manzana 180,crema 20
+Manzana cubierta de caramelo;pieza 200;manzana 160,azucar 40;manzana con caramelo
+Duraznos con crema;porción 200;zduraznoenalmibar 150,cremabat 40,leched 10
+Fruta con crema chantilly;porción 180;frutamix 145,cremabat 35
+Fresas con chocolate;porción 150;fresa 110,choleche 40;fresas cubiertas de chocolate
+Mangonada con fruta;vaso 450;mango 180,zchamoy 40,azucar 30
+Banana split;porción 280;platano 100,helado 130,zjarabedechocolate 30,cremabat 20
+Sundae;porción 180;helado 140,zjarabedechocolate 30,nuez 10;sundae de chocolate
+Affogato;taza 110;helado 80,cafe 30
+Camote enmielado;porción 200;camote 160,piloncillo 40;camote en tacha
+Calabaza en tacha;porción 220;calabaza 170,piloncillo 50
+Churros rellenos;pieza 65;churro 48,cajeta 17;churro relleno
+Mini pancakes con lechera;porción 160;hotcake 125,leched 25,fresa 10;mini hot cakes
+Waffle con helado;porción 220;waffle 100,helado 80,zjarabedechocolate 20,fresa 20
+Pastel imposible;rebanada 150;pastel 70,flan 80;chocoflan
+Pay de queso con fresa;rebanada 130;cheesecake 110,mermelada 20;cheesecake de fresa
+Carlota de limón;rebanada 130;galletamar 40,leched 40,cremalig 35,limon 15;carlota
+Gelatina de mosaico;taza 150;gelatina 80,leched 25,cremalig 45
+Galletas con leche;porción 270;galletamar 30,lechent 240

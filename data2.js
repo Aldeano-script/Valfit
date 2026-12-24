@@ -174,8 +174,10 @@ const DISH=[
 ['palomant','Palomitas con mantequilla','taza',14,'palomitas 9,aceitev 5'],
 ['palomcine','Palomitas de cine medianas','bolsa',110,'palomitas 72,aceitev 38']
 ];
-{const by=Object.fromEntries(FOOD.map(f=>[f.id,f]));for(const[id,n,u,g,i]of DISH){const s={k:0,p:0,c:0,f:0,fi:0},t=new Set();for(const x of i.split(',')){const[a,w]=x.trim().split(' ');const f=by[a];if(!f)throw Error('ingrediente '+a+' en '+id);if(!+w)continue;for(const k in s)s[k]+=(f[k]||0)*w/100;for(const c of f.t||'')t.add(c)}
- const o={id,n,u,ug:g,t:[...t].join(''),r:'E',ds:1};for(const k in s)o[k]=Math.round(s[k]/g*1000)/10;FOOD.push(o);by[id]=o}}
+// Calcula cada platillo con su receta y lo agrega a los alimentos
+function addDish(list,x){const by=Object.fromEntries(FOOD.map(f=>[f.id,f]));for(const[id,n,u,g,i]of list){const s={k:0,p:0,c:0,f:0,fi:0},t=new Set();for(const x of i.split(',')){const[a,w]=x.trim().split(' ');const f=by[a];if(!f)throw Error('ingrediente '+a+' en '+id);if(!+w)continue;for(const k in s)s[k]+=(f[k]||0)*w/100;for(const c of f.t||'')t.add(c)}
+ const o={id,n,u,ug:g,t:[...t].join(''),r:'E',ds:1,...(x?{x}:{})};for(const k in s)o[k]=Math.round(s[k]/g*1000)/10;FOOD.push(o);by[id]=o}}
+addDish(DISH);
 /* Más recetas para el menú: mismo formato que en data.js */
 MEAL.push(...[
 ['d11','Huevos rancheros al horno con frijoles','d','huevo 150,tortilla 56,salsa 120,frijol 80,aceite 4','Calienta la salsa, casca los huevos encima y tapa hasta que cuajen. Sirve sobre tortillas con frijoles.'],

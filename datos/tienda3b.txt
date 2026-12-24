@@ -1,0 +1,310 @@
+# Catálogo público de Tiendas 3B. Nombre;gramos del paquete (0 si no se publica);alimento del que se toman los valores (estimados)
+## EarthFlakes
+Cereal fruta palooza;0;cereal de frutas
+Cereal golden flakes arándanos y almendras;0;granola
+Cereal golden flakes chocolate y almendras;0;cereal de chocolate
+Cereal corn flakes;0;hojuelas de maíz
+Cereal zucar flakes;0;zucaritas
+Cereal choco hojuelas;0;cereal de chocolate
+Cereal choco squirrel;0;cereal de chocolate
+Cereal chocoballs duo;0;cereal de chocolate
+## MielO's
+Cereal aros de miel;0;cereal de avena tipo aros
+## Puffy Puffs
+Cereal trigo inflado chocolate;0;cereal de chocolate
+Cereal trigo inflado;0;cereal de avena tipo aros
+## Quick Avena Total
+Granola pasas y almendras;0;granola
+Granola arándanos y almendras;0;granola
+Barra sweet and salty;0;barra de granola
+Barra de berries;0;barra de cereal
+Barra chococaramel;0;barra de granola
+Avena natural;0;avena en hojuelas
+Licuado de avena;0;60,1.5,11,1.2,0.8
+## San Francisco
+Salchicha de pavo;0;salchicha de pavo
+Hamburguesa de res;1200;carne para hamburguesa
+Jamón americano;0;jamón de cerdo
+Jamón cocido;0;jamón de cerdo
+Tocineta;0;tocino
+Chorizo;0;chorizo
+## Clasicafe
+Café soluble;200;350,12,75,0.5,0
+## Ricore
+Café tostado y molido;200;2,0.1,0,0,0
+Café soluble de olla;0;350,12,75,0.5,0
+Café soluble mezclado;200;350,12,75,0.5,0
+## Costa Azul
+Camarón coctelero cocido;0;camarón cocido
+Camarones empanizados;0;camarón empanizado
+Pescado tilapia;0;96,20,0,1.7,0
+Tilapia empanizada;0;pescado empanizado
+Barritas de tilapia;0;palitos de pescado empanizados
+## Spongis
+Malvaviscos;0;318,1.8,81,0.2,0.1
+Malvavisco sabor capuchino;0;318,1.8,81,0.2,0.1
+Malvavisco fresa, vainilla y chocolate;0;318,1.8,81,0.2,0.1
+Malvavisco fresa y vainilla;0;318,1.8,81,0.2,0.1
+## Tres Soles
+Harina de trigo;1000;harina de trigo
+Harina de maíz blanco;1000;harina de maíz
+## Campo Grill
+Fajitas de pollo;0;pechuga de pollo cocida
+Hamburguesa sirloin;0;carne para hamburguesa
+Hamburguesa con tocino;0;carne para hamburguesa
+Filete de pollo empanizado;0;pechuga empanizada
+Nuggets de pollo;0;nuggets de pollo
+Boneless picantes;0;boneless
+## Sparta
+Tocino ahumado;0;tocino
+Jamón virginia de cerdo y pavo;0;jamón de cerdo
+Salchicha viena;0;salchicha de cerdo y res
+## Vaca Blanca
+Queso en cubos;0;queso oaxaca
+Queso tipo americano;0;queso amarillo
+Queso parmesano;0;queso parmesano
+Queso crema;0;queso crema
+Queso manchego;400;368,22,7,28,0
+Queso panela;400;queso panela
+Leche condensada;0;leche condensada
+Leche evaporada;1000;leche evaporada
+Leche deslactosada;1000;leche deslactosada
+Leche entera;1000;leche entera
+Leche sabor chocolate;0;leche con chocolate
+Leche sabor vainilla;0;leche con chocolate
+Leche sabor fresa;0;leche con chocolate
+Crema ácida;0;crema ácida
+Café con leche deslactosada;0;café con leche y azúcar
+Yogurt con durazno;1000;95,3.5,16,2,0.2
+Yogurt con fresa;1000;95,3.5,16,2,0.2
+Yogurt bebible fresa;0;yogur bebible
+Yogurt bebible piña coco;0;yogur bebible
+Yogurt bebible plátano y cereales;0;yogur bebible
+Yogurt bebible deslactosado fresa;0;yogur bebible
+Yogurt de manzana con cereal Fruta Palooza;0;95,3.5,16,2,0.2
+Yogurt de fresa con cereal Choco Squirrel;0;95,3.5,16,2,0.2
+Yogurt de fresa con cereal Zucar Flakes;0;95,3.5,16,2,0.2
+## Lacti Bu
+Queso manchego molletero;0;Queso manchego mexicano o Monterey
+Imitación queso americano;0;queso imitación
+Media crema vegetal;0;media crema
+Producto lácteo natural;0;yogur natural entero
+Producto lácteo sabor fresa;0;95,3.5,16,2,0.2
+Producto lácteo sabor chocolate;0;95,3.5,16,2,0.2
+Aderezo de queso para nachos;0;queso amarillo para nachos
+## Campo Santo
+Frijoles refritos negros;0;frijoles refritos
+Frijoles refritos peruanos;0;frijoles refritos
+Frijoles refritos bayos;0;frijoles refritos
+Frijoles enteros bayos;0;frijoles bayos o pintos cocidos
+Arroz súper extra;900;360,7,79,0.7,1.3
+## Santini
+Frijol pinto;900;347,21,63,1.2,16
+Frijol negro;900;341,21.6,62,1.4,15.5
+## Zapata
+Arroz grano grueso;900;360,7,79,0.7,1.3
+## Nuestra Cocina
+Pizza de pepperoni tipo italiano;0;pizza de queso
+Pizza de 3 quesos;0;pizza de queso
+Dedos de queso mozzarella empanizados;0;dedos de queso
+## Magnífica
+Paleta de helado chocolate blanco y almendras;0;magnum
+Paleta de helado chocolate;0;magnum
+Paleta de helado chocolate y almendra;0;magnum
+## El Edén
+Paleta de mango con Tajúa;0;paleta de hielo
+Paleta choco plátano;0;paleta de crema
+Helado cookies and cream;0;helado de vainilla
+Helado de limón;0;helado de vainilla
+Helado napolitano;0;helado de vainilla
+Helado de chocolate;0;helado de vainilla
+Helado de fresa;0;helado de vainilla
+Helado de vainilla;0;helado de vainilla
+Helado de mango con Tajúa;0;nieve
+## Molino Blanco
+Pan tostado;0;pan tostado
+Pan tostado integral;0;pan tostado
+Pan multicereales;0;pan integral
+Pan de linaza;0;pan integral
+Pan integral;0;pan integral
+Pan blanco;0;pan blanco
+Pan molinoches;0;pan blanco
+Pan palitos;0;pan blanco
+Pan casero artesanal;0;pan blanco
+Pan dulce relleno de chocolate;0;concha
+Mini muffins con chispas;0;panqué
+Mini muffins doble chocolate;0;panqué
+Rosca de nuez;0;panqué
+Mantecadas con nueces;0;mantecadas
+Panquecitos marmoleados;0;panqué
+Panqué con nueces;0;panqué
+## Mar Alta
+Atún aleta amarilla en agua;140;93,21,0,1,0
+Atún aleta amarilla en aceite;140;atún en aceite escurrido
+## Tunrico
+Atún en agua;140;atún
+Atún en aceite;140;atún en aceite escurrido
+## Nautilus
+Sardinas en salsa de tomate;425;185,18,2,11.5,0
+## Della Nonna
+Pasta penne rigate;200;371,13,74.7,1.5,3.2
+Pasta codo;200;371,13,74.7,1.5,3.2
+Pasta fusilli;200;371,13,74.7,1.5,3.2
+Spaghetti;200;371,13,74.7,1.5,3.2
+## Fontina
+Pasta caracol;200;365,12,75,1.4,3
+Pasta fideo;200;365,12,75,1.4,3
+Spaghetti;200;365,12,75,1.4,3
+Pasta estrella;200;365,12,75,1.4,3
+Pasta letra;200;365,12,75,1.4,3
+Pasta codo;200;365,12,75,1.4,3
+Sopa instantánea codito;0;sopa instantánea seca
+Sopa instantánea fideo;0;sopa instantánea seca
+## Dulsa
+Crema de cacahuate;0;crema de cacahuate
+Crema de avellana;0;crema de avellana con chocolate
+Cajeta quemada;0;cajeta
+## Delinut
+Crema de cacao y avellana;0;crema de avellana con chocolate
+## Tajúa
+Chile en polvo sal y limón;0;chile limón en polvo
+Salsa verde habanero;0;salsa verde
+## Mayorela
+Mayonesa;390;mayonesa
+Mayonesa con limones;3400;mayonesa
+## Milena
+Galletas de arroz inflado;0;arroz inflado
+Galletas de arroz inflado con chocolate;0;galleta con chispas de chocolate
+Galletas con chispas de chocolate;0;galleta con chispas de chocolate
+Galletas carolinas vainilla;0;galletas tipo maría
+Galletas NEO;0;galleta sándwich de chocolate
+Galletas cracker;0;galletas saladas
+Galletas saladas;0;galletas saladas
+Galletas polvorón;0;polvorón
+Galletas de coco;0;galletas tipo maría
+Galletas de animalitos;0;galletas tipo maría
+Galletas Marías;0;galletas tipo maría
+Galletas canelas;0;galletas tipo maría
+Galletas tartaletas;0;galletas tipo maría
+## Biosol
+Aceite vegetal;900;aceite vegetal
+## Radora
+Aceite de canola;900;aceite vegetal
+## Nuestro Campo
+Jugo sazonador;0;salsa inglesa
+Vainilla líquida;0;12,0,3,0,0
+Chile chipotle;215;chipotle adobado
+Duraznos en mitades;820;durazno en almíbar
+Piñas en rebanada;800;piña en almíbar
+Vinagre de manzana;0;vinagre
+Vinagre blanco;0;vinagre
+Salsa macha;0;salsa macha
+Salsa de soya;0;salsa de soya
+Salsa BBQ;0;salsa bbq
+Salsa chipotle molcajete;215;salsa roja
+Sal con ajo;0;sal
+Pimienta negra;0;pimienta
+Mezcla juliana;0;65,3,13,0.3,4
+Mezcla california;0;65,3,13,0.3,4
+Flor de jamaica;0;2,0,0.5,0,0
+Elote dorado;0;elote en lata
+Ensalada de vegetales;0;65,3,13,0.3,4
+Frijol refrito negro;0;frijoles refritos
+Frijol refrito bayo;0;frijoles refritos
+Chile en rodajas;0;chile jalapeño en vinagre
+Rajas de chile verde;0;chile jalapeño en vinagre
+Azúcar estándar;900;azúcar
+Chícharos con zanahoria;0;65,3,13,0.3,4
+## Bifidia
+Yogurt bebible ciruela pasa;0;yogur bebible
+## Spinni
+Gelatina en polvo limón;0;380,7,88,0,0
+Gelatina en polvo fresa;0;380,7,88,0,0
+Gelatina en polvo piña;0;380,7,88,0,0
+Gelatina en polvo uva;0;380,7,88,0,0
+## Lancelot
+Chocolate oscuro 70 %;0;chocolate amargo 70 %
+Chocolate con leche;0;chocolate con leche
+Pasitas con chocolate;0;390,4.1,68,15,3
+Bites cookies and cream;0;chocolate blanco
+Chocolate con leche mini;0;chocolate con leche
+Chocolate amargo mini 55 %;0;chocolate amargo 70 %
+Malvaviscos cubiertos de chocolate;0;420,3.5,70,14,1.5
+Pretzels con chocolate;0;460,7,70,17,3
+## Just Tea
+Té de manzanilla;0;1,0,0.2,0,0
+Té surtido;0;1,0,0.2,0,0
+Té de limón;0;1,0,0.2,0,0
+## Hari Cake
+Harina para hot cakes;0;355,10,74,1.7,2.7
+## Convento de Oaxaca
+Chocolate en polvo;0;chocolate en polvo para leche
+Chocolate de mesa;0;chocolate de mesa
+## Rapid Choco
+Chocolate en polvo;0;chocolate en polvo para leche
+## Trita
+Tostadas de maíz;0;tostada horneada
+## Buena Tierra
+Maíz palomero;0;375,11,74,4.5,14
+## Krusty
+Paleta de malvavisco;0;420,3.5,70,14,1.5
+Chocolate huevo sorpresa;0;chocolate con leche
+## Kadorr
+Consomé en cubo;0;consomé en polvo
+## Buenatole
+Atole en polvo nuez;0;375,1,92,0.3,0.5
+Atole en polvo fresa;0;375,1,92,0.3,0.5
+Atole en polvo vainilla;0;375,1,92,0.3,0.5
+## Zip!
+Bebida de manzana;500;40,0,10,0,0
+Bebida de guayaba;500;40,0,10,0,0
+Bebida de mango;500;40,0,10,0,0
+## Sisi
+Refresco sangría;600;refresco regular
+Refresco de cola sin azúcar;355;refresco sin azúcar
+## Zing
+Refresco de manzana;3300;refresco regular
+## Sun Paradise
+Bebida citrus punch;1000;40,0,10,0,0
+Bebida conga;1000;40,0,10,0,0
+## Burst
+Bebida energética original;600;45,0,11,0,0
+Bebida energética mora azul;600;45,0,11,0,0
+Bebida energética guaraná;600;45,0,11,0,0
+Bebida hidratante Zero uva;650;2,0,0.4,0,0
+Bebida hidratante Zero fresa kiwi;650;2,0,0.4,0,0
+Bebida hidratante Zero mora azul;650;2,0,0.4,0,0
+Bebida deportiva uva;620;24,0,6,0,0
+Bebida deportiva mora azul;620;24,0,6,0,0
+Bebida deportiva ponche;620;24,0,6,0,0
+Agua natural;1500;0,0,0,0,0
+Agua mineral;500;0,0,0,0,0
+## Nebraska
+Bebida mango durazno;460;30,0,7.5,0,0
+Bebida sandía;460;30,0,7.5,0,0
+Bebida fresa kiwi;460;30,0,7.5,0,0
+## Konichiwa
+Cacahuate japonés;180;cacahuates japoneses
+Cacahuates spicy nuts;0;cacahuate enchilado
+Cacahuate salado;0;cacahuate salado
+Pepitas;0;pepita con sal
+Botana mexicana;0;cacahuate enchilado
+## Masterchips
+Churritos chipotle;0;churritos
+Donitas chile limón;0;churritos
+Donitas sal limón;0;churritos
+Papas fuego;0;papas fritas de bolsa
+Papas adobadas;0;papas fritas de bolsa
+Papas con sal;0;papas fritas de bolsa
+Papas jalapeño;0;papas fritas de bolsa
+Papas onduladas queso;0;papas fritas de bolsa
+Nachos pizza;0;doritos
+Nachos fuego;0;doritos
+Nachos queso;0;doritos
+Enrollix;0;takis
+Botanazo mix;0;takis
+## Marvel POP
+Palomitas mantequilla;0;palomitas con mantequilla
+Palomitas extra mantequilla;0;palomitas con mantequilla
+## Dulcería 3B
+Galleta sándwich de helado vainilla;0;sándwich de helado

@@ -20,7 +20,10 @@ Cambia el entrenamiento de hoy o de la semana según tus molestias, tu cansancio
 
 ## Nutrición
 
-- 453 alimentos y platillos, y 94 recetas
+- 1,842 alimentos y platillos con sus valores, y 94 recetas
+- 18,555 productos de 4,473 marcas vendidos en México, con filtro por tienda (3B, Walmart, Sam's, Bodega Aurrerá y Soriana). 2,218 usan valores estimados de productos parecidos y 2,438 no traen etiqueta, así que la app pide completarla
+- Entiende comidas descritas con marcas y medidas, sin internet ni IA, y pregunta las cantidades que faltan
+- Alimentos propios, por 100 g o por porción
 - Registro de desayuno, comida, cena y colación escrito como lo dirías, con macros estimados
 - Análisis de foto con IA. En estudios el error ronda 36 %, así que los gramos se pueden corregir
 
@@ -58,3 +61,8 @@ Valfit da orientación general y no sustituye a un médico, nutriólogo o entren
 - Los cuerpos 3D derivan de recursos de [MakeHuman](https://static.makehumancommunity.org) que su comunidad publica bajo CC0, modificados para esta app.
 - Animaciones con [three.js](https://threejs.org) (licencia MIT, ver `LICENSE-three.txt`).
 - Valores nutricionales de USDA SR Legacy, tomados de tempo-food-db, de TempoLife ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)), con nombres, porciones y platillos adaptados para esta app.
+- Productos de marca (`prod.js`) de [Open Food Facts](https://mx.openfoodfacts.org), base de datos bajo [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), limpiada y resumida. `prod.js` se comparte bajo esa misma licencia. Los nombres de productos de 3B vienen de su catálogo público, y sus valores son estimados.
+
+## Regenerar los alimentos
+
+`datos/` tiene las listas y los programas que generan `alim.js`, `platos.js` y `prod.js`. El orden es `alim.py`, `plat.py`, `base.js` y `prod.py`; cada uno explica al inicio qué archivos recibe.
