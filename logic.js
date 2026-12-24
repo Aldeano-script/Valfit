@@ -56,6 +56,8 @@ function build(p,t,i,k){const n={30:4,45:5,60:7,75:8}[p.min],pd=wplan(p).ds[i];l
  for(const s of slots){const pn=(p.pin||[]).map(x=>exBy[x]).find(e=>e&&e.s==s&&!used.has(e.id)&&canP(p,e));if(pn){used.add(pn.id);out.push(pn.id);continue}let q=pool(p,s,k).filter(e=>!used.has(e.id));if(!q.length){const g=(EX.find(e=>e.s==s)||{}).g;q=EX.filter(e=>e.g==g&&!e.xt&&can(p,e)&&!used.has(e.id)&&!(p.no||[]).includes(e.id))}if(!q.length)continue;const e=q[(b+i)%q.length];used.add(e.id);out.push(e.id)}
  for(const s of['gl','co','hm','ca','bi','ro','pi','la','tr','cd']){if(out.length>=n)break;const e=pool(p,s,k).find(e=>!used.has(e.id));if(e){used.add(e.id);out.push(e.id)}}
  const sw=p.sw||{};for(let j=0;j<out.length;j++){const r=exBy[sw[out[j]]];if(r&&canP(p,r)&&!out.includes(r.id))out[j]=r.id}
+ // cambios que la persona pidió para esta rutina en la etapa actual: sustituidos, quitados y agregados
+ const rs=(p.rsw||{})[t];if(rs&&(!k||k<=rs.to)){const ok=r=>r&&canP(p,r)&&!(p.no||[]).includes(r.id);for(let j=0;j<out.length;j++){const r=exBy[(rs.m||{})[out[j]]];if(ok(r)&&!out.includes(r.id))out[j]=r.id}const q=out.filter(i=>!(rs.r||[]).includes(i));if(q.length)out.splice(0,out.length,...q);for(const i of rs.a||[])if(ok(exBy[i])&&!out.includes(i)){const c=out.findIndex(x=>exBy[x].g=='cardio');c<0?out.push(i):out.splice(c,0,i)}}
  return out}
 // ejercicios equivalentes: primero el mismo patrón, luego los que comparten el músculo principal
 const alts=(p,id,used)=>{const e=exBy[id],m=e.mu.split(' ');const sc=x=>{const q=x.mu.split(' ');return(x.s==e.s?6:0)+(q[0]==m[0]?3:0)+q.filter(a=>m.includes(a)).length*1.5+(x.g==e.g?1:0)+(!!x.cp==!!e.cp?1:0)-tier(x)*.8};
@@ -99,7 +101,7 @@ function rec(p,days,id,kg,before){const e=exBy[id],s=scheme(p,e),H=hist(days,id,
 /* ---- Menú ---- */
 const NOT={omni:'',veg:'mps',vegan:'mpslha'};
 const okTags=(p,t)=>{const x=(NOT[p.diet]||'')+(p.exc||[]).join('');return![...t].some(c=>x.includes(c))};
-const mealOk=(p,m)=>m.i.every(x=>okTags(p,fdBy[x.f].t)),mPool=(p,t)=>MEAL.filter(m=>m.t==t&&mealOk(p,m));
+const mealOk=(p,m)=>m.i.every(x=>okTags(p,fdBy[x.f].t)&&!(p.nf||[]).includes(x.f)),mPool=(p,t)=>MEAL.filter(m=>m.t==t&&mealOk(p,m));
 const MT={d:'Desayuno',c:'Comida',n:'Cena',s:'Colación'},PLAN={3:[['d',.3],['c',.4],['n',.3]],4:[['d',.27],['c',.36],['s',.12],['n',.25]],5:[['d',.24],['s',.1],['c',.34],['s',.1],['n',.22]]};
 const nut=(f,g)=>({k:f.k*g/100,p:f.p*g/100,c:f.c*g/100,f:f.f*g/100,fi:(f.fi||0)*g/100}),sum=a=>a.reduce((s,x)=>({k:s.k+x.k,p:s.p+x.p,c:s.c+x.c,f:s.f+x.f,fi:s.fi+(x.fi||0)}),{k:0,p:0,c:0,f:0,fi:0});
 const TOL=['aceite','miel'];

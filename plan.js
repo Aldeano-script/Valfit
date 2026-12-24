@@ -1,6 +1,6 @@
 // Gimnasios, color e intensidad de cada día, método de entrenamiento, ajuste con los comentarios y actualización de datos guardados.
 const VER=2,cln=o=>JSON.parse(JSON.stringify(o)),nid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,5);
-const uniq=a=>[...new Set(a)],lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' y '+a.at(-1);
+const uniq=a=>[...new Set(a)],lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+(/^\W*h?i(?!e)/i.test(a.at(-1))?' e ':' y ')+a.at(-1);
 /* ---- Datos de versiones anteriores: solo se agrega, nunca se borra ---- */
 function migrate(p){if(!p||p.v>=VER&&p.gyms&&p.gyms.length)return false;
  if(!p.gyms||!p.gyms.length){const g=p.place=='g';p.gyms=[{id:'g1',n:g?'Mi gimnasio':'Mi casa',place:g?'g':'c',eq:[...(p.eq||PRESET[p.place]||[])],sw:{...(p.sw||{})},w:{},rt:[],...(p.eq?{}:{nq:1})}];p.gym='g1'}
