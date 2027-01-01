@@ -44,6 +44,14 @@ Si cambias el formato de los datos, sube `VER` en `plan.js` y agrega el paso en 
 - iPhone: abre la app en Safari, toca Compartir y luego "Agregar a inicio".
 - Android: instala el APK, o abre la app en Chrome y elige "Instalar app" en el menú.
 
+## Widget de iPhone
+
+iOS no permite que un sitio ponga widgets, y publicar una app propia exige la membresía de pago de Apple. `widget.js` lo resuelve con [Scriptable](https://apps.apple.com/mx/app/scriptable/id1405459188), una app gratuita: en Perfil, "Widget para iPhone" copia un script con el plan de 5 semanas y la persona lo pega ahí. Después "Actualizar widget" abre `scriptable:///run/Valfit?d=…` con los datos nuevos.
+
+- No hay servidor: los datos pasan de Valfit a Scriptable dentro del teléfono, sin peso, molestias ni condiciones de salud.
+- El widget calcula el día con la fecha real, así que el entrenamiento es correcto aunque Valfit no se abra. Agua, proteína y sesiones muestran lo último que se pasó.
+- `widgetIOS` se copia con `toString()`: no puede usar nada definido fuera de esa función. Si cambias el formato de los datos, sube `v` y acepta el anterior en `good`.
+
 ## App de Android
 
 `android/` contiene una app mínima que abre estos mismos archivos sin internet y agrega lo que un sitio no puede hacer: alarma del cronómetro con la pantalla apagada, aviso del resumen semanal, cámara y guardado de copias.
