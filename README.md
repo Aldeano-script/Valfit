@@ -6,8 +6,9 @@ App web de entrenamiento y nutrición en español para iPhone, Android y computa
 
 - Evaluación inicial con objetivo, experiencia, si entrenas ahora, qué trabajaste en los últimos días, equipo, molestias, sueño, estrés y preferencias
 - Método elegido según esas respuestas, entre 16 comparados con estudios (Heavy Duty, volumen moderado, 5/3/1, pirámides, ondulante y más)
-- 196 ejercicios, 45 de ellos de abdomen, con un modelo humano 3D visto de lado, de frente y de espalda, más los que agregues tú
-- Inicio y término por ejercicio, cronómetro de descanso y alarma en plancha y cardio
+- 273 ejercicios, 65 de ellos de abdomen y 67 de cardio (cuerda, bicicleta, correr, caminar, baile, box, natación), con un modelo humano 3D visto de lado, de frente y de espalda, más los que agregues tú
+- Inicio y término por ejercicio, cronómetro de descanso y alarma en plancha y cardio. En los intervalos avisa cada cambio de fuerte a suave
+- El coach reacomoda la semana cuando no pudiste o no vas a poder entrenar, y todo se puede deshacer
 - Peso y repeticiones editables: la app ajusta las series que faltan y la siguiente sesión
 - Color por día: rojo al máximo, naranja a ritmo normal y verde claro relajado
 - Gimnasios: equipo, pesos y rutinas de cada lugar, con cambio desde Entrenar
@@ -16,7 +17,7 @@ App web de entrenamiento y nutrición en español para iPhone, Android y computa
 
 ### Figuras 3D
 
-`body.js` mueve el cuerpo, `fig3d.js` arma la escena y los aparatos, y `ex3d.js`, `ex2.js`, `abs.js` y `anim.js` tienen las poses. `anim.js` va después de los demás: da animación y máquina propias a ejercicios que antes mostraban la de otro y corrige técnica. Sus miniaturas están en `thumbs5.webp` (`t5` es la posición).
+`body.js` mueve el cuerpo, `fig3d.js` arma la escena y los aparatos, y `ex3d.js`, `ex2.js`, `abs.js`, `card.js`, `abs2.js` y `anim.js` tienen las poses. `semana.js` reacomoda la semana y `cardioc.js` contesta sobre cardio. `anim.js` va después de los demás: da animación y máquina propias a ejercicios que antes mostraban la de otro y corrige técnica. Sus miniaturas están en `thumbs5.webp` (`t5` es la posición).
 
 ## Coach
 
