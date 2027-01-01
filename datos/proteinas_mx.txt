@@ -1,0 +1,13 @@
+# Proteínas capturadas a mano. Marca;nombre;kcal,proteína,carbohidratos,grasa,fibra por 100 g;gramos por porción;unidad;gramos del envase
+# X-Gear (Farmacias Similares): x-gear.com.mx, consultado en enero de 2027. La barra usa la etiqueta (Open Food Facts).
+X-Gear;Proteína whey concentrate chocolate;406,70.8,18.5,5.6,2.2;30;medida;450
+X-Gear;Proteína whey vainilla;406,70.8,18.5,5.6,2.2;30;medida;600
+X-Gear;Proteína whey isolate zero carbs chocolate;375,85,0,2,0;40;medida;450
+X-Gear;Proteína whey isolate zero carbs vainilla;375,85,0,2,0;40;medida;450
+X-Gear;Proteína whey isolate zero carbs choco capuchino;375,85,0,2,0;40;medida;450
+X-Gear;Proteína low carb chocolate;393,86.6,8.3,0,0;30;medida;450
+X-Gear;Proteína bebible sin azúcar chocolate;45,7.9,2,.6,0;330;botella;330
+X-Gear;Proteína bebible sin azúcar vainilla;45,7.9,2,.6,0;330;botella;330
+X-Gear;Proteína bebible sin azúcar fresa;45,7.9,2,.6,0;330;botella;330
+X-Gear;Barra de proteína chocolate;272,36.8,24.6,8.8,0;57;barra;57
+X-Gear;Barra de proteína vainilla;264,36.2,32.8,4.8,0;58;barra;58

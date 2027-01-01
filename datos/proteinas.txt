@@ -1,0 +1,3599 @@
+# Mediana por marca de las proteínas en polvo de Open Food Facts (ODbL). Lo genera datos/prote.py. Marca;nombre;kcal,proteína,carbohidratos,grasa,fibra por 100 g;gramos por porción;productos resumidos
+MyProtein;Proteína whey;380,73,8.1,6.1,0;30;688
+MyProtein;Impact whey protein;384,73,7.6,6.3,0;30;334
+Optimum Nutrition;Proteína whey;384.4,77.4,9.4,4.8,0;31;243
+Bulk;Proteína whey;377,73,12,4,2.6;30;230
+MyProtein;Proteína whey isolate;362,82,5.7,1.2,0;30;230
+Prozis;Proteína whey;383.3,76,6.7,5.9,0;30;187
+ESN;Proteína whey;376,74,7.1,5,0;30;173
+MyProtein;Proteína clear whey;341,79.6,4.2,0.2,0;25;172
+MyProtein;Impact whey isolate;361,82,5.6,1.1,0;30;143
+BiotechUSA;Proteína whey isolate;372,84,4.3,2,0;25;134
+HSN;Proteína whey;365.5,77,6.6,3.3,0;30;124
+Protein Works;Proteína whey;374,71.2,14,3.7,1.5;30;122
+Per4m;Proteína whey;366.7,70,11,4.9,1;30;111
+XXL Nutrition;Proteína whey;387.4,78.8,5.9,6,1.5;30;106
+Vilgain;Proteína whey;389,75,7.7,6.1,0;30;104
+Scitec nutrition;Proteína whey;373.3,73,6.3,6.7,0;30;102
+BiotechUSA;Proteína whey;382.1,75,5.5,6.3,0;28;101
+ESN;Proteína whey isolate;349,83,2.3,0.1,0;30;100
+Bulk;Pure whey protein;379,73,12,4,2.6;30;96
+BiotechUSA;Iso whey zero;372,84,4,1.9,0;25;91
+ESN;Designer whey protein;376,75,6.8,5,0;30;86
+Shop Santé;Proteína whey isolate;391.9,74,10.3,4.3,0;34;83
+Star Nutrition;Proteína whey;386,75.4,6.2,7,0;37;83
+Body&fit;Proteína whey;368,78,5.7,4,0.4;28;76
+Bodylab;Proteína whey;387,73,8.1,6.5,0;30;75
+GNC;Proteína whey;370.6,75.8,8.5,3.2,0;31;74
+Prozis;Proteína whey isolate;360.1,84,4.2,1,0;25;68
+USN;Proteína whey;388.2,73.5,9,5.9,2.5;32;67
+MyProtein;Clear whey isolate;344,80,4,0,0;25;64
+Prozis;Proteína whey hidrolizada;381,85,5.1,2.9,0;31;61
+IronMaxx;Proteína whey;385,71,9.6,6.4,0;50;60
+GymBeam;Proteína whey;377,74,6.7,5.6,0;30;59
+MyProtein;Proteína vegetal;360,80,6.8,1.3,0;30;58
+Foodspring;Proteína whey;377,77,5.7,4.3,0;30;55
+Bulk;Proteína whey isolate;365,83,5,0.7,2.3;30;53
+Muscletech;Proteína whey;371,70.6,8.6,6.1,0;35;53
+Bulk;Proteína vegetal;370.5,78,4.8,5.5,2;30;52
+Nutrimuscle;Proteína whey isolate;372.4,84.3,7.4,0.9,0;30;48
+Optimum Nutrition;Gold standard 100% whey;383,77.4,9.4,4.8,0;31;48
+BiotechUSA;100% pure whey;383,75,5.5,6.4,0;28;47
+MyProtein;Impact whey;376.7,73.3,7.6,6,0;30;47
+Body&fit;Whey perfection;367.4,78.6,5.7,3.6,0.4;28;46
+HSN;Caseína;370.5,86,3.2,1.5,0;30;44
+Dux;Proteína whey;403.3,66.7,18.3,7,0;30;43
+MyProtein;Clear whey protein;340,80,4.4,0.5,0;25;43
+Applied Nutrition;Proteína whey;369.7,71.5,11.2,5.9,0;33;42
+MyProtein;Caseína;358.3,80,6.7,1.4,0;30;42
+Naughty Boy;Proteína whey;376.7,70,11,4.7,2.3;30;41
+Scitec nutrition;100% whey protein professional;371,73,4.7,6.7,0;30;41
+Musclesport;Proteína whey;371,71.4,11.4,5.7,5.7;35;40
+Sinob;Proteína whey;386.8,74.7,6.1,6.3,1;30;40
+Allnutrition;Proteína whey;403,70,15,6.6,0;30;39
+Bodylab;Proteína clear whey;346,83,1.8,0.1,0;30;39
+Decathlon;Proteína whey;379,70,15,3.6,0;30;39
+Nutrend;Proteína whey;380,75,7.9,5,1.5;30;39
+Transparent Labs;Proteína whey isolate;374.6,77.3,5.7,2.7,0;36;39
+Body Science;Proteína whey;378.5,73.1,5.1,5.9,0;31;38
+Bulk;Pure whey isolate;361,83.2,5,0.7,2.3;30;38
+HSN;Proteína vegetal;383.3,84,3.9,2.4,0;30;38
+Nutrimuscle;Proteína whey;384,76.3,8.3,3.3,0;30;38
+Rühls Bestes;Proteína whey;377.5,77.5,5.6,5.9,0;30;38
+Rühls Bestes;Proteína whey isolate;368,90,0.5,0.3,0;30;38
+Canadian Protein;Proteína whey;413.3,80,6.7,8.3,0;30;37
+Lee Sport;Proteína whey;397,75.7,6.2,6.7,0;30;36
+Rule 1;Proteína whey;388,71.6,11.8,6.1,0;34;36
+Women's Best;Proteína whey;367,79.4,5.5,3.3,0;30;36
+Optimum Nutrition;Gold standard whey;378,77.4,6.9,4.5,0;31;35
+Scitec nutrition;Proteína whey isolate;373,83,5.5,1.3,0;25;35
+Bulk;Proteína clear whey;344,80,4.8,0.8,1.5;25;34
+Canadian Protein;Proteína whey isolate;390.6,87.3,3.3,3.1,0;31;34
+Lee Sport;Proteína whey isolate;363.5,85,4.2,1,0;30;34
+NZ Muscle;Proteína whey;406,76.6,8.1,7.2,0;32;34
+Zumub;Proteína whey;374.9,74,5.3,6,0.3;30;34
+Body Attack;Proteína whey;392,75,7,6.6,0;30;33
+ESN;Designer whey;377,74,6.7,5,0;30;33
+Legion;Proteína whey;372.7,73.3,10,3.5,0;30;32
+ESN;Isoclear whey protein isolate;345,83,2.3,0,0;30;31
+ProDough;Proteína whey;354.5,74.8,6.1,3,0;33;31
+Revolution Nutrition;Proteína whey;397.3,67.6,13.5,8.1,0;37;31
+Amino Z;Proteína whey isolate;380.8,78.4,6.9,2.2,0.7;34;30
+Eric Favre;Proteína whey isolate;374.5,84.6,2.9,2.7,0;30;30
+MyProtein;Impact diet whey;364,60,12,6.4,3.3;60;30
+XXL Nutrition;Proteína whey isolate;363,89.4,3.9,0.3,1.3;30;30
+Per4m;Whey advanced protein;373.3,70,11.3,5,1;30;29
+Puregold;Proteína whey;384,75,12.2,4.4,0.9;32;29
+Muscleblaze;Proteína whey;387.8,69.4,15.9,5,0;36;28
+Olimp;Proteína whey;382.9,74.3,11.1,4.3,0;35;28
+Basic Supplements;Proteína whey;382.4,73.3,14.3,4.4,0;34;27
+Fitness Boutique;Proteína whey;387,82.3,7.3,2.1,0.2;30;27
+MyVegan;Proteína vegetal;353,78.6,6.2,1.4,0;30;27
+OstroVit;Proteína whey;377,70,15,2.3,0;30;27
+Ascent;Proteína whey;387,80.6,6.5,3.2,3.1;31;26
+Big;Proteína whey;395.3,72.7,9.1,6.9,1;30;26
+Bodylab;Clear whey;341.5,81.5,1.1,0.1,0;30;26
+Musclesport;Lean whey;367.9,71.4,11.4,5,5.7;35;26
+Nutricost;Proteína whey;365.8,69.4,8.3,5.9,0;36;26
+Per4m;Proteína whey isolate;366,86.7,1.6,1.3,0.2;30;26
+Polleo Sport;Proteína whey;389.5,76.7,6.9,6.7,0.7;30;26
+Protein Works;Proteína vegetal;372.7,86,5.7,0.9,0.8;30;26
+Protein Works;Whey protein 360 extreme;374.3,71.7,14,3.1,0.8;35;26
+QLF;Proteína whey;378,75,5.9,5.7,0.5;30;26
+BiotechUSA;Proteína clear whey;352,84,2.4,0.7,0;25;25
+GAAM;Proteína whey;384,74,9.1,5.8,1.6;35;25
+Levels;Proteína whey;406.2,75,9.4,7.8,0;32;25
+Prozis;Proteína clear whey;364,82,9.4,0,0;25;25
+AlpenPower;Proteína whey;393.3,73.3,5.6,5.6,0;30;24
+Body&fit;Proteína whey isolate;353,83.5,3.5,0.3,0.1;28;24
+Decathlon;Proteína whey isolate;379,80,8.6,3.2,0;30;24
+Dymatize;Proteína whey hidrolizada;366.7,80.5,6.7,3,0;30;24
+Mammut;Proteína whey;385,68,11.5,6.8,0;25;24
+Maxler;Proteína whey;394,75.9,7.2,6.4,0;33;24
+MyProtein;Soy protein isolate;360,83,4.9,1.1,0;30;24
+NXT Nutrition;Proteína de res;366.7,90,0.9,0,0;30;24
+Optimum Nutrition;Proteína whey isolate;360.5,80.8,4.9,1.3,0;31;24
+Revolution Nutrition;Proteína whey isolate;406.1,84.8,3,6.1,0;33;24
+Amix;Proteína whey isolate;375,88.6,2,1.4,0;35;23
+Eafit;Proteína whey;379,78,6.4,4,0;40;23
+GronG;Proteína whey;383,72,13,5.7,0;30;23
+Nutricost;Proteína whey isolate;378,81.1,5.4,1.4,0;37;23
+Prozis;100% whey hydro isolate;378,84.4,5.1,3.1,0;31;23
+Iron Brothers;Proteína whey;393,73.7,6.8,7.3,0;30;22
+Max Titanium;Proteína whey;408.8,66.7,18.7,6.8,0;40;22
+Protein A Co;Proteína whey;387,77.2,5.3,6.1,0;30;22
+Prozis;100% real whey protein;376.7,72.7,6.9,6.2,0;30;22
+Transparent Labs;100% grass fed whey protein;378,80.2,2.9,2.7,0;35;22
+ahead;Proteína whey;382,73.3,7.9,6,1.3;30;22
+Ghost;Proteína whey;382.4,71.4,11.8,4.5,0;35;21
+Musclesport;Proteína whey hidrolizada;371,71.4,11.4,5.6,5.6;35;21
+PhD;Proteína whey;390,64,11.2,8.1,3.2;28;21
+QLF;Tasty whey;378,75,6,5.7,0.5;30;21
+Rocka Nutrition;No whey;375,67,8.3,6.2,6.5;30;21
+Rule 1;Proteína whey isolate;369,80.6,6.7,1.5,0;31;21
+Adaptogen;Proteína whey;400,70.6,12.8,6.5,0;34;20
+Dymatize;Proteína whey;383.7,72,6,6.2,0;34;20
+Nutrimuscle;Whey native isolate;372.4,85.5,6.3,0.8,0;40;20
+Optimum Nutrition;Gold standard 100% whey protein;393.9,77.4,9.7,4.8,0;31;20
+Prozis;Clear whey isolate;364,82,9.4,0,0;25;20
+Rocka Nutrition;Proteína whey;385.8,67,8.2,6.2,6.5;30;20
+Upfront;Proteína whey;391,74,5.9,6.7,0;30;20
+Vilgain;Proteína clear whey;352,85,2.2,0.2,0;25;20
+Weider;Proteína whey;393.2,77.3,6.5,5.6,0;30;20
+Zumub;Proteína whey isolate;363.7,83.9,3,2,0.1;30;20
+All Stars;Proteína whey;389,75.8,7.9,5.9,0;30;19
+Eafit;Pure whey;379,78,6.5,4,0.5;40;19
+Genetix;Proteína whey;385,77.5,9.2,4.8,0;40;19
+HSN;Proteína whey isolate;376,89,2.7,1,0;30;19
+Mutant;Proteína whey;388.9,59.5,21.6,6.6,1.4;37;19
+NPL;Proteína whey;381,67,10,6.2,2.6;34;19
+Puls Nutrition;Proteína whey;376,73.7,7.3,6,0;30;19
+The Nutrition;Proteína whey;396,84.8,5,4,1.6;25;19
+True Nutrition;Proteína whey isolate;353,82.4,8.8,0,0;34;19
+Tsunami Nutrition;Proteína whey;396.7,77,8.5,5.6,0;30;19
+Allmax;Proteína whey isolate;400,90,6.7,0.8,0;30;18
+AlpenPower;Bio whey protein;392.7,75.1,4.7,5.6,0;30;18
+Bulk;Clear whey isolate;344,80,4.8,0.8,1.5;25;18
+GymBeam;True whey protein;376,73.3,6.5,5.7,0;30;18
+KFD;Proteína whey;375.3,79,4,4.7,0;30;18
+Life Pro;Proteína whey;386.8,73.3,8.8,6,0;30;18
+Maxi Nutrition;Proteína whey;376.8,75.5,5.8,5.2,0;30;18
+Muscle Nation;Caseína;363.9,59,15.6,4.4,7.5;40;18
+MyProtein;Clear whey;333,76.9,5.6,0.2,0;25;18
+QNT;Proteína whey;384,76.3,9.2,5.9,0;30;18
+Star Nutrition;Caseína;356.3,79,5.6,1.6,0.6;30;18
+Amix;Proteína whey;373.5,75,7.8,4.7,0;35;17
+Dragon Pharma;Proteína whey;366.2,67.9,8.5,5.7,0.3;37;17
+Dymatize;Proteína whey isolate;366.7,82,6.2,1.9,0;30;17
+GNC;Proteína whey isolate;370.4,78.1,6.8,1.6,0;32;17
+Masmusculo;Proteína whey;388.7,72.7,13.1,4.6,0;30;17
+Musclesport;Lean whey iso hydro;371,71.4,11.4,5.6,5.6;35;17
+PVL;Proteína whey isolate;375,84.4,6.2,3.1,0;32;17
+Six Star;Proteína whey;367.3,63.8,17,5.4,0;47;17
+Swedish Supplements;Proteína whey;381.8,73,8.8,6.8,1.5;33;17
+Vilgain;Clear whey isolate;352,84.6,2.3,0.2,0;25;17
+XPN;Proteína whey;348.6,65.7,11.4,4.3,0;35;17
+Applied Nutrition;Proteína whey isolate;368,88,1.6,1.6,0;25;16
+Avvatar;Proteína whey;391.4,74.3,10.9,5.6,0;35;16
+BioX;Proteína whey;400,74.3,8.6,7.1,0;35;16
+Bulk;Caseína;354,82.5,4,1.7,0;30;16
+EHPlabs;Proteína whey;376.7,73.9,8.8,4.3,0;33;16
+Emerald Labs;Proteína whey;383.9,72.6,11.9,5,0;31;16
+Evo Sports Fuel;Proteína whey;383.2,76.3,5.9,6.2,1.2;30;16
+Fayn;Proteína whey;370,73.7,7,5.2,0;30;16
+Fitness Boutique;Whey harder;383,84.5,7.1,1.4,1.2;30;16
+Genius Nutrition;Proteína whey;374.4,76,7.4,4,1.4;33;16
+GymBeam;True whey;383,74,6.4,5.6,0;30;16
+Isopure;Proteína whey isolate;354.8,79.4,3,1.6,0;32;16
+Kruidvat;Proteína whey;382,75,6.7,5.9,0.6;30;16
+Lee Sport;Cfm whey protein;406.5,76.6,5.7,6.8,0;30;16
+NZ Protein;Proteína whey;410.5,77.9,6.7,7,0;31;16
+Optimum Nutrition;Caseína;352.9,72.7,10,1.8,2.9;33;16
+Overshield;Proteína whey;364.2,73.3,5.8,5.3,2.3;30;16
+Proteinfabrikken;Proteína whey;392,74.5,9.6,6.4,0;45;16
+Prozis;Caseína;361,76.6,9.7,2,0;33;16
+Rule 1;Whey blend;391,70.1,11.7,6.5,0;35;16
+Star Nutrition;Supreme casein;356.3,79,5.6,1.6,0.6;30;16
+VPA;Proteína whey;413,79.8,10.1,6,0;30;16
+Vit4ever;Proteína whey;383.7,70.8,7.5,7.1,0.3;30;16
++Watt;Proteína whey;379,88,3,1.4,0;25;15
+Alfa;Proteína whey;391,72.7,9.1,6.4,0;33;15
+Applied Nutrition;Critical whey;369.7,71.5,11.2,5.9,0;33;15
+Applied Nutrition;Proteína clear whey;370,89.7,2.6,0.5,0;25;15
+Aptonia;Proteína whey;364,81,5,2.5,0.8;30;15
+Body Builder;Proteína whey;415,74.6,14.9,4.8,0;34;15
+Diesel;Proteína whey isolate;366.7,90,0,0,0;30;15
+Emrald Labs;Proteína whey;383.9,69.4,12.3,5,0;33;15
+Engel Nutrition;Proteína whey;357,80.9,4.6,1.6,1;30;15
+GymBeam;Just whey;377,74.9,6.7,5.6,0;30;15
+HSN;Soy protein isolate;379,86,3.6,1.8,0;30;15
+Multipower;Proteína whey;375,73,11,4,0;30;15
+MyProtein;Impact whey protein milkshake;369,69,12.8,4.2,0;29;15
+Nutrata;Proteína whey;400,66.7,17.7,6.7,0;30;15
+Primabolics;Proteína whey;397,77,9.3,5.3,0;30;15
+Proteinocean;Proteína whey;344,76,6.2,1.2,0;25;15
+Quamtrax;Proteína whey isolate;369,81,5.4,1.4,0;30;15
+V Nutrition;Proteína whey;370,72.3,12.3,3.3,0.7;30;15
+Allin;Proteína whey;388,75.8,9.2,4.7,0;33;14
+AlpenPower;Proteína whey isolate;372,89,2.5,1.4,0;30;14
+Alter Nutrition;Proteína whey;364.5,73,5.7,4.9,0;25;14
+Body Attack;Proteína whey isolate;381,88.9,3.4,1,0;30;14
+Body IP;Proteína whey;379,76.2,6,4.9,1.4;30;14
+Bombbar;Proteína whey;379,73.7,5.3,6.3,0;30;14
+Bulk;Vegan protein;363.5,70.2,9.6,4.9,4.2;35;14
+Dux;Proteína whey isolate;372.4,81.4,5.5,2.1,0;30;14
+Earth Fed Muscle;Proteína whey;364,76.7,12.4,0,0;32;14
+Engel Nutrition;Finest whey;356.8,80.6,4.3,1.6,1;30;14
+Far East Alchemy;Proteína whey;387.7,69.2,16.4,4.5,0;33;14
+Go Good;Proteína whey;407,75,6.4,6.9,0.2;30;14
+GymBeam;Proteína whey isolate;351,82,1.3,1.2,0;25;14
+HSN;Pea protein isolate;409.5,80,4.2,7.7,0;30;14
+Happy Way;Proteína whey;400,70.2,12.8,7.7,0;30;14
+Integralmedica;Proteína whey;403.3,70,17,6.1,0;30;14
+Kevin Levrone;Proteína whey;393,75.5,11,4.3,0;30;14
+Nutripure;Proteína whey isolate;378.5,83.3,5.8,1.8,0;30;14
+Nutritech;Proteína whey;368.8,71.9,9.4,4.5,1.9;32;14
+Perfect Sports;Proteína whey isolate;366.7,88.3,0,0,0;30;14
+Protein Works;Proteína whey isolate;362.5,85.5,5.2,1.2,0;25;14
+Protein Works;Vegan protein;364.7,84.2,6.1,1.2,1.1;30;14
+Prozis;100% whey prime;394.5,82,3.7,5.5,0;25;14
+Prozis;Real whey;373,76,5.6,6,0;25;14
+Revolution Nutrition;High whey;397.3,67.6,13.5,8.1,0;37;14
+Rühls Bestes;Caseína;360,86,1.2,1.4,0;30;14
+Rühls Bestes;Whey protein konzentrat;378,75.1,5.9,5.9,0;30;14
+Shop Santé;Proteína whey;382.2,66.9,18.2,4,0.2;33;14
+Sunday Natural;Proteína whey;380.5,70,6.8,6.2,1.6;30;14
+TBJP;Proteína whey isolate;383.3,80,8,3.6,2;30;14
+True Nutrition;Proteína whey;382.4,73.5,10.3,5.9,0;34;14
+Vilgain;Grass fed whey protein;394,74,9.1,6.1,0;30;14
+BiotechUSA;Iso whey zero clear;352,84,2.8,0.7,0;25;13
+Body Attack;Proteína clear whey;343.3,82.7,1.4,0.2,0;30;13
+Body Energy Club;Proteína whey;387.1,77.4,9.4,6.2,0;32;13
+Body Fortress;Proteína whey;400,66.7,15.6,7.8,0;45;13
+Body IP;Perfect whey;379,76,6,4.9,1.5;30;13
+Bulk;Pure whey;377,73,12,4,2.7;30;13
+Canadian Protein;Whey protein concentrate;412.5,75.8,6.7,8.3,0;32;13
+Clean Nutrition;Proteína whey;395,77.4,7,6.3,0;35;13
+Dux;Whey protein concentrado;406.7,66.7,18.3,7,0;30;13
+Dymatize;Iso100 hydrolyzed protein;367,83.3,6.7,3.1,0;30;13
+Eiyolab;Proteína whey;406,80,7.4,6,0;30;13
+Eric Favre;Proteína whey;376,74.7,9.7,5.7,0;30;13
+Everbuild;Proteína whey;370.1,70.6,11.8,3.2,3.1;31;13
+GN;Proteína whey;385,74.7,6.7,6.3,0.7;30;13
+Growth Supplements;Proteína whey;400,73.3,11.7,6.7,0;30;13
+Inkospor;Proteína whey;361,75,7.5,2.8,0;30;13
+Limitless Pharma;Proteína whey isolate;393.9,81.8,4.5,4.5,0;33;13
+Maxler;Ultra whey;390,76.7,7.7,6.3,0.9;30;13
+MyVegan;Soy protein isolate;349,81,5.7,1.1,0;30;13
+NXT Nutrition;Proteína whey;376.7,75,8,5,1;30;13
+Per4m;Isolate zero;366,86.7,1.5,1.3,0.7;30;13
+Protein Ocn;Proteína whey;344,76,6.3,1.2,0;25;13
+Protéalpes;Proteína whey;380,73.9,14,3.3,0;35;13
+Prozis;100% real whey isolate;363,84,5.2,1.2,0;25;13
+Prozis;Proteína vegetal;393,78,8.3,6.3,0;30;13
+Self Omninutrition;Proteína whey;380,75,11,3.2,0;30;13
+Trec;Proteína whey;347,74,7,4,0;30;13
+Vilgain;Proteína whey isolate;364,84,4.2,0.7,0;30;13
+Zumub;100% whey concentrate;373,74,5.7,6.1,0.3;30;13
+Applied Nutrition;Critical whey advanced protein;367.7,71.8,12.3,4.9,0;33;12
+Believe Supplements;Proteína whey isolate;381,87.1,5.8,0,0;31;12
+Bulk;Pea protein isolate;381,78,4,5.6,1;30;12
+Bulk;Proteína whey hidrolizada;373.3,85.8,6.3,1.3,0;30;12
+Bulk;Soya protein isolate;357,83.7,3.5,0.8,0.6;30;12
+DNS;Proteína whey;388,72.6,10.3,6,0;34;12
+Dark Lab;Proteína whey;350,70,16,1.1,0;30;12
+Essential Nutrition;Proteína whey;363.3,73.3,9.8,2.3,0;30;12
+InShape Nutrition;Proteína whey;390,74,10,4.8,1.5;30;12
+IronMaxx;Proteína clear whey;342,82.5,1.7,0.5,0;30;12
+IronMaxx;Proteína vegetal;392,73.5,5.2,7.9,0;30;12
+Iswari;Proteína vegetal;380.5,60.5,8.1,8.6,5;40;12
+Leanfit;Proteína whey;406.2,75.4,6.1,6.4,0;32;12
+Muscle Moose;Proteína whey;391,76.7,8.7,5,1.3;30;12
+MyProtein;Essential whey protein;436,68,3.4,16,0;25;12
+Naked Whey;Proteína whey;405.2,65.8,21.6,5.8,2.5;38;12
+Nu3;Proteína whey;368,74.8,7.2,4.3,0;30;12
+Nutrabolics;Proteína whey hidrolizada;371,80,8.4,2.8,1.4;35;12
+Nutrimuscle;Native whey isolate;371,83.5,7.3,0.9,0;30;12
+Per4m;Whey hydrate;333.3,76.7,2.3,1.7,0;30;12
+Proteini.si;Proteína whey;404.8,72.5,8.1,9.2,0;30;12
+Prozis;Real whey 100% whey protein;382.7,76.3,5.6,6.2,0;25;12
+Prozis;Real whey isolate;356.7,84.5,4,0.7,0;25;12
+Puregold;Compact whey gold;381.1,72.5,12.3,4.4,0.9;32;12
+Savas;Proteína whey;386,71.4,13.2,6.3,0.5;28;12
+TNT;Proteína whey;390.5,75.5,5.3,6.4,0;30;12
+True Nutrition;Proteína vegetal;353,79.4,8.8,2.9,2.9;34;12
+Tsunami Nutrition;Proteína whey isolate;378.3,86.7,3,2.2,0;30;12
+USN;Proteína whey isolate;367.3,86.8,1.1,1.7,0.5;26;12
+Upfront;Proteína clear whey;346.5,80,2.5,1.8,0;25;12
+Vit4ever;Yummy whey protein;381.7,70.8,7.6,7,0.3;30;12
+XXL Nutrition;Perfect whey protein;400,78.7,5,6.7,1.5;30;12
++Mu;Proteína whey;391.9,56.2,27.4,5.9,0.3;35;11
+Allin;Proteína whey isolate;414,80,12.9,4.9,0;35;11
+Allmax;Proteína whey;413,65.2,23.9,5.4,2.2;46;11
+Animal;Proteína whey;390.9,71.4,10.7,6.9,0;29;11
+Animal;Proteína whey isolate;375,75.8,9.1,3.1,0;33;11
+Athlene;Proteína whey;382.7,75,6.3,6.2,0;32;11
+Basic Supplements;Proteína whey isolate;354.8,83.9,6.5,1,0;31;11
+Battery Nutrition;Proteína whey;373.3,70,13.6,4,0.7;30;11
+Big;Only whey zero;396.6,72.4,9.2,7,2;30;11
+Biogen;Proteína whey isolate;388.8,70,13.3,5,0.3;30;11
+BiotechUSA;Iso whey clear;352,84,2,0.7,0;25;11
+Body Attack;Clear iso whey;343.3,82.3,1.4,0.2,0;30;11
+Body Science;Caseína;347,78,5.8,1.9,0;33;11
+Bodytech;Proteína whey;389,68.6,10.8,6.2,0;35;11
+Bodytech;Proteína whey isolate;371.4,80.6,3.5,3.2,0;30;11
+ENA;Proteína whey;412.9,80.6,6.1,7.4,0;31;11
+ESN;Iso whey hardcore;360,84,2.7,0.8,0;30;11
+Evo Sports Fuel;One whey;385,76.7,5.9,6.3,1.3;30;11
+Evolve;Proteína whey;393.9,76.3,10,5.7,0;30;11
+Fayn;Allwhey protein;370,73,7.7,5.2,0;30;11
+Genetic Nutrition;Proteína whey;382,74.9,7.1,4.8,0.4;30;11
+Iconfit;Proteína whey;400,77.3,6.4,7,0;25;11
+Levels;Grass fed whey protein;406.2,75,9.4,7.8,0;32;11
+Limitless Pharma;Proteína whey;400,65.7,17.1,8.6,0;35;11
+Momentous;Proteína whey isolate;358.6,79.7,7.8,0,0;25;11
+Musashi;Proteína whey;397,75.8,8.2,6.1,0.6;33;11
+Muscle Nation;Custard casein protein;364,59,15,5.2,7.5;40;11
+Muscletech;Proteína whey isolate;350.8,78.1,5.5,1.2,0;32;11
+MyProtein;Whey fwrd;366,78.1,12.1,1.8,3.9;27;11
+NZ Protein;Proteína whey isolate;381,87.4,2.9,1,0;31;11
+Neosupps;Clear isolate;380,84,9.7,0,0;25;11
+Neosupps;Proteína clear whey;380,84,9.7,0,0;25;11
+Nutrimuscle;Whey native;376,75.6,8.2,4.2,0;40;11
+PBN;Proteína whey;396.7,78.2,7.4,6,0.7;30;11
+PVL;Proteína whey;378.4,64.9,13.5,3.9,2.6;38;11
+Peak;Proteína whey;354,77,2,3.2,0;33;11
+Per4m;Advanced whey protein;372,71,11.7,5,0.9;30;11
+Premier Protein;Proteína whey;375,75,7.7,5.1,0;40;11
+Promix;Proteína whey;397.1,73.5,19.4,4.7,0;34;11
+Prozis;Whey hydro isolate;376,83.9,6.3,3.1,0;31;11
+REYS;Proteína whey;390,72.7,13,5.3,0;30;11
+Rühls Bestes;Whey protein isolat;358,90,2.2,0.6,0;30;11
+Sinob;Honest whey;386,74.3,5.5,6.3,1;30;11
+Sinob;Honest whey+;387,74.8,6.1,6.5,1;30;11
+Star Nutrition;Proteína vegetal;392,76,2.9,8.4,3.6;25;11
+Sweat Ethic;Proteína whey;382.4,73.5,8.2,7.1,0;34;11
+TWP;Proteína whey;356.7,72.5,8.7,3.6,2;30;11
+Top Athlete;Proteína whey isolate;379,84.2,2.8,1.9,0;33;11
+True Source;Proteína whey;390.6,71.9,9.4,6.2,0.2;32;11
+Ultora;Proteína whey;377,71.3,12.5,4.7,1.9;30;11
+VALX;Proteína whey;387,72,13.7,5,0;30;11
+VPA;Premium whey;413.3,79.7,10.1,6,0;30;11
+Vitobest;Proteína whey;377,67,19.3,4.3,0;30;11
+Wellah;Proteína clear whey;346.2,76.9,7.4,1.9,0;27;11
+XPN;Whey x;348.6,65.7,11.4,4.3,0;35;11
+XXL Nutrition;Proteína clear whey;349,84.2,4.4,0.1,0.1;25;11
+Yava Labs;Proteína whey isolate;375,85,2.7,2.6,0;30;11
+iO.GENIX;Proteína whey;387,76.1,9.1,5,0;30;11
+Ascent;100% whey native whey protein;387,79.4,7.9,3.2,3.2;31;10
+Beyond Yourself;Proteína whey isolate;403.3,86.7,3.3,5,0;30;10
+Big;Only whey;396.7,74.1,7.5,6.8,0;30;10
+BioX;Power whey complex;400,74.3,8.6,7.1,2.9;35;10
+Black Protein;Proteína whey;372,86.8,3.1,1,0.1;30;10
+Body&fit;Isolate perfection;353,82.5,3.7,0.3,0.5;28;10
+Body&fit;Perfection whey;377.8,75.7,7.2,5.4,1.4;35;10
+Body&fit;Whey essential;395,77.5,5.6,6.8,0;25;10
+Bulk Nutrients;Proteína whey;387.9,76.3,9.7,4.6,0;30;10
+C4;Proteína whey;380.4,71.2,8,6,0;35;10
+Diesel;Proteína whey;342.9,68.6,11.4,2.9,0;35;10
+Dragon Pharma;Whey phorm;366.2,68.7,8.3,5.7,0;36;10
+ESN;Proteína vegetal;375.5,74.3,5,4.3,0;30;10
+Extrifit;Proteína whey;389.5,75.5,6.4,6.7,1.2;30;10
+GN;Dairy whey;386.7,74.6,6.3,6.3,0.7;30;10
+GNC;Pure isolate;363.8,78.1,9,1.6,0;32;10
+Gogonuts;Proteína whey;400,76.7,6.7,6,3.3;30;10
+Growth;Proteína whey;404.7,75,14,6.8,0;30;10
+Hej;Proteína whey;381.5,70.4,9.2,6.6,0;30;10
+Inlead;Proteína whey;378.5,73.5,6.3,6.2,0.9;30;10
+Inspired;Proteína whey isolate;370.3,78.8,5.8,3.1,0;32;10
+Life Pro Nutrition;Proteína whey isolate;361,83.3,4.4,1,0;30;10
+Muscle Nation;Proteína whey isolate;362.8,74.7,8.5,1.5,2.1;33;10
+NPL;Platinum whey;387,69.5,10.2,6.2,2;33;10
+NXT Level;Proteína whey isolate;398,87,3.4,4,0;30;10
+Naked Nutrition;Proteína whey;405,67.6,21.1,6.3,0;37;10
+Neosupps;Proteína whey;378.5,75,6.3,5,0;30;10
+Nothing Naughty;Proteína whey;398.5,71.6,14.2,6.4,0;25;10
+Nu3;Proteína vegetal;389.5,70.6,6.8,7.5,0;30;10
+Nutrabio;Proteína whey;381.7,73.4,8.5,5.9,0;34;10
+Nutrabio;Proteína whey isolate;383,82.8,6.5,0,0;30;10
+Nutricost;Whey protein concentrate;366,69.4,8.5,6.3,1.2;36;10
+Nutrimuscle;Caseína;360,78.5,6.5,1.5,0;30;10
+Olimp Sport Nutrition;Proteína whey;382.9,74.6,11,4.2,0;35;10
+Optimum Nutrition;Gold standard whey protein;374.5,77.4,8.1,4,1.1;31;10
+Optimum Nutrition;Proteína whey hidrolizada;345.7,74.1,7.3,2.4,1.9;40;10
+Orgain;Proteína vegetal;375,50,27.5,5.8,6.4;40;10
+Powerfood;Proteína whey;382.7,74,7,6,0;30;10
+Primeval Labs;Proteína whey;395,61.8,17,8.2,0;37;10
+Protein Works;Diet whey complex;375,64.5,14.7,5.7,0;30;10
+Protein Works;Diet whey isolate;364,87.5,4,1.1,0;25;10
+Purasana;Proteína vegetal;379.6,59.5,8.8,7.3,7.3;28;10
+Pure Choice Farms;Proteína whey isolate;383.1,76.7,9.9,1.5,1.4;36;10
+Rühls Bestes;Proteína clear whey;348,87,0.2,0.1,0;30;10
+Scorpion Supplements;Proteína whey;395.7,74.4,8.1,6.9,0;32;10
+Solid Nutrition;Proteína whey isolate;360,87.5,0.6,0.9,0;30;10
+Tommi Nutrition;Proteína whey;365.2,80.5,5.1,3.6,0;30;10
+Truvani;Proteína whey;384.6,72.7,15,3.8,8.7;28;10
+USN;Hardcore whey gh;410.7,81.8,6.1,6.8,2.7;33;10
+VPA;Proteína whey isolate;380,87,4.7,1,0;30;10
+Way Up;Proteína whey;376.7,70.5,10.2,5,6.1;30;10
+Weider;Proteína whey isolate;371,84.5,3.1,1.4,0;30;10
+Wellah;Clear whey protein;346.2,76.9,7.5,1.9,0;26;10
+XXL Nutrition;Clear whey isolate;349,84.2,4.4,0.1,0.1;25;10
+XXL Nutrition;Proteína whey hidrolizada;362.5,86.5,2.6,2.6,0.5;30;10
+7 Nutrition;Proteína whey;395,78,5.8,6.6,0;35;9
+Activlab;Proteína whey;392,75,9.8,5.9,0;30;9
+Aldi Sports;Proteína whey;383.3,77,6.1,5,0;30;9
+Alter Nutrition;Whey proteine bio;365,73,5.7,4.9,0;30;9
+Amfit;Proteína whey;388.9,76,6.9,7,1.5;30;9
+Amix;Black cfm isolate;368.6,88,2.3,1.1,0;35;9
+Animal;Isolate loaded whey protein;375,75.8,9.1,3.1,1.7;33;9
+Athlene;Active whey protein;381,76.2,6.3,6.3,0;32;9
+Battery;Proteína whey;376.7,70,13.6,4.1,0.7;30;9
+Big Man;Proteína whey;379,74,12,3.1,0;30;9
+BiotechUSA;Proteína vegetal;424,74,13,7.8,3.2;25;9
+Black Protein;Whey arkens;372,86.8,3.1,1,0.1;30;9
+Bodyfuel;Proteína whey;387,71.9,15.9,3.8,0;30;9
+Bold;Proteína whey;396.7,73.3,11.3,6.7,0.7;30;9
+Bulk;Micellar casein;356,82,4.7,1.6,0;30;9
+CNP;Proteína whey;383,70,15,4.7,0;30;9
+Core Nutritionals;Proteína whey isolate;355,84.5,3.2,0,0;28;9
+Dux;Fresh whey;406.5,66.7,17.3,6.3,0;30;9
+Dux;Whey protein isolado;372.4,80,5.5,2.1,0;30;9
+ESN;Flexpresso whey protein;366.7,72,9.5,4.3,3;30;9
+ESN;Isoclear whey isolate;346,81,2.3,0,0;30;9
+Ekkovision;Proteína whey;366.2,73.2,11.2,4.2,2.8;35;9
+Enervit;Proteína whey;408,78,7.4,7.1,0;30;9
+Faction Labs;Proteína whey;379,75.6,9.6,3.8,0;33;9
+Genetix;Lean whey;385,77.2,9,4,0;40;9
+Genius Nutrition;Whey x5;372.7,76,7.2,3.9,2;33;9
+German Elite Nutrition;Proteína whey;385,73.6,6.9,7.1,0;30;9
+Go Good;Proteína whey isolate;372,84.7,1,1,0;30;9
+Grizzone;Proteína whey;411,80,8,7,0;30;9
+IronMaxx;Clear whey isolate zero;343,83,1.7,0.5,0;30;9
+Iswari;Super vegan protein;376,60,12,7.8,6.2;40;9
+Kevin Levrone;Proteína whey isolate;363.3,83.3,3.6,1.5,0;30;9
+Metalab;Proteína whey;376,72.5,11,4.3,1.5;34;9
+Muscleblaze;Proteína whey isolate;373.3,82.2,4.9,1.9,0;33;9
+MyProtein;Micellar casein;366.7,80,9.7,1.7,0;30;9
+MyVegan;Proteína clear whey;326,63,14.4,0,0;16;9
+NXT;Proteína de res;366.7,90,0.9,0,0;30;9
+NXT Level;Proteína whey;387,76.7,7,6,0;30;9
+Naked;Proteína whey;405,67.6,21.6,6.7,0;37;9
+Nakpro;Proteína whey;368.9,64.9,20.8,2.9,0;41;9
+Nutristat;Proteína whey;367,83.3,3.3,1.7,0;30;9
+PhD;Diet whey;390,64,11.2,8.1,3.4;32;9
+Polleo Sport;Pro whey;386.7,76.7,13,3.3,0;30;9
+ProSupps;Proteína whey;384.6,66,11,7.8,0;36;9
+Probiotica;Proteína whey;406.7,73.3,13,6.6,0;32;9
+Protein Works;Proteína clear whey;340,81,2,0,0;25;9
+Prozis;Supreme whey protein;376.7,80,7,3.3,0.7;30;9
+Reflex Nutrition;Proteína whey;360,80,4.4,2,2.5;30;9
+Rival Nutrition;Proteína whey;375,78.1,6.4,3.1,0;32;9
+Rocka;No whey;387,70,8.7,5.9,6.9;30;9
+Rühls Bestes;Whey protein isolat zero l;368,92,0.5,0.3,0;30;9
+Sponser;Proteína whey isolate;370,86,2,1,0;25;9
+SportLife Nutrition;Proteína whey;394,80,5.4,6.7,0;30;9
+Sportlife;Proteína whey;381,79,1,5,0;30;9
+Sportness;Proteína whey;373,80,4.8,2.5,0;30;9
+Supplementler;Proteína whey;390,76.7,7.7,6,0;30;9
+Svenskt Kosttillskott;Proteína whey;391,78.8,6,5.2,0.9;33;9
+Titan Nutrition;Proteína whey;406,75,12.5,7.8,0;32;9
+USN;Blue lab whey;388,73.8,9.4,5.4,0.9;32;9
+USN;Bluelab whey protein;389.1,70.7,10,6.2,0.5;32;9
+Ultimate Nutrition;Proteína whey;400,83.3,6.7,3.3,0;30;9
+Vilgain;Grass fed multi whey protein;379,77,6.7,4.6,0;30;9
+Warrior;Proteína whey;348,72,6.2,7.6,0;25;9
+Women's Best;Fit whey protein;365,79.4,4.8,2.8,0;30;9
+XXL Nutrition;Perfect whey;400,78.5,7.4,6.3,1.5;40;9
+XXL Nutrition;Whey isolate zero;354,90.1,2,1.1,1.2;30;9
+Yam Nutrition;Proteína whey isolate;358,84,2.3,1.5,0;30;9
+Yava Labs;Pure iso whey;375,85,2.7,2.6,0;30;9
+Zec+;Proteína whey;381,75,5.9,6,1.2;40;9
+Adaptogen;Tasty whey;397.1,70.6,12.6,6.5,0;34;8
+Aldi Sports;Clear whey;346.7,80,2.9,0.5,0;30;8
+Aldi Sports;Proteína clear whey;346.7,80,2.9,0.5,0;30;8
+Allnutrition;Proteína whey isolate;378.3,81.4,4.6,3,0;30;8
+Basix;Proteína whey;362,78.1,2.8,4.4,0;32;8
+Big Joy;Proteína whey;381.7,71.7,9,6.2,0;34;8
+BiotechUSA;Iso whey zero black;408.5,90,4.5,3,0;30;8
+Black Skull;Proteína whey;416.7,70,19.7,6.3,0;30;8
+Body Attack;Caseína;375,88,3.3,1,0;30;8
+Bodybuilding Depot;Proteína whey;385,77.8,4,7.3,0.1;50;8
+Bodytech;Whey tech pro;388,71.8,9.5,3.3,0;34;8
+Bulk;Clear whey;349.5,77.5,5.7,0.8,1.6;30;8
+Dymatize;Elite 100% whey;385.5,72,6.4,6.1,0;34;8
+Dymatize;Iso100 hydrolyzed protein;362,78.1,6.2,2,0;32;8
+Eiyolab;Proteína whey isolate;370,89.5,2.1,0.4,0;30;8
+Elevation;Proteína whey;389.2,72.1,13,4.9,1;45;8
+Equate;Proteína whey;360,61.9,10,4,0;49;8
+Everbuild Nutrition;Proteína whey;375,71.2,12.9,3.2,3.2;31;8
+Far East Alchemy;Whey protein elixir;389.2,69.4,15,4.4,0;33;8
+Feel Good Protein;Proteína whey;381.5,73.7,10.4,5.9,0.9;35;8
+Foodspring;Proteína vegetal;379.5,70,1.7,9,8.3;30;8
+Garden of Life;Proteína whey;378,68.1,18.9,4.6,7.5;33;8
+Godsrage;Proteína whey;383.5,74.8,7,6.1,0.5;30;8
+Huge Supplements;Proteína whey;395,73.4,9.9,6.1,2.7;34;8
+ISO Advanced;Proteína whey isolate;355.6,84.4,3,0,0;36;8
+Landerfit;Proteína whey;375.6,69.4,11.6,5.7,0;36;8
+Lee Sport;Caseína;374.5,86.5,3.8,1.8,0;30;8
+Life Pro Nutrition;Proteína whey;389,70,11,6.3,0;30;8
+Mars;Proteína whey;390.7,74.3,9.7,7.3,0;35;8
+Meiji;Proteína whey;392.9,71.4,13.6,6.4,0;28;8
+Mullins Whey;Proteína whey isolate;363.8,75.8,12.1,0,0;33;8
+MuscleAdd;Proteína whey;400,72.5,16,4.3,1.4;34;8
+Muscletech;Nitro tech 100% whey gold;380,72.7,6.4,6,0;32;8
+Muscletech;Nitro tech whey protein;351.1,66.7,8.5,5.8,0;45;8
+My Pro;Proteína whey;373.1,75.4,12.1,3,0;33;8
+MyProtein;Impact casein;355.8,80,5.8,1.7,0;30;8
+MyProtein;Proteína whey hidrolizada;341.1,76.8,8.1,0.5,0;26;8
+MyProtein;Vegan protein blend;373,71.5,6.3,4.3,1.8;30;8
+NXT;Beef protein isolate;366.7,90,0.9,0,0;30;8
+NZ Protein;Proteína vegetal;406,74.9,7.3,9.3,3.8;31;8
+Naked Nutrition;Naked whey;400,80,10.7,5.7,0;37;8
+Nothing Naughty;Premium whey protein;398.5,71.6,13.8,6.4,0;25;8
+Nutrend;Proteína whey isolate;375,84,5,2,0.5;25;8
+Nutripure;Whey isolat native;380,86.5,3.5,1.9,0;30;8
+Nutristat;Bio whey;367,79.9,3.3,1.7,0;32;8
+Olimp;Whey protein complex;382.4,74.6,11.1,4.2,0;35;8
+Optimum Nutrition;100% gold standard whey;386,78.9,9.7,4.3,0;30;8
+Optimum Nutrition;100% whey gold standard;382.5,77.4,9.4,4.8,0;31;8
+Overshield;Proteína clear whey;341,81.2,1.9,0.2,0.1;30;8
+Pro Nutrition;Proteína whey;397,65.8,18.7,6.3,0;38;8
+Protein A Co;Cfm whey protein;389,77.1,5.5,6.1,0;30;8
+Prozis;Real whey protein;374.5,74,6,6.1,0;30;8
+Pure Gold Protein;Proteína whey;390.8,74.5,12.6,4.4,0;32;8
+Radix;Proteína whey;371.5,79.5,7.6,1.3,0;32;8
+Reflex;Proteína whey;360,80,5.2,2,1.4;30;8
+Rocka;Proteína whey;389.5,71.5,8.2,6,6;30;8
+Rule 1;Caseína;349.9,73.5,8.6,2.9,2.9;34;8
+Schinoussa;Proteína whey isolate;348.6,83.3,0,0,0;35;8
+Solid Nutrition;Proteína whey;380,76,7,6,0;30;8
+Sprouts;Proteína whey;381,69.2,15.8,3.8,4;26;8
+Stc nutrition;Proteína whey;356,70,6.9,4.3,0;25;8
+Sunday Natural;Proteína whey isolate;370.5,77.5,5.7,3.5,0.5;30;8
+The Organic Protein Co;Proteína whey;393.5,73.3,14.3,4,5.1;25;8
+The Whole Truth;Proteína whey;391.6,71,18.1,4.3,4.1;35;8
+Top Athlete;Ultimate whey isolate;379,84.4,2.6,1.9,0;33;8
+Tsunami Nutrition;Whey pure;396.7,77.8,8.8,6,0;30;8
+VPA Australia;Proteína whey isolate;381,87.2,5.2,0.8,0;30;8
+WellMix;Proteína whey;383.5,71.5,9.9,6,0.8;30;8
+Wild Society;Proteína clear whey;327.2,72.8,3.6,0,0;28;8
+Zec+ Nutrition;Proteína whey;380,75,5.9,5,0.5;40;8
+ahead;Proteína clear whey;343,81.9,1.7,0.2,0.1;30;8
+betterprotein;Proteína whey;376.7,73.8,8.4,5,0;30;8
+1UP Nutrition;Proteína whey isolate;339.6,75.5,3.8,1.9,0;32;7
+ANS Performance;Proteína whey hidrolizada;366.7,83.3,6.7,1.7,0;30;7
+All Stars;Proteína clear whey;362.5,83.3,4.5,1.4,0;24;7
+AlpenPower;Whey protein isolat;373,89,2.6,0.6,0;30;7
+Apurna;Proteína whey;369,64,16,4.7,0;36;7
+BioX;Proteína whey isolate;400,85.7,2.9,2.9,2.9;35;7
+Biogen;Proteína whey;382.4,71.4,6,6.9,4.9;35;7
+BiotechUSA;Caseína;350,77,4.5,3,0;30;7
+BiotechUSA;Nitro pure whey;366,78,3.7,4.3,0;30;7
+Body Energy Club;Proteína whey isolate;366.2,82.4,3.2,1.5,2.8;32;7
+Body Fortress;Proteína whey isolate;368,78.1,5.3,2.6,0;38;7
+Body Science;Proteína whey isolate;372,85,3.4,1.4,0.2;31;7
+Body&fit;Caseína;366,80,6,1.7,0;25;7
+Bodylab;Proteína whey isolate;353,84,3.2,1.1,0;30;7
+Bulk;Basic whey protein;361,56.7,29,1.3,1.3;30;7
+Canadian Protein;Caseína;363.3,83.3,6.2,1.2,0;30;7
+Eafit;Proteína whey isolate;366,83.3,2.5,1.1,0.9;30;7
+Eafit;Pure isolate;366,83.3,2.5,1.1,0.9;30;7
+Eiyolab;Whey ht;406,80.7,7.7,6,0;24;7
+Essential;Proteína whey;366.7,74.2,6.8,2.6,0;29;7
+Evogen;Proteína whey isolate;366.7,80.6,6.2,3,0;32;7
+FTW;Proteína whey;405.6,66.7,26.3,5.3,0;36;7
+Fitness Boutique;Whey native;392,77.2,7.3,5.8,0.2;30;7
+Fitnessnord;Proteína whey;392,75,8.3,6,0;28;7
+Foodspring;Vegan protein;379,70,1.7,8.9,7.7;30;7
+GNC;Wheybolic alpha;351,69.6,8.6,2.7,0;32;7
+GNC;Wheybolic original;377,80.9,6.6,3.2,0;31;7
+Gentech;Proteína whey;390,73.3,11,7.3,0;30;7
+GymBeam;Pure isowhey protein;349,81,1.6,1.2,0;25;7
+HSN;Evolate 2 0 whey;376,88,3.1,1,0;30;7
+HealthyFit;Proteína whey;380,77,4,6.7,0.2;30;7
+Holland & Barrett;Proteína whey;386.7,72.2,9.2,6.2,0;30;7
+Immortal Nutrition;Proteína whey;373,74.1,6.5,2.6,0;30;7
+Impact;Proteína whey;382,73,8.9,6.5,0;30;7
+Infinite Nutrition;Clear whey;344,82,4,0.2,0;25;7
+Infinite Nutrition;Proteína clear whey;344,82,4,0.2,0;25;7
+Inside Nutrition;Proteína whey;390,76.7,3.7,7.3,1.3;30;7
+Kaged;Proteína whey isolate;356,76.5,6.5,3,0;33;7
+Kinetica;Proteína whey;392,76.7,5.3,6,0;30;7
+Kruidvat;Pure whey protein;382,75,5.7,6.8,1.6;30;7
+Like A Pro;Proteína whey isolate;375,85.3,3.4,1.7,0;29;7
+Max's;Proteína whey;394,81.3,9.3,3.3,0;30;7
+More Nutrition;Proteína vegetal;393,69.2,4,9,3.2;38;7
+More Nutrition;Total vegan protein;393,69.2,4,9,3.2;38;7
+Muscle Feast;Proteína whey;400,76.7,5.2,6,0;30;7
+Muscleblaze;Biozyme performance whey;387,64.9,17,5.6,0;38;7
+Mutant;Proteína whey isolate;375,78.1,6.2,3.1,0;32;7
+My Wellness;Proteína whey;398.7,78,6,6,0;34;7
+MyVegan;Pea protein isolate;383,71,3.6,5.7,3.1;31;7
+NXT Nutrition;Pure whey deluxe;376.7,75,8,5,1;30;7
+NZ Protein;Nz whey protein;412.8,76.5,7.7,7,0;31;7
+Natureletics;Proteína whey;390,75.4,6.3,6.8,0.3;30;7
+Naughty Boy;Whey protein blend;373.3,70,11,4.7,3;30;7
+Nu3;Vegan protein;390,70.7,6.3,7.3,0;30;7
+Nutraone;Proteína clear whey;312,78.1,0,0,0;26;7
+Nutricost;Grass fed whey protein;375,69.4,12.5,6.6,0;38;7
+Nutrimuscle;Native whey;370,74.1,8.2,3,0;30;7
+Näno Supps;Proteína whey;377,72.4,8.6,5.1,0;35;7
+Olimp;Proteína whey isolate;352,86,1.3,1.3,0;32;7
+Optimum Nutrition;Proteína vegetal;401,64.9,13.5,8.8,5;37;7
+Orgainic;Proteína whey;371,70.1,10,4.7,1.5;30;7
+Perfect Sports;Proteína whey;371.4,68.6,7.1,7.1,2.5;38;7
+Perform;Proteína whey;384.1,79.5,5.1,4.3,0.8;30;7
+Performance;Proteína whey;397.9,72.5,9.7,6.5,0.1;29;7
+Plantpowders;Proteína vegetal;365,82.7,6,0.4,4;25;7
+Powerfood;Boom whey;387,76,5.4,6,0;30;7
+Primekraft;Proteína whey;373,76.7,6.7,4,0;30;7
+Protein Supplies Australia;Proteína whey;390,72.7,10.3,5.3,0;30;7
+Prozis;Whey prime;392,84,4,5.6,0;25;7
+Prozis;Whey protein fusion;390,79,5.6,5.7,0;30;7
+Puls;Proteína whey;380,76,7,4.7,0;30;7
+Santa Cruz Paleo;Proteína whey;378,74.1,3.7,7.4,3.7;27;7
+Sascha Fitness;Hydrolyzed whey protein isolate;333.3,79.9,3.2,0,0;31;7
+Sascha Fitness;Proteína whey hidrolizada;333.3,79.9,3.2,0,0;31;7
+Scitec nutrition;100% whey professional;371,73,4.7,6.7,0;30;7
+Scitec nutrition;Caseína;350,73,7,2.3,0;30;7
+Sportyfeel;Proteína whey;374,76,5.4,4.5,1;30;7
+Superset Nutrition;Proteína whey;383.3,77,4,8.3,0;36;7
+Svenskt Kosttillskott;Core whey protein;390.9,78.8,6,5.2,0.9;33;7
+TBJP;Performance isolate;384,80,8,3.6,2;30;7
+TBJP;Proteína whey;393.3,70,10,3.7,2;30;7
+TNT;Naked whey;390,74.9,4.9,6.9,0;30;7
+The Func. Lab;Proteína whey isolate;374,82.9,6.3,1.7,1.1;35;7
+Truvani;Organic whey protein;384.6,74.8,15,3.8,7.7;27;7
+Truvani;Proteína vegetal;393.9,60.6,15.2,8.3,6.7;33;7
+Upfront;Clear whey limonade;344,80,1,1.8,0;25;7
+Upfront;Whey milkshake;390,73.3,5.3,6.8,0;30;7
+Vilgain;Caseína;339,75,5.5,1.3,0;30;7
+Vitafor;Proteína whey;409.7,77.4,6.8,7.4,0;31;7
+Warrior Lab;Proteína whey;376.7,75,4.8,4.9,0;30;7
+Winkler Nutrition;Proteína whey;389,78.8,7,5.7,0;33;7
+Women's Best;Proteína whey isolate;366.7,85,3.1,1,0;30;7
+XS;Proteína whey;361.1,83.3,2.8,2.8,0;36;7
+Yummy Sports;Proteína whey isolate;350,84.4,1.6,1.6,0;32;7
+Zumub;Caseína;358,78,6.1,2.8,0;30;7
+simply tera's;Proteína whey;393,75,10.7,7.1,3.6;28;7
+up&up;Proteína whey;400,62.5,20,7.5,0;40;7
+6PAK NUTRITION;Proteína whey;386.7,68.3,15,6.6,0;30;6
+AM Nutrition;Proteína whey isolate;381.5,83.3,5.5,1.3,0;30;6
+AlpenPower;Proteína clear whey;343.3,83.3,2.3,0.1,0;30;6
+Alpha Foods;Proteína vegetal;382.5,73.5,10.9,6,6.8;15;6
+Alpha Foods;Vegan protein;382.5,73.5,10.9,6,6.8;15;6
+Amfit Total;Proteína whey;395.9,73.8,7,8,2.6;30;6
+Amino Z;Proteína whey;396.6,74.8,9.1,6,0;32;6
+Amix;Whey pro fusion protein;373.2,75,7.8,4.7,0;35;6
+Animal;Proteína clear whey;320,80,4,0,0;25;6
+Applied Nutrition;Beef xp clear protein isolate;380,92.4,2.2,1.8,0.7;30;6
+Applied Nutrition;Clear whey protein;360,85.1,4,0.5,0;25;6
+Applied Nutrition;Iso xp whey protein isolate;368,88,1.8,1.2,0;25;6
+Aptonia;Caseína;360.5,77,7.5,1.6,0.2;30;6
+Azgard;Proteína whey;387,73,11.7,5.4,0;35;6
+BPN;Proteína whey;379,72.9,10.9,6,1.4;34;6
+BSC;Proteína whey;396.4,71.5,12.2,6.3,1.9;38;6
+Bare Performance Nutrition;Proteína whey;387,74.4,8.9,6,0;34;6
+BigZone;Proteína whey;388.5,75,7.7,6.6,0.2;30;6
+Biohealth;Proteína whey isolate;353,79.4,2.9,1.5,0;34;6
+BiotechUSA;Iso whey zero caffe latte;375,84,4.8,2.4,0;25;6
+Body Attack;Extreme iso whey;381,89.3,3.2,1.1,0;30;6
+Body Energy Club;Clean whey;381,77.4,9.5,3.2,0;32;6
+Body Science;Proteína vegetal;371,80,5,2.1,1.7;30;6
+Bodylab;Clear whey isolate;361.5,83,3.5,1.4,0;36;6
+Bodymass;Proteína vegetal;402.5,77.9,4.7,7,0;25;6
+Builder;Proteína whey;380,73,13,4,0;28;6
+Bulk;Essential whey protein;376,58.5,26,3.5,1.4;35;6
+Bulk Nutrients;Proteína whey isolate;384.3,84.7,5.5,1.7,0;30;6
+Combat Fuel;Proteína clear whey;338.8,82,2.1,0.1,0;24;6
+Confident Sports;Proteína whey;400,66.7,15,6.7,3.3;30;6
+Coop;Proteína whey;373.4,73,7.8,6,0;25;6
+DY Nutrition;Proteína whey;384.3,75.5,5.7,6.4,0;30;6
+Dux Nutrition;Proteína whey;405,66.7,18.3,7.3,0;30;6
+ESN Elite Sports Nutrition;Proteína whey;381,75.5,7.7,5.2,0;30;6
+ESN Elite Sports Nutrition;Proteína whey isolate;347.3,80.5,2.8,0,0;30;6
+Eric Favre;Iso 100% whey zero;376.5,85,2.8,2.8,0;30;6
+Everbuild;Whey build;380.6,71,12.2,5.3,3.1;32;6
+Fayn;Proteína whey isolate;342,81,2.8,0.3,0;30;6
+Fitspo;Proteína whey;386.3,74.2,8.8,5.3,0;30;6
+Forzagen;Proteína whey;406.1,72.1,11.3,6.6,0;35;6
+GAAM;Proteína clear whey;330,77.2,5,0.1,0;25;6
+GAAM;Proteína whey isolate;390,85,4.5,3,1;30;6
+GEN German Elite Nutrition;Proteína whey;390.5,73.6,6.9,6.6,0;30;6
+GN Nutrition;Proteína whey;378.5,68.8,13.7,4.3,0;30;6
+Gainful;Proteína whey;366.8,80,3.5,4.7,0;29;6
+Gannikus;Proteína whey;379.5,72.5,9.4,5.1,0;35;6
+Gannikus;Verum whey;379.5,72.5,9.4,5.1,0;35;6
+Garden of Life;Proteína vegetal;390.5,65.7,17.8,7.5,8.2;34;6
+Genetix;Lean whey premium sustained protein;396.5,77.8,9.3,4.8,0;40;6
+Genius Nutrition;Proteína whey isolate;375.9,82.6,4.4,2.3,1.4;33;6
+Gigas Nutrition;Proteína whey;376.7,76.2,6.5,5.2,0.5;30;6
+Go Fitness;Proteína whey;365,70,9.2,5.2,0;30;6
+Go Good;New zealand whey protein +;407,74,11.4,6.8,0.4;30;6
+Godsrage;Viking whey;383.5,74.8,7,6.1,0.5;30;6
+GymBeam;Proteína vegetal;376.7,86.3,4.7,0.6,0.5;30;6
+HSN;Evonative casein;378.3,86.7,4.1,2,0;30;6
+Healthy Fusion;Proteína whey;387,86.1,3,3.6,0;49;6
+High Nutrition;Proteína whey;399,80,4.7,6.4,0;30;6
+Lidl;Proteína whey;387,74.3,6.5,6.5,0;30;6
+Mars;Proteína whey hidrolizada;421.4,74.3,11,8,0;35;6
+Masmusculo;Whey fit;388.5,72.7,13.7,4.6,0;30;6
+Max Titanium;Top whey 3w;415,78.8,11.4,6.6,0;40;6
+Maxler;100% golden whey;394,72.7,6.1,7.6,0;33;6
+Meijer;Proteína whey;400,66.7,17.8,6.7,0;45;6
+Metalab;Bridge whey protein;375.4,71.7,11.4,4.4,2;34;6
+Multinorm;Proteína whey;385.5,73,9.8,5.2,0;28;6
+Muscleblaze;Biozyme whey;378,71.2,14.1,4,0;36;6
+My Muscle;Proteína whey;384.5,77.2,7.5,4.9,0;30;6
+MyProtein;Grass fed impact whey isolate;363.2,81,5,1.3,0;30;6
+MyVegan;Clear vegan protein;325.5,63,15.7,0,0.3;16;6
+NZ Muscle;Proteína whey isolate;374.5,86.3,3.2,1.3,0;32;6
+NamedSport;Proteína whey;380.5,76.5,6.5,5.3,0;30;6
+Naturalpower;Proteína whey isolate;357.3,80,5.2,1.7,0;30;6
+Naturaltein;Proteína whey;384.9,66.8,16.9,5.2,2.9;34;6
+Naturaltein;Proteína whey isolate;383.3,83.2,5.8,4,0;35;6
+Neosupps;Vision whey;376.8,75,6.3,4.8,0;30;6
+No Whey;Proteína vegetal;397.9,74.3,8.5,6.3,0;30;6
+Now Sports;Proteína vegetal;369.3,66.9,8.8,5.3,1.2;40;6
+Nu3;Performance whey;379.7,74.2,7.6,5.2,0;30;6
+Nutrabay;Proteína whey;383,72.6,8.3,6,0;35;6
+Nutrabio;Classic whey;377.7,73.6,7.3,5.9,0;34;6
+Nutrend;Iso whey prozero;375.5,84,5,2,0.5;25;6
+Nutricost;Grass fed whey protein isolate;368.6,76.9,7.6,1.4,0;39;6
+Nutrisport;Proteína whey isolate;382.6,76.5,7.8,4.6,0;28;6
+Optimize Nutrition;Proteína whey;368,73.9,8.4,4.6,1;35;6
+Optimize Sports Nutrition;Proteína whey;374.6,74.8,8,4.6,0.4;35;6
+Optimum Nutrition;Gold standard 100% plant protein;400,69,10.4,8.2,5.2;37;6
+Optimum Nutrition;Platinum hydro whey;345.7,74.1,7.3,2.4,1.9;40;6
+PBN;Caseína;353.3,78.4,5.3,1.9,0;30;6
+PVL Gold Series;Proteína whey isolate;375,84.4,6.2,3.1,0;32;6
+Peak;Proteína vegetal;384,76.5,5.9,6,0;30;6
+Per4m;Whey isolate zero;369,86.3,2,1.4,0.1;30;6
+Perfect Sports;Diesel new zealand whey isolate;366.7,90,0,0,0;30;6
+Podium;Proteína whey;356,73.8,7.6,3.6,0;34;6
+Polleo Sport;1st whey;388.5,76.3,5.7,6.7,1.1;30;6
+Polleo Sport;Proteína whey hidrolizada;356.8,85.5,1,0.9,0.3;30;6
+Promix;Grass fed whey;400,75.8,15.8,5.7,0;33;6
+Protein Works;Caseína;353.3,80,5.2,1.6,0;30;6
+Protein Works Nutrition;Proteína whey;371.7,74.9,10.6,2.2,1.9;30;6
+Prozis;Pure native whey isolate;368.5,82,7.9,1,0;30;6
+Prozis;Zero diet whey;380,93,0.6,0,0;21;6
+Pura Vida;Proteína whey;370.6,63.7,20.6,5.1,0;30;6
+Purasana;Proteína whey;387.5,72.5,14.4,4.1,0.4;25;6
+Pure Product;Proteína whey isolate;390.6,90.5,3.8,1.5,0;32;6
+Puregold;Compact whey;395,75,12.9,4.5,2.1;32;6
+QLF;Clear whey;349,80.5,2.7,0.5,0;30;6
+QLF;Proteína clear whey;349,80.5,2.7,0.5,0;30;6
+QNT;Prime whey;405.8,78,9.4,6.3,0;30;6
+Quamtrax;Proteína whey;394.6,73.8,7.7,7.7,0.2;30;6
+Raw;Proteína whey isolate;371,79.4,5.1,3.2,0;30;6
+Reflex Nutrition;Instant whey pro;359.5,80,3.7,2,3.4;30;6
+Rocka Nutrition;Proteína vegetal;376.8,70,9.2,5.1,4.4;30;6
+Rule 1;R1 protein whey isolate;366.7,80.7,6.1,0.7,1.5;31;6
+Rule One Proteins;Proteína whey isolate;366.7,82,6.6,0,0;30;6
+Rühls Bestes;Whey ei protein;374,89.5,0.6,0.5,0;30;6
+Scitec;Proteína whey;379.5,73,9.2,5.6,0;30;6
+Sin Intermediarios;Proteína whey;395.5,74.2,9.8,6.2,0.3;33;6
+Smart Energy;Proteína whey;415.6,80,7.8,7,0;35;6
+Smart Nutrition;Proteína whey;367,86.7,4.3,0.3,0.4;30;6
+Smart Protein;Proteína whey;403.3,74.3,9.7,7,0;30;6
+Smartsupps;Proteína whey;375,69.2,11.2,5.4,0.8;33;6
+Sunday Natural;Iso c protein;370.5,77.5,4.9,3.5,0.6;30;6
+Super Effect;Proteína whey;397,74.2,10.9,7.6,0;33;6
+Supermass Nutrition;Proteína whey isolate;401,87.2,4.2,2.7,2;50;6
+Swanson;Proteína whey;396.4,68.7,12.5,7.3,1.4;36;6
+Sweat Ethic;Whey d pure whey protein;383,73.5,7.1,6.7,2.7;34;6
+The Nutrition;Proteína whey isolate;374.2,89.2,2.5,0.7,0;30;6
+Time 4 Nutrition;Proteína whey;393.3,84.5,5.9,3.7,0.1;30;6
+True Nutrition;Pea protein isolate;353,76.5,8.8,2.9,2.9;34;6
+Truvani;Plant based protein;393.9,60.6,15.2,8.7,6.4;33;6
+Tryall;Proteína whey isolate;386,79,10.8,2.4,0;35;6
+USN;Blue lab 100% whey;375.7,71.2,8.4,5.1,4.2;33;6
+USN;Bluelab 100% whey;382.2,73.8,9.5,5.1,1.2;32;6
+USN;Isozero whey;367,87,0.2,1.5,0.4;23;6
+Vast;Proteína whey;370.2,78.5,5.6,3.5,0;30;6
+Vetain;Proteína vegetal;368.5,67.8,9.2,5.1,6.5;30;6
+Vetain;Vegan protein;368.5,67.8,9.2,5.1,6.5;30;6
+Viterna;Proteína whey isolate;360,82.7,1.7,1.8,0;30;6
+Vitobest;Proteína whey isolate;353,85.8,3,2,0;30;6
+Vitobest;Whey amino complex;377.5,66,19.8,4.5,0;30;6
+Weider;Premium whey;393,81.5,6.4,4.8,0;30;6
+Weider;Proteína vegetal;380.5,76.3,5.6,5.2,2.8;30;6
+Weider;Vegan protein;380.5,76.3,5.6,5.2,2.8;30;6
+Wheyland;Proteína whey isolate;360,87.5,2.6,1,1.2;30;6
+Wicked Protein;Proteína clear whey;339,82.1,3.6,0,0;28;6
+Women's Best;Fit whey;371,79.5,4.4,3.7,0;30;6
+X-PLOSION;Proteína whey;390,72,13.7,5.9,0;30;6
+Yamamoto Nutrition;Proteína whey;376.8,72.7,5.2,7,0;30;6
+Yava Labs;Proteína whey;373,74.1,6.4,5.5,0;30;6
+coles PERFORM;Proteína whey;341.4,65,6.6,5.6,6.7;35;6
+iO.GENIX;Proteína whey isolate;377,86.8,3.5,1.5,0;30;6
+true;Proteína whey;402.7,76.7,6.7,5.7,2.5;30;6
+true;Proteína whey isolate;358.3,80,5.2,1.7,1.8;30;6
++Watt;Wheyghty protein;403,80,4.5,6.9,0;30;5
+1UP Nutrition;Proteína clear whey;308,76.9,0,0,0;26;5
+1UP Nutrition;Proteína whey;400,67.6,14.3,5.7,0;35;5
+1st Phorm;Proteína clear whey;321.4,78.6,3.6,0,0;28;5
+1st Phorm;Proteína whey isolate;364,82.1,3.6,1.7,0;28;5
+7 Nutrition;Proteína whey isolate;376,85,4.4,2.8,0;35;5
+AM Nutrition;Native whey;380,74.3,11.4,2.3,0;40;5
+ASL;Proteína whey;391,79.1,6.9,4.7,1.2;32;5
+Alani Nu;Proteína whey;371,74.4,6.5,4.3,0;31;5
+All Stars;Clear isolate whey protein;361,83,4.5,1.4,0;24;5
+Allnutrition;Whey protein premium;413,76.7,9,7.9,0;30;5
+AlpenPower;Clear whey isolat;343.3,83.3,1.4,0.1,0;30;5
+Ancient Nutrition;Proteína whey;404,77.4,10.1,6.7,0;30;5
+Antler Farms;Proteína whey isolate;367,86.7,0,1.7,0;30;5
+Ascent;Native whey protein blend;387,80.6,6.5,3.2,3.2;31;5
+Asitis;Proteína whey;397,80,9.1,5,0;35;5
+Atlhetica Nutrition;Proteína whey;406,71.4,12.6,7.7,0.8;35;5
+Autfit;Classy whey;387,72.9,7.8,6.8,0.4;30;5
+Autfit;Proteína whey;387,72.9,7.8,6.8,0.4;30;5
+Believe;Proteína whey isolate;372.7,83.9,6.2,0,0;32;5
+Big;Caseína;382.6,69.9,8.7,6.8,2;30;5
+Big;Micellar casein;382.6,69.9,8.7,6.8,2;30;5
+Big Man;Multi phase whey;386.8,74.3,7.6,6.3,0;30;5
+BigZone;Battle whey;388,75,7.7,6.6,0.3;30;5
+BioX;Power whey isolate;400,85.7,2.9,2.9,2.9;35;5
+Biogen;Complete whey;382.4,71.4,5.7,7.1,4.9;35;5
+BiotechUSA;Iso whey platinum;413.3,87,4.9,4.3,0;22;5
+BiotechUSA;Vegan protein;425,74,13,7.8,3.2;25;5
+BobaNu;Proteína whey;382,73.5,9.4,6,0;33;5
+Body Attack;Whey deluxe;400,81,7.2,4.5,0;30;5
+Body Energy Club;New zealand grass fed protein;363.6,77.4,6.2,4.8,0;32;5
+Body Fortress;Super advanced whey protein;400,66.7,15.6,7.8,0;45;5
+Body Science;Clear whey;325,80,0.6,0.4,0;25;5
+Body Science;Proteína clear whey;325,80,0.6,0.4,0;25;5
+Body&fit;Micellar casein perfection;370,80,6.4,1.7,0;25;5
+Body&fit;Whey isolate xp;365,90,0.5,0.3,0;28;5
+Bodylab;Proteína vegetal;388,78,5.2,5,0;30;5
+Bodylab24;Proteína whey;385,77,7.7,6.6,0;30;5
+Bodymass;Proteína whey;390,80.1,4.3,6.4,0;30;5
+Bodymass;Vegan protein;402,77.8,4.7,7,0;25;5
+Bulk;Pure whey protein +;356,68.6,14.6,2.5,0.6;35;5
+Bulk powder;Proteína whey;379,72,12,4,3.4;30;5
+Chiefs;Proteína whey;356,75.1,3.8,2.4,0.6;30;5
+Clearly;Proteína whey;396,78,6.5,6,0;30;5
+Combat Fuel;Proteína whey;390.7,78.2,11.3,4.6,2;30;5
+Coretech nutrition;Proteína whey;385,92,0.9,0.9,0;30;5
+EC Sports;Proteína whey isolate;349,80.9,0,1.3,1.9;31;5
+ESN Elite Sports Nutrition;Designer whey protein;383,76,6.7,5.3,0;30;5
+Eiyolab;Isolate ht;370,89.5,2.1,0.4,0;30;5
+Elevation;Whey protein blend;400,66.7,15.6,6.7,0;45;5
+Elvou;Proteína whey;380,77,8.7,3.3,0;30;5
+Emrald Labs;Proteína whey isolate;389,80.7,4,4.7,0;30;5
+Eric Favre;Caseína;349,79,6.4,1.5,0;30;5
+Evolution;Proteína whey;335,80,0,1.5,0;30;5
+Fayn;Allclear isolate;342,81,2.7,0.3,0;30;5
+Flexinutrition;Proteína whey;390,79,5.9,5,2.2;30;5
+Foodspring;Proteína clear whey;370,85,4,0.5,0;30;5
+Foodtech;Proteína whey;400,77,8.9,7,0;32;5
+Forzagen;Forza whey;406,71.4,11.1,6.2,0;35;5
+Frey Nutrition;Proteína whey;380,81.9,5.3,3.2,0;32;5
+Frey Nutrition;Triple whey;380,81.9,5.3,3.2,0;32;5
+Fuel One;Proteína whey;402,75,12.8,5.6,0;38;5
+GAAM;Caseína;366.7,74.3,9,3.7,1;35;5
+GAAM;Clear whey;330,77.2,4.8,0.1,0;25;5
+GEN;Proteína whey;395,73.5,6.9,7.1,0;30;5
+GNC;Wheybolic ripped;393.3,70.2,9.5,7,0;44;5
+Genetic Nutrition;Dairy whey;369,74.2,7,4,0.4;30;5
+Genetix Nutrition;Proteína whey;382.5,78.2,9.2,2.5,2.8;40;5
+Go Good;Nz whey protein isolate;372.1,84.7,1,1,0;30;5
+Gold Nutrition;Proteína whey;394,77,7.3,6.4,0;32;5
+Gold Nutrition;Proteína whey hidrolizada;372,86.7,2.3,1.3,0;30;5
+Gold Standard;Proteína whey;371,77.4,7.7,4,0;32;5
+Gold Touch Nutrition;Proteína whey isolate;410,86.7,4.6,4.6,2;30;5
+Greenwhey;Proteína whey isolate;361.8,84.4,3.9,0.3,0;30;5
+HTLT;Caseína;375,71.7,11.4,4.1,2.9;35;5
+Harvest Republic;Proteína whey;367,74.6,5,4,0;32;5
+High Pro Nutrition;Proteína whey isolate;367,88,3.4,1.2,0;20;5
+Hiro Lab;Proteína whey;393.3,70,15.7,5.7,0;30;5
+Hydropure;Proteína whey hidrolizada;371.4,80,8.6,1.5,0;35;5
+Inlead;Clear whey;343,82.9,1.5,0.3,0;30;5
+Inlead;Proteína clear whey;343,82.9,1.5,0.3,0;30;5
+Integralmedica;Whey 100% pure;403.3,70,17,6,0;30;5
+Intel Labs;Proteína whey isolate;363.6,78.8,0,3,0;33;5
+Isovibe;Proteína clear whey;341,80,2.7,0.4,0.3;25;5
+Kevin Levrone;Gold whey;393,75,10,6,0;30;5
+Kevin Levrone Signature Series;Gold whey;393,76.7,14,4.1,0;30;5
+Kevin Levrone Signature Series;Proteína whey;393,76.7,14,4.1,0;30;5
+Kirkland Signature;Proteína whey;371.4,71.4,11.4,5.7,2.9;35;5
+Lee Sport;Clear whey isolate;351,85.8,1.4,0,0;25;5
+Lee Sport;Proteína clear whey;351,85.8,1.4,0,0;25;5
+Legion;Caseína;370,76.5,7.4,2.9,0;32;5
+Legion;Proteína whey isolate;346.2,76.9,7.7,0,0;27;5
+Life Pro;Proteína whey isolate;360,78,4.3,2.3,2;30;5
+Lifetime;Proteína whey;400,66.7,13.3,10,0;30;5
+MHN;Proteína whey;373,82,5,3,0;30;5
+MHN;Whey pro;373,82,5,3,0;30;5
+MST;Proteína whey;383.3,73.3,6,6.7,1.6;30;5
+Max's;100% pure whey;394,81.3,9.3,3.3,0;30;5
+Multipower;Whey protein shake;378,72,12,4.1,0;30;5
+Muscle Nation;Proteína whey;366.7,76.1,8.2,2.4,0;33;5
+MuscleAdd;Whey add;400,73.5,17.6,2.9,0;34;5
+MusclePharm;Proteína whey;406.2,75,9.4,7.8,0;32;5
+Musclesport;Lean whey protein;342.9,71.4,11.4,5.7,5.7;35;5
+Muscletech;Nitro tech whey gold;382,72.7,6.1,6.1,0;33;5
+MyProtein;Casein protein;355,80,6.7,1.3,0;30;5
+MyProtein;Clear whey isolate mojito;348,80,4,0.4,0;25;5
+MyProtein;Clear whey protein splash of;330,75,6.5,0.5,0;26;5
+MyProtein;Impact native whey;380,88,3.9,0.4,0;25;5
+MyProtein;Impact native whey isolate;376,85,3.7,1.9,0;30;5
+MyProtein;Iso pro protein;405,92,3.7,1.6,0.5;30;5
+MyProtein;Organic whey protein;392,65,14,4.2,0;30;5
+NXT Nutrition;Pure whey;376.7,80.7,5.7,5,0;30;5
+NZ Protein;Nz whey isolate;386,90.2,2.7,1,0;31;5
+Naked;Caseína;366.7,86.7,0,0,0;30;5
+Naked;Proteína vegetal;400,83.3,13.3,1.7,2.7;30;5
+Naturecan;Proteína whey;390,70.6,16.9,4.6,0;30;5
+Newnutrition;Proteína whey;418.2,80,10.3,6.3,0;30;5
+North Nutrition;Proteína whey;387,73,8,7.3,0;30;5
+Now Sports;Proteína whey;381,60.5,18.6,6,0;42;5
+Nutri&Co;Proteína whey isolate;366.7,87,4.5,1.9,0;30;5
+Nutri-Go;Proteína whey;383.4,62.5,6.2,10.5,5.6;32;5
+Nutricost;Proteína vegetal;357,71.4,14.3,0,0;17;5
+Nutrimuscle;Native micellar casein;360,78.6,5.2,1.5,0;30;5
+Nutritech;Premium whey;368.8,72,9.4,4.9,1.2;32;5
+NutritionX;Proteína whey;393.6,80.1,7.4,6,0;30;5
+Nutriversum;Proteína whey;400,80,9.4,4.6,0;30;5
+Oath Nutrition;Proteína clear whey;357.1,71.4,7.6,1.9,0;28;5
+Olimp;Pure whey isolate;352,86,1.3,1.3,0;35;5
+Optimum Nutrition;Gold standard 100% casein;352.9,72.7,11.5,1.8,2.9;34;5
+Optimum Nutrition;Gold standard 100% isolate;361,81,4,1.2,0;31;5
+Optimum Nutrition;Gold standard protein;346.7,75,6.2,3.1,0;32;5
+Orgain;Simple plant protein;375,50,27.5,6.2,7.5;40;5
+OstroVit;Proteína whey isolate;347,83.3,1,1,0;30;5
+PBN;Micellar casein;353.3,76.8,5.2,1.9,0;30;5
+PE Nutrition;Proteína whey;361,72,5.3,4.5,0;25;5
+Peak;Vegan protein isolate;385,77,5.8,5.9,0;30;5
+Pf;Proteína whey;391.1,72.7,9.1,7.1,1.3;30;5
+PhD;Diet whey lean protein;388,64,11.6,8.3,3.4;32;5
+PhD Intelligent Nutrition;Proteína whey;387.5,68,11,7.6,3;32;5
+Power Life;Proteína whey;333.3,66.7,11.8,0,3.9;22;5
+Power Play Fuel;Proteína whey isolate;379,80.6,6.5,1.5,0;31;5
+PowerX System;Proteína whey;381,72,14,4.3,0;30;5
+Precision Engineered;Proteína whey;368.4,69.4,9.4,6.1,2.6;33;5
+Precision Engineered;Proteína whey isolate;367,78.1,6.2,0,0;32;5
+Primabolics;Proteína whey hidrolizada;386.7,85.3,7,1.7,0;30;5
+Progressive;Proteína whey;400,77.1,11.4,5.7,2.9;35;5
+Promix;Proteína whey isolate;381.4,78.9,14.8,1.5,0;37;5
+Protein Works;Clear diet whey protein;342,81,2,0,0;25;5
+Protein Works;Whey protein 360 platinum;362,68.6,12.9,3.7,2;35;5
+Protein World;Proteína whey;399,80,6,5.9,0.2;30;5
+Proteinfabrikken;Whey tech;387,75.6,10,5.3,0;45;5
+Protyze;Proteína clear whey;312.5,75,3.1,0,0;32;5
+Protéalpes;Altitude whey proteine;380,74.2,14,3.3,0;30;5
+Prozis;Organic whey;407,77,12,6.1,0;30;5
+Prozis;Real whey 100% protein;375,73,6.6,6.5,0;30;5
+Prozis;Xtreme whey;402,71,13,7.3,0;30;5
+Pure AM Nutrition;Pure whey;380,86.7,4,1.5,0;30;5
+QNT;Caseína;370,87,2.7,2.7,0;20;5
+QNT Life;Proteína whey;371,76,9,4.7,3.1;20;5
+Quantum Leap Fitness;Proteína whey;382,70,7.1,6.7,2;30;5
+Quantum Leap Fitness;Proteína whey isolate;362,83,4.4,0.5,0.7;30;5
+Rival;Proteína whey;364,75.8,9,3,3;33;5
+Rule 1;R1 whey;373,71.6,11.4,6,0;34;5
+Rühls Bestes;Bester mix whey protein;376,78,4.9,4.8,0;30;5
+Rühls Bestes;Casein protein zero l;360,90,0.1,0.9,0;30;5
+Rühls Bestes;Clear whey protein isolat;348,87,0.2,0.1,0;30;5
+Rühls Bestes;Kristall whey isolat;348,87,0.4,0.2,0;30;5
+SEEQ;Proteína clear whey;357.1,78.6,3.6,0,0;28;5
+SPAR;Proteína whey;382,71,19,1.7,0;30;5
+STRT Nutrition;Proteína whey;373,70.2,17.6,2.4,0;30;5
+Saf;Proteína vegetal;370,57,25,5.7,11.6;30;5
+Scorpion;Proteína whey;394,73.1,8.1,7.2,0;32;5
+Smart Fuel;Proteína whey;381,74.3,7.3,6,0;30;5
+Smart Nutrition;Whey pure;367,86.7,4.3,0.3,0.1;30;5
+Solid Nutrition;Caseína;356,80,5,1.5,0;30;5
+Sponser;Proteína whey;365,78,2.7,4.5,1;25;5
+Sportness;Protein shake vegan;365,76,4,3.5,3;30;5
+Sportness;Proteína vegetal;365,76,4,3.5,3;30;5
+Sports Factory;Proteína whey;380,77,5,4.3,0.8;30;5
+Sports Research;Proteína whey isolate;372.1,61,9.8,9.8,9.3;41;5
+Sportyfeel;Clear whey;346,83,3.2,0.1,0;25;5
+Sportyfeel;Proteína clear whey;346,83,3.2,0.1,0;25;5
+Star Nutrition;Clear whey;335,81,3.9,0.5,0.5;25;5
+Star Nutrition;Pea protein isolate;407,76.1,2.4,9.4,0.9;25;5
+Star Nutrition;Proteína clear whey;335,81,3.9,0.5,0.5;25;5
+Superjelly;Proteína whey isolate;400,65.7,20,5.7,2.9;35;5
+Supermass Nutrition;Super whey isolate;401,87.1,4.4,3.4,2;50;5
+Superset Nutrition;Whey advanced;383.3,77,4,8.3,0;33;5
+Supspace;Proteína whey;383,76,6.1,6,0;30;5
+Svenskt Kosttillskott;Caseína;368,80,4.8,3.2,1;25;5
+Svenskt Kosttillskott;Core casein;368,80,4.8,3.2,1;25;5
+Swedish Supplements;Caseína;368,78,5,4,0;35;5
+Swedish Supplements;Lifestyle whey;386.4,72.7,8.5,7,0;33;5
+The Organic Protein Co;Organic whey protein;395,71.4,15.8,4.1,5.4;25;5
+The Protein Factory;Proteína whey isolate;396.9,80.9,7.3,5.5,2.1;33;5
+Thorne;Proteína whey isolate;358.4,75.3,10.8,1.8,3.6;29;5
+Trec;Proteína whey isolate;355,85.5,2.5,0.3,0;30;5
+Trec Nutrition;Proteína whey;413,83.3,9,4.7,1.7;30;5
+True Nutrition;Grass fed beef protein isolate;382,88.2,5.9,0,0;34;5
+True Nutrition;Proteína de res;382,88.2,5.9,0,0;34;5
+True Nutrition;Soy protein isolate;353,79.4,5.9,0,0;34;5
+True Source;True whey;384,71.9,9.4,6.2,0;32;5
+Truebasics;Proteína whey isolate;400,82.4,11.7,3.1,0;34;5
+Truly Plant;Proteína vegetal;400,80,4,6,4;25;5
+Tyngre;Proteína clear whey;335,80,2.7,0.5,0;25;5
+UNL;Proteína whey isolate;343,83.3,0.4,1,0;30;5
+USN;Bluelab whey;388.2,71.9,9.4,5.9,3.1;32;5
+Ultimate;Proteína whey;380,80,4.6,5.1,3.2;26;5
+Ultralabs;Proteína whey;383,70.6,13.8,5,0;33;5
+Upfront;Whey pro;394,76.7,7.4,5.9,0;35;5
+Uprotein;Proteína whey;390.9,68,13.3,6.2,0.9;45;5
+Veiny Galaxy;Proteína whey;404,76.4,10.3,7.3,0;25;5
+Vilgain;Micellar casein;343.3,75,6.5,1.3,0;30;5
+Vit4ever;Yummy whey;386,72.7,7.3,7.2,2;30;5
+Vitalis;Proteína whey;383.3,76,6,6,0;30;5
+Warrior;Proteína whey isolate;376,90.2,1,1,0;25;5
+Wegmans;Proteína whey;363.6,81,4.5,2.3,0;22;5
+Whey Labs;Proteína whey isolate;357,89.3,0,1.8,0;28;5
+Wheyland;Proteína whey;390,77.7,7.3,5.7,0.1;30;5
+Wicked Protein;Clear whey isolate protein;339,82.1,3.6,0,0;28;5
+Women's Best;Proteína clear whey;366.7,83.3,3.3,0,0;30;5
+XP Labs;Proteína whey isolate;375,78.1,3.1,3.1,0;32;5
+XS;Grass fed whey;368.4,78.9,5.3,3.9,2.6;38;5
+XXL Nutrition;Whey hydro;369,85.9,2.8,2.6,0.5;30;5
+Xtend;Proteína whey;389.3,73,8.2,6.1,0;28;5
+Xtrenght;Proteína whey;396.7,80,6.7,5.7,0;30;5
+Yamamoto;Proteína whey;362,74,5,6,1;30;5
+Yamamoto;Proteína whey isolate;371,88,4,1,0.2;30;5
+Yava Labs;Elite whey;373,74,6.4,5.5,0;30;5
+Z Natural Foods;Proteína whey isolate;379,78.3,4.3,3.3,0;28;5
+Zec+ Nutrition;Whey connection professional;380,76,5.8,5,0.8;40;5
+Zoe Nutrition;Clear hydrowhey isolate;336,77,2.8,0,2.4;25;5
+Zoe Nutrition;Proteína whey hidrolizada;336,77,2.8,0,2.4;25;5
+Zumub;Proteína vegetal;407,78,4.8,6.9,3.6;30;5
+Zumub;Zero whey isolate;360,81,2.6,2.3,0.6;30;5
+ahead;Clear whey protein;343,81.8,1.7,0.2,0;30;5
+dm;Proteína whey;370,80.8,4,2.8,0;28;5
+dm Sportness;Proteína whey;374,85,4,2.5,0;30;5
+edubily;Proteína whey isolate;347,82,2,1,0.4;25;5
+fit&pro;Proteína whey;379,73.3,9.3,4.7,2;30;5
+me:f1rst;Proteína whey hidrolizada;356,86,0.8,0.7,0.6;30;5
+1UP Nutrition;Clear protein whey isolate;307.8,76.9,0,0,0;26;4
+1st Phorm;Phormula 1 pure whey protein;360.6,80.7,3.6,0.9,0;28;4
+365 Whole Foods Market;Powdered whey protein;373.8,71.4,8.1,8.8,0;28;4
+365 Whole Foods Market;Proteína whey;392.9,71.4,7.5,8.8,0;28;4
+365jp;Proteína whey;398,77,9,6,1.4;25;4
+3XL Nutrition;Pure whey;392.5,82.6,6.9,4.1,0;30;4
+6PAK NUTRITION;Milky shake whey;386.7,66.7,15,6.7,0;30;4
+ANS Performance;N iso hydrolyzed whey protein;366.7,83.3,6.7,1.7,0;30;4
+ASL;Proteína whey isolate;387.7,86,5.4,3.3,0;30;4
+Activlab;100% whey premium;392,75,9.8,5.9,0;45;4
+Adaptogen Science;Proteína whey;388.7,70.3,15,5.9,0;32;4
+Addict;Proteína whey hidrolizada;378,92,2,1,0;30;4
+Addict;Proteína whey isolate;356.7,81,3.9,1.9,0;30;4
+Albert Heijn;Proteína whey;372,68.5,9.7,5.3,2.1;30;4
+All Stars;Proteína whey isolate;392,78,7.5,5,0;30;4
+Allmax;Pure whey protein isolate;400,90,6.7,1.7,0;30;4
+Allnutrition;Proteína vegetal;380,75,6,5.2,1.8;28;4
+AlpenPower;Whey isolat;372,86,1.7,1.9,0;30;4
+Alpha Medica;Proteína whey isolate;413,86,0,3,0;30;4
+Alter Nutrition;Isolat whey native bio;366,84,5.3,0.3,0;30;4
+Alter Nutrition;Proteína whey isolate;366,84,5.3,0.3,0;30;4
+Altered Nutrition;Proteína whey;374,71.4,8.7,6.1,0;35;4
+Amix;Ultra pure whey;434.3,75.7,10.4,9.4,0;35;4
+Amul;Proteína whey;391.5,76,10.7,5,0;34;4
+Anabolix;Proteína whey;387.1,72,11,5,6.5;40;4
+Animal;Clear whey isolate;320,80,4,0,0;25;4
+Antler Farms;New zealand whey protein;383.3,86.7,1.7,2.5,0;30;4
+Applied Nutrition;Caseína;351.3,82.7,3.9,2.3,0;30;4
+Applied Nutrition;Diet whey;403,80,3.9,7.4,0;25;4
+Applied Nutrition;Proteína vegetal;360.8,84.3,6.4,2.4,1.3;30;4
+Apurna;Whey proteines;367,63,18,4.7,0;30;4
+Atlhetica Nutrition;Best whey;412.5,69.5,14.5,8.5,0.8;36;4
+Atom;Proteína whey;376.5,75,13.1,2.8,0;36;4
+Auchan;Proteína whey;399.7,74.5,5.4,7.8,2.8;30;4
+Axe & Sledge;Proteína whey;383,74.9,7.6,7.3,2.9;33;4
+Axe & Sledge;Proteína whey isolate;355.9,79.5,6.8,0.8,0;30;4
+Axe & Sledge;Whey more;383,74.9,7.6,7.3,2.9;33;4
+Axe And Sledge;Proteína whey;370.9,70.3,11.2,4.3,2.6;35;4
+BAAM!!;Proteína whey;312,60,7.2,5.4,6;42;4
+Balance;Proteína whey;404.3,74.7,7.7,6.9,0.9;28;4
+Basic Supplements;Pro whey;395.2,73.3,12,6,0.7;30;4
+Beast Life;Proteína whey;388.5,71.6,10.3,6.6,0;33;4
+Bettery;Proteína vegetal;406,78,3,7.9,3.5;32;4
+BioX Performance Nutrition;Power whey;394.4,79.6,5.8,4.2,1.4;35;4
+Biochem;Proteína whey isolate;367.2,74.3,11.9,0,0;24;4
+Biogen;Iso whey premium;391.4,69.7,11.7,5.3,2.2;30;4
+Biologos;Proteína whey;392,74.5,8,5.4,0;25;4
+Biosteel;Proteína whey;379.4,82.8,6.9,3.4,0;29;4
+Biosteel;Proteína whey isolate;377.8,82.4,11.8,2.2,2.9;34;4
+BiotechUSA;100% pure whey bourbon;384.9,75.5,5,6.4,0;28;4
+BiotechUSA;100% pure whey protein;384,75,5.5,6.3,0;28;4
+BiotechUSA;Proteína whey hidrolizada;380,86.9,4,2.1,0;22;4
+BiotechUSA;Pure whey;382.6,75,5.7,6.4,0;28;4
+BiotechUSA;Whey shake;369.5,72,8,2.8,5;25;4
+Biovitt;Proteína whey;387.5,72.5,13.8,5,7.5;40;4
+Black Protein;Pro isolate;348,83.7,4.8,0.3,3.8;30;4
+Black Protein;Proteína clear whey;338.5,76,3.8,0,0;25;4
+Black Protein;Proteína whey isolate;348.5,84,4.8,0.8,3.8;30;4
+Blend Strong;Proteína whey;355.2,55,26.9,3.5,0;40;4
+Boba Nutrition;Proteína whey;394,72.7,7.6,6.1,0;33;4
+Body Attack;100% casein protein;356,81.5,4.2,1.4,0;30;4
+Body Fortress;Super advanced protein;371.5,76,6.3,2.6,0.6;40;4
+Body IP;Proteína clear whey;344.5,80,3.7,0.5,0.2;30;4
+Body Science;Casein protein pudding;350,77.3,6.1,1.7,0;33;4
+Body&amp fit;Proteína whey;366.1,77.8,5.5,3.7,0.5;28;4
+Body&fit;Proteína vegetal;389.5,80,6.8,4.5,0.5;30;4
+Bodybuilding Warehouse;Proteína whey;376,80.1,4.7,5.7,0;25;4
+Bodybuilding Warehouse;Proteína whey isolate;374,90.1,1,1,0;28;4
+Bodylab;Clear whey pink;343,82,2,0.1,0.1;30;4
+Bombbar;Pro complex whey;383,77.5,4,6.5,0;30;4
+Bombbar;Pro whey;358,68,7,6.8,0;30;4
+Buff Chick;Proteína whey;351,84.2,3.6,0,0;28;4
+Bulk;Hydrolysed whey protein isolate;370.7,84,6.3,1,1;30;4
+Bulk;Pure whey proteine;377.3,74.2,10.1,4,2;30;4
+Bulk powder;Pure whey;370.5,79.5,7.5,2.3,0;30;4
+CNP;Proteína whey isolate;356.2,81,6.5,2.4,0;30;4
+Canadian Protein;Micellar casein;358.2,81.6,5.6,0.8,0;31;4
+Canadian Protein;Premium whey protein;400.1,89.3,2.5,2.9,0;30;4
+Canadian Protein;Whey concentrate;423.3,80,6.7,8.3,0;30;4
+Chef Whey;Proteína whey;366.2,71.2,8.1,5.6,1.2;40;4
+Chief;Proteína whey;400,76.7,13.7,6.7,4.7;30;4
+Clean Nutrition;Proteína whey isolate;371,87.5,2.5,0.6,0;33;4
+Coles;Proteína whey;377,71.2,10.1,4.5,3.7;32;4
+Coore;Proteína whey;388.5,75,6.2,7.2,0;30;4
+Crane;Proteína whey;377,83,4.8,2.3,0;30;4
+Cybernetics;Proteína whey;379,75.8,9.7,3.8,1.4;38;4
+DMI;Proteína whey isolate;376,88,3.8,0.7,0;35;4
+DNA Sports;Proteína whey;361.7,70,11.3,5.3,0;30;4
+DUX Human Health;Proteína whey;406.7,66.7,19,7,0;30;4
+Decathlon;Pure whey 100%;371.5,82,8.2,0.9,0;30;4
+Diesel;New zealand whey isolate;366.7,90,0,0,0;30;4
+Dion;Proteína whey;382,76,5.2,6.5,0;30;4
+Doppelherz;Proteína whey;355,68.5,7.7,5.2,1.3;30;4
+Dux;Whey isolado;370.7,82.8,5,2.1,0;29;4
+Dux;Whey protein smoothie;392.9,57.1,24.1,6.7,6.1;35;4
+Dymatize;Elite 100% whey protein;383,72.8,6,6.2,0;34;4
+EHPlabs;Proteína whey hidrolizada;354.8,80.6,6.4,1.5,0;31;4
+ESN;Fruity whey isolate;358.7,90,1.5,0.1,0;30;4
+ESN;Isoclear whey protein;348,82.2,1.5,0.1,0;30;4
+EU Nutrition;Proteína whey isolate;379.5,82.4,5.6,3.2,0;25;4
+Elevate Organic;Proteína whey;359.6,65.6,18.6,1.5,1.6;32;4
+Emrald Labs;Iso zero protein;389.5,80.7,4.8,4.5,0;30;4
+Enduraphin;Proteína whey;350,73,10.2,2.8,2.9;34;4
+Eric Favre;Iso zero 100% whey;378,84.5,3.7,3,0;30;4
+Eric Favre;Pure whey isolate;362,83.2,3,1.1,0;30;4
+Eric Favre;Whey optimax;400.6,73.9,12.5,5.8,4.6;30;4
+Evolution Nutrition;Proteína whey;397.3,67.6,14.6,7.7,0;37;4
+Extrifit;Proteína whey isolate;362.6,73.3,10.8,2.3,0;30;4
+FNCTNL;Proteína whey;400,66.5,13.4,7.9,1.5;34;4
+Femfuelz;Proteína clear whey;356.3,86.7,2.3,0.4,0.4;28;4
+Femfuelz;Proteína whey;356.7,78.3,1.5,3.8,0.6;30;4
+Fitness Boutique;Caseína;363,80.1,6,1.8,1.8;30;4
+Foodin;Proteína whey;388,75.6,7,5.8,0;30;4
+Foodspring;Clear whey;367.5,84.5,3.8,0.7,0.1;30;4
+Force Five;Proteína whey;383,63.5,22,4.5,0;35;4
+Force Ultra Nature;Proteína whey;362.5,78,4.2,5.2,0;30;4
+Fuel One;Whey max;402.2,75,12.3,5.6,0;36;4
+GNC;Caseína;354.5,72.7,7.1,2.9,2.2;34;4
+GNC;Pro 100% whey;385,80.2,6.5,3.2,0;31;4
+GNC;Pro performance 100% whey;377.5,75.3,7.7,3.7,0;32;4
+GNC;Pro performance whey;380.5,73.2,9,5.3,0;33;4
+Gannikus Original;Proteína whey;382.9,72.5,9.3,5.3,0;35;4
+Gannikus Original;Verum whey;382.9,72.5,9.3,5.3,0;35;4
+Genetix Nutrition;Lean whey;395.2,79.2,9.2,3.6,3.1;40;4
+Genius;Proteína whey;379,81.1,6.8,3.1,0.6;33;4
+Genius Nutrition;Isolate x5;375.9,83.3,4.1,2.3,1.6;33;4
+German Elite Nutrition;Clear whey;338.5,82,1.6,0.1,0;30;4
+German Elite Nutrition;Proteína clear whey;338.5,82,1.6,0.1,0;30;4
+Ghost;Proteína clear whey;312.5,78.1,3.1,0,0;32;4
+Ghost;Proteína vegetal;356.5,62,18,3.3,5.6;36;4
+Giant Eagle;Proteína whey;386.8,64.6,17.8,6.5,0;46;4
+Go Power;Proteína whey;391.5,73.8,10.4,5.7,0;30;4
+God's Nutrition;Proteína whey;368.5,76.4,7.7,3.9,0;31;4
+Gorilla Mind;Proteína whey;366,76.2,6.1,3.1,0;33;4
+Greenwhey;Proteína vegetal;387.2,72,6.9,7.1,0;30;4
+Greenwhey;Proteína whey;381.5,73.9,11.3,3.2,0;30;4
+Growth Supplements;Whey protein 80%;408.3,76.7,10.3,6.7,0;30;4
+GymBeam;Anabolic whey;326.2,50.3,22.6,3.7,0;38;4
+GymBeam;Caseína;355.7,78.1,6,1.8,0;30;4
+GymBeam;Micellar casein;355.7,78.1,6,1.8,0;30;4
+GymBeam;Soy protein isolate;370.3,86.3,4.3,0.5,0.5;30;4
+H.P.N;Proteína whey;381.5,73.4,9.1,4.9,0;30;4
+HIQ;Proteína whey;372,80,2.7,3,0;30;4
+HSN;Evobasic whey;435,72,1.3,16,0;30;4
+Hardline Nutrition;Proteína whey;399.5,81.1,4.6,6.1,0;30;4
+HealthyFit;Whey protein shake;385.8,77,4,6.7,0.1;30;4
+Hero.Lab;Proteína whey;393.3,70,15.7,5.7,0;30;4
+IMEI;Proteína whey;400,60.8,25.9,5.9,0;28;4
+ISO100;Proteína whey isolate;383.3,83.3,6.7,2.8,0;30;4
+Immortal Nutrition;Proteína whey isolate;375,85,2.7,2.6,0;32;4
+Impact Nutrition;Proteína whey;391.5,77.3,7.3,5.9,0;30;4
+Inkospor;X treme whey;360.5,77.5,7,2.8,0;30;4
+Insane Labz;Proteína whey;383.2,69.5,9.1,6.5,1.7;34;4
+International Protein;Proteína whey;410,78,6.8,7.2,0.8;40;4
+International Protein;Superior whey;410,78,6.8,7.2,0.8;40;4
+IronMaxx;100% vegan protein;395,73,5.6,8,0;30;4
+IronMaxx;Proteína whey isolate;377,85.1,2.6,1.4,0;25;4
+IronMaxx;Whey zero;361.5,80.5,3.4,2.6,0;50;4
+IsoJect;Proteína whey isolate;353.9,78.1,6.2,1.6,1.6;32;4
+Isopure;Clear low carb protein;360,80,8,0,0;25;4
+Isopure;Low carb protein;333.2,75.8,3,3,0.8;33;4
+Isopure;Proteína clear whey;360,80,8,0,0;25;4
+Isopure;Proteína whey;350,79.4,3.1,0.8,0;32;4
+Isopure;Zero carb protein;354.9,80.6,0,1.6,0;32;4
+Jacked Factory;Proteína whey;379.4,75.2,6,6.1,0;33;4
+Jumbo;Proteína whey;388.3,73.2,5.3,7.2,0.6;30;4
+KFD;Caseína;352.6,76.7,8.4,1.3,0;30;4
+KOS;Proteína vegetal;416.7,51.3,23.1,14.1,6.4;38;4
+KRUPT;Daily whey;362.6,69.7,16.7,1.3,0.6;36;4
+KRUPT;Proteína whey;362.6,69.7,16.7,1.3,0.6;36;4
+Kevin Levrone;Levro whey supreme;385,75.8,14,4.2,0;30;4
+Kinetica Sports;Proteína whey;392,76.8,5.2,5.9,0;30;4
+KoRo;Proteína vegetal;354.7,73.5,4.6,5.6,3.3;30;4
+Kosso Nutrition;Clear whey;355,83,3.4,1.4,0.2;25;4
+Kosso Nutrition;Proteína clear whey;355,83,3.4,1.4,0.2;25;4
+Kosso Nutrition;Proteína whey;393.7,75.7,6.2,7.4,0.8;30;4
+Landerfit;Premium whey;361.1,69.4,8.3,5.6,0;36;4
+Laperva;Proteína whey isolate;357.5,89.3,0,0,0;30;4
+Leanfit;Proteína vegetal;352.1,59.3,23.9,6.8,14.1;36;4
+Lee Sport;Bio whey protein;367.5,72,11.6,4.7,0;30;4
+Lee Sport;Casein isolate;376.5,89.7,2.8,1.2,0;30;4
+Lee Sport;Swiss whey protein;359.5,77.1,9.9,1,0;30;4
+Lee Sport;Whey isolate stevia;366.5,85.8,4.2,0.9,0;25;4
+Legacy;Proteína whey isolate;389,72.2,8.3,6.9,0;36;4
+Lifetime;Proteína whey isolate;392.9,71.4,10.7,7.1,3.6;28;4
+Limitless Alpha;Proteína whey isolate;361.2,81.5,1.1,1.1,0;37;4
+Limitless Pharma;Pure whey;400,67.1,17.1,8.6,0;35;4
+Linuspro nutrition;Proteína whey;379,76.5,6.5,4,0;30;4
+MATELL;Proteína vegetal;338,74,4,2,2.7;36;4
+MYPROTIEN;Proteína whey;385.3,70.5,8.1,6.4,0;30;4
+MYPROTIEN;Proteína whey isolate;368.3,85,5,0.9,0;30;4
+Max Balance;Proteína whey;366.5,78.8,6.1,2.9,0;30;4
+Maxi Nutrition;Max whey;383.3,75.5,6.1,5.6,0;30;4
+Maximalium;Proteína whey;393,78.6,8,5.3,0;30;4
+Meiji;Savas whey protein;394.7,69.6,13.6,6.8,0;28;4
+Metalab;Iso bridge protein;367.1,81.8,5,1.5,1.2;34;4
+Metalab;Proteína whey isolate;367.1,81.8,5,1.5,1.2;34;4
+More Nutrition;Proteína clear whey;349,81.5,2,0,0;30;4
+Muscle Feast;Caseína;344,84.4,2.5,0,0;32;4
+Muscle Feast;Micellar casein;344,84.4,2.5,0,0;32;4
+Muscle Feast;Proteína whey isolate;366.7,83.3,6.3,0,0;30;4
+MusclePharm;Combat 100% whey;403.4,73.1,10.6,7.6,0.7;33;4
+Muscletech;Nitrotech whey gold;374.9,72.7,8.8,6.1,0.6;33;4
+MyProtein;Clear whey isolate orange;332.7,77.2,4.2,0.4,0;26;4
+MyProtein;Clear whey isolate peach;347.1,82.5,2.7,0.3,0;24;4
+MyProtein;Impact soy protein;353.3,76.8,9.7,0.9,0;30;4
+MyProtein;Impact vegan protein;364.7,71.7,7.2,4.9,4;30;4
+MyProtein;Impact whey protein 1000g;394,74.5,6.7,7.2,0.1;30;4
+MyProtein;Impact whey protein matcha latte;377,70.5,8.3,6,0;30;4
+MyProtein;My protein;361.5,73.5,6.4,3.7,0;28;4
+MyProtein;Pea protein isolate;352.5,75.5,3.8,3.7,8.1;30;4
+MyProtein;Whey forward;369,81,10.1,0,4;25;4
+NMX;Proteína whey isolate;362,77.4,11,1.1,3;31;4
+NPL;Proteína whey isolate;368.1,81.8,6,1.2,3;25;4
+NTG Sport;Proteína whey;392.5,73.5,7.7,6.8,0;34;4
+NZ Protein;Caseína;365.1,79.7,5.6,1.6,0;31;4
+Nakpro;Proteína vegetal;386.5,82.2,5.1,4.6,0;33;4
+NamedSport;Star whey;368,83,5.2,1.8,0;25;4
+Nano;Proteína whey;377,73.4,8.6,5,0;35;4
+Naughty Boy;Proteína whey isolate;368.5,85.8,1.3,0.9,1;30;4
+Newnutrition;Whey protein zero lactose;420.8,80,10.3,6.3,0;30;4
+Next Level;Proteína whey;388,75.8,7.3,6.1,0;30;4
+No Whey;Proteína whey;403.9,78,8.2,6,0;30;4
+Nordic Nutrition;Proteína whey;383.5,73,15.4,2,0;30;4
+Nu3;Grass fed whey;342,80.8,4.8,1,0;30;4
+Nutraone;Isolate one clear;318,79.5,0,0,0;25;4
+Nutrend;Whey core;391.8,74.5,8.4,5.8,2.8;32;4
+Nutri&Co;Whey isolat;365.8,86.7,4.7,1.9,0;30;4
+Nutri-Go;Gourmet whey protein;384,61.8,7.5,10.7,6.1;32;4
+Nutricost;Caseína;343.3,74.8,5.8,0,1.4;34;4
+Nutricost;Soy protein isolate;355,65.1,21.9,0,0;17;4
+Nutrimuscle;Muscle whey;384,78.2,11,3,0;25;4
+Nutrimuscle;Native whey protimuscle;370.5,76.3,9.1,2.8,0;30;4
+Nutritech;Proteína whey isolate;368.7,81.8,2.6,3.6,0.8;31;4
+Nutrition;Proteína whey;379,70,11.6,4.7,0.5;30;4
+NutritionX;Big whey protein;394.7,80.2,7.3,6.5,0;30;4
+Olimp;Whey protein complex 100%;382.4,74.6,11.1,4.2,0;35;4
+Olimp Sport Nutrition;Whey protein complex 100%;382.4,75,11,4.2,0;35;4
+On Optimum Nutrition;Proteína whey;379.5,77.4,10.2,2.6,0;31;4
+One Of One;Proteína whey;385.2,74.1,11.8,5.9,3;34;4
+One Whey;Proteína whey;382.5,77.2,8.7,5.3,0;31;4
+Only What's Needed;Proteína whey;390.9,72.7,12.2,5.1,1.5;33;4
+Only What's Needed;Whey protein concentrate;390.9,72.7,12.2,5.1,1.5;33;4
+Optimum Nutrition;Gold standard casein;349.2,72.9,7.4,2.1,1.7;33;4
+OstroVit;Caseína;353.3,76.7,8,1,0;30;4
+Overshield;Capri clear isolate;341.5,80.5,2.4,0.2,0.1;30;4
+PEScience;Proteína whey isolate;366.9,78.2,7.8,3,1.5;32;4
+PVL;100% whey isogold;381,85.7,4.7,3.2,0;32;4
+Peak;Proteína whey isolate;355,84.5,2,1.3,0;30;4
+Per4m;Whey advanced;365,70,11.1,4,0.9;30;4
+Per4rm;Proteína whey;371.7,70,11.8,5,0.8;30;4
+Performance;Pure whey;400,73.2,10.1,6.8,2.1;30;4
+Perroulaz Nutrition;Classic whey;389.5,75.3,5.8,8,0.6;30;4
+Perroulaz Nutrition;Clear whey;332.5,82.8,1.8,0.1,0.2;30;4
+Perroulaz Nutrition;Proteína clear whey;332.5,82.8,1.8,0.1,0.2;30;4
+Perroulaz Nutrition;Proteína whey;389.5,75.3,5.8,8,0.6;30;4
+PhD;Proteína vegetal;372.5,80,5.3,3.9,2.5;25;4
+Pharmalabs;Proteína whey;389.5,62.9,24.2,4.1,2.8;36;4
+Polleo Sport;Me first whey;390,76.7,6,6.7,1;30;4
+Power Life;High impact whey protein;342.3,66.7,12.6,0,4.2;22;4
+Powerfood;Clear iso whey;346.3,77.3,1.7,1.7,1.7;30;4
+Powerfood;Proteína clear whey;346.3,77.3,1.7,1.7,1.7;30;4
+Powerful Progress;Proteína whey;390.6,75,9.4,3.1,3.1;32;4
+Precision Nutrition;Proteína whey;373.5,72.5,8,4.4,4.1;32;4
+Precision Nutrition;Proteína whey isolate;369,78.1,5,3.4,5.2;32;4
+Primabolics;Iso ripped protein;379.2,86.2,4,1.9,0.2;30;4
+Pro Nutrition;Proteína whey isolate;371,79.5,7.8,0.8,0;30;4
+Pro!Brands;Proteína whey;379,72.9,9.4,5.2,1.5;31;4
+Pro-Matrix;Proteína whey;380,90.3,1,1.3,0;30;4
+Progressive;Grass fed whey;375,83.8,6.2,1.2,2.5;40;4
+Promix;Grass fed whey isolate;381.7,81.8,12.7,1.4,0;37;4
+Protein A Co;Complex whey protein;379,80.7,5,4.2,0;30;4
+Protein Works;Clear diet whey;340,81,1.6,0,0.2;25;4
+Protein Works;Soy protein;375,87,4.6,0.4,0.1;30;4
+Protein Works;Vegan soy protein;368,85.5,4.2,0.7,1;30;4
+Protein Works;Whey protein 360 black;366.7,60,26.2,2.7,1.7;30;4
+ProteinCo;Proteína whey;384,72.7,6.7,6.8,0;30;4
+Proteinocean;Proteína whey isolate;368,87.4,2.4,0.8,0;25;4
+Proteus;Proteína whey;381.5,74.8,8.2,5.8,0;30;4
+Protien Works;Proteína whey;370.5,68.8,17.3,3.5,1.1;25;4
+Protyze;Clear whey;312.2,75,3.1,0,0;32;4
+Prozis;100% real whey;376,75,7,5.8,0;30;4
+Prozis;100% real whey protein stevia;392.4,79.5,5.7,5.9,0;30;4
+Prozis;100% whey hydro isolate pro;378,83,7.8,2.2,0;32;4
+Prozis;100% whey hydroisolate;375,92.5,0,0.4,0;21;4
+Prozis;Real casein;361.5,77,9.8,1.6,0;33;4
+Prozis;Real whey 100% whey isolate;353.5,82.5,3.5,0.8,0;25;4
+Prozis;Ripped whey isolate;372.5,80,10.3,1.2,0;25;4
+Prozis;Whey isolate zero;355,84.5,4,0.8,0;25;4
+Prozis;Xtreme casein micellar protein;360.8,75.9,10.4,2.1,0;33;4
+Pure AM Nutrition;Proteína whey isolate;371.7,88.8,3.5,1.2,0;30;4
+Pure Choice;Proteína whey;388.9,74.7,13.7,4,4.2;38;4
+Pure Choice Farms;Cold filtered whey;392,76.7,10,2.1,1.4;36;4
+Pure Gold Protein;Compact whey gold;396.9,78.1,12.6,4.4,0.5;32;4
+Pure Nutrition;Proteína whey isolate;384.5,88.8,3,1.1,0;30;4
+Pure Sport Nutrition;Proteína whey;400.5,76.2,6.5,7.3,0;32;4
+Pure-Product Australia;Proteína whey isolate;388.2,90.5,1.7,1.5,0;33;4
+QNT;Light digest protein;363,70.5,8.9,5,3.3;36;4
+QNT;Proteína whey isolate;359,84.5,2.7,1,0;30;4
+QNT Metapure;Proteína whey isolate;354,84,2.6,1,0;30;4
+Qualify;Proteína whey;364.3,76.4,5.2,3.8,1.7;33;4
+Quantum Leap Fitness;Clear whey;349.5,81,2.3,0.9,0.4;30;4
+Quantum Leap Fitness;Proteína clear whey;349.5,81,2.3,0.9,0.4;30;4
+Quantum Leap Fitness;Tasty whey;382,70.5,6.9,6.6,2;30;4
+Raw;Proteína whey;390.5,75,7,7.2,1.4;33;4
+Real Pharm;Proteína whey isolate;352,86,1,0.3,0;30;4
+Real Pharm;Real isolate;352,86,1,0.3,0;30;4
+Red X Lab;Proteína whey;397.6,64.3,16.7,7.1,0;38;4
+Reflex Nutrition;Proteína whey isolate;343.3,83.3,1.7,1.7,0;30;4
+Revolution;Proteína whey isolate;376.8,82.2,4.4,3.6,0;34;4
+Revolution Nutrition;High whey protein;397.3,67.6,13.5,8.1,0;37;4
+Rule 1;Proteína clear whey;353,78.4,3.9,0,0;26;4
+Rühls Bestes;Hyclear whey;333,82.4,1.5,0.1,0;30;4
+SAN;Proteína whey;429.9,76.1,9.9,8.3,0;30;4
+SAN;Titanium whey;429.9,76.1,9.9,8.3,0;30;4
+SO Nutrition;Proteína whey isolate;365,86.7,3,1.3,0;30;4
+SSN;Proteína whey;383,73.5,15,4.2,0;30;4
+Sci-Muscle;Proteína whey;393.2,63.3,19,6.3,1.8;30;4
+Scimx;Ultra whey;388.9,75.6,11.3,5.2,0.9;45;4
+Scitec nutrition;100% casein complex;350,73,7.7,2.3,0;30;4
+Scitec nutrition;Proteína vegetal;385.5,71,6.7,7,0;33;4
+Self Omninutrition;Whey shake;368.3,72.5,13.3,2.8,0;30;4
+Shark Pro;Proteína whey;385,65,19.8,4.8,0;40;4
+Shop Santé;Vrac isolate;392.9,77.7,11.8,2.9,0;34;4
+Shop Santé;Vrac proteine isolate;390.6,84.4,7.8,0.8,0;32;4
+Sinob;Proteína whey isolate;364,82.2,4,0.3,0;30;4
+Skytrition;Proteína whey;375,75,10,4.7,0;30;4
+Sporter;Proteína whey;382.2,73.5,8.8,6.1,1.5;34;4
+Star Nutrition;Platinum whey protein;423,83.3,8.7,6,0;30;4
+Star Nutrition;Proteína whey isolate;360,88.5,0.5,0,0;30;4
+Starlabs;Proteína whey;387.5,78.2,6.5,5.3,0.3;30;4
+Stc nutrition;Whey pure premium;350,69,6.2,4.3,3.8;30;4
+Stillmass;Proteína whey;396.5,77.5,2.1,7.8,0;25;4
+Strongest Nutrition;Proteína whey;393.2,80,6.5,4.5,0;30;4
+Superset;Proteína whey;390,76.7,7.1,6.8,0;30;4
+Supplementler;Proteína whey isolate;363,86.7,2,1.7,0;30;4
+Sweat Ethic;Whey d;377.8,71.6,8.4,7.2,0;35;4
+Swiig;Proteína whey;370.2,74.1,7.4,4.5,0;28;4
+Syntrax;Proteína whey;375,74.3,11.2,5.6,3.1;31;4
+Syntrax;Proteína whey isolate;357,83.9,0,0,0;28;4
+TC Nutrition;Proteína whey isolate;366.7,87.2,5.7,0.6,0;32;4
+The Whole Truth;Proteína whey isolate;390.7,71.1,18.1,3.9,4.6;35;4
+Transparent Labs;100% grass fed protein;349.6,74.9,10.4,2.1,2.8;34;4
+Transparent Labs;Grass fed protein;370.7,79.3,4.4,1.3,0;35;4
+Trec;Proteína vegetal;367,85,4,1.1,0;30;4
+True Nutrition;Caseína;352.9,76.5,8.8,0,1.5;34;4
+True Nutrition;Whey protein isolate cold;353,85.3,5.9,0,0;34;4
+True Protein;Proteína whey isolate;359.3,81.7,3.3,1,4.2;30;4
+True Whey;Proteína whey;384.6,73.8,8.6,6.6,0.4;32;4
+Truebasics;Clean whey protein;395.4,75.7,13.7,4.4,0;35;4
+Truebasics;Proteína whey;398.3,72,15.9,5.1,0;35;4
+Trunativ;Proteína whey;387.5,72.8,11.3,5.4,0;36;4
+Tsunami Nutrition;Isolate pure;385.8,86.8,3.7,2.4,0;30;4
+Tsunami Nutrition;Whey pure professional;395,77.5,8.5,5.3,0;30;4
+Tyngre;Clear whey;333.5,80,3,0.5,0;25;4
+USN;Proteína whey hidrolizada;375.1,66.7,12.2,5.3,1.3;30;4
+Ultora;Whey diet protein;382,76.5,10.3,4,1.6;30;4
+Underlabz;Proteína whey;387.6,61.7,26.3,4.1,0;32;4
+Unmatched;Proteína whey isolate;369.5,77.1,6.4,3.2,3.2;31;4
+Upfront;Clear whey;353.5,80,3.3,1.4,0;25;4
+Upfront;Proteína vegetal;388,79.5,4.6,5.5,7.4;30;4
+Upfront;Proteína whey isolate;365.4,85,3.7,1.3,0;35;4
+Uprotein;Proteína whey hidrolizada;393.8,76.6,7.6,5.2,0;40;4
+VPA Australia;Proteína whey;413,78.2,11,5.7,0;30;4
+Valuelab;Proteína whey;370,70,12,4.7,0;30;4
+Vast;Proteína clear whey;348,85,1.7,0.1,0;30;4
+Vast;Proteína whey isolate;362,87.5,5,0.2,0;30;4
+Vilgain;Whey protein grass fed;398.8,76.3,7.6,6.2,0;30;4
+Vital Strength;Proteína whey;390.9,72.7,10.8,5.7,0;39;4
+Vitanas;Proteína whey;400,83.3,10,3.3,3.3;30;4
+Viterna;Premium whey isolate;360,82.7,1.6,1.8,0;30;4
+Vitobest;Isolate cfm zero;353,85.4,3.9,2,0;30;4
+Voxberg;Proteína whey;404,74.3,1.9,8.1,3.5;30;4
+Walgreens;Proteína whey;400,66.7,15.7,6.7,0;45;4
+Warrior;Fruity whey isolate;377.8,90.2,1,1,0;25;4
+Way Up;Proteina whey concentrada;376.7,70,10.2,5,5.1;30;4
+Way Up;Proteina whey em po aroma;398,71,12,5.5,7;30;4
+Wehle Sports;Proteína whey;388,73.5,5.6,7,0.8;30;4
+Wehle Sports;Tasty whey;388,73.5,5.6,7,0.8;30;4
+Weider;Isolate whey 100 cfm;367,83,3.3,1.5,0;30;4
+Well Aware;Proteína whey;402.9,74,13.5,5.7,0.6;35;4
+Wild Society;Clear whey isolate;327.2,72.8,3.6,0,0;28;4
+Winkler Nutrition;100% whey pro win;385.5,77.3,7,5.8,0;33;4
+Wispy;Proteína whey;382,70,9.9,6.4,1.1;33;4
+Women's Best;Clear whey isolate;366.7,83.3,3.3,0,0;30;4
+Women's Best;Fit pro whey protein;367,80,6.7,3.3,0;30;4
+XPN;Proteína whey isolate;360,90,0,0,0;30;4
+XXL Nutrition;Whey protein zero;376.3,77.9,5.1,6.2,0.8;30;4
+Xcore;Proteína whey hidrolizada;403.8,90,4.8,3.2,0;15;4
+Xplosiv;Proteína whey isolate;370.7,82.7,6.2,0.7,0;30;4
+Yamamoto;Ultra whey;362,74.5,4.4,5.5,1.5;30;4
+Yamamoto Nutrition;Ultra whey;375.8,73.7,5,6.9,0;30;4
+Zec+;Whey concentrate;386,73,5.6,7.2,2.6;40;4
+amazin foods;Isolate gourmet;365.4,82.8,8.3,0.9,0;30;4
+amazin foods;Proteína whey isolate;365.4,82.8,8.3,0.9,0;30;4
+beastpink;Proteína whey;382,68,12,5,6.6;30;4
+beastpink;Yum yum whey;382,68,12,5,6.6;30;4
+iO.GENIX;Whey 80 professional;386.7,78,8.2,5,0;30;4
+perfect nutrition;Proteína whey isolate;371.7,84.2,2.5,2.9,0;30;4
+scimx nutrition;Proteína whey;378.5,74,11.6,3.8,1.1;45;4
+scimx nutrition;Ultra whey;378.5,74,11.6,3.8,1.1;45;4
+simple truth;Proteína whey;416.7,79.2,8.3,7.3,0;24;4
+simply tera's;Organic whey protein;393,71.4,12.5,8,3.6;28;4
+true;Wpi 90 whey protein;361.5,78.3,6.8,2.2,3.2;30;4
+10X;Proteína whey;393.3,76.7,8,6.3,0;30;3
+110% Nutrition;Proteína whey isolate;363,75.6,11.2,1.4,2.9;34;3
+17nutrition;Proteína whey;411,79.8,9.7,6.9,0;40;3
+365 Whole Foods Market;Proteína vegetal;363.6,68.2,9.7,8.1,0;26;3
+3721 Nutrition;Proteína whey isolate;334.3,72.9,10,1.2,0;33;3
+3XL Nutrition;Proteína whey;394,82.2,7,4.2,0;30;3
+4+ Nutrition;Proteína whey;387,73,8.1,6.9,0;30;3
+5 Stars;Proteína whey;406,74,15,4.7,0.4;32;3
+6pak;Proteína whey;379,66,14,6.6,0;30;3
+AIZU;Proteína vegetal;385,65.5,22.5,4.5,0;20;3
+AM Nutrition;Proteína whey;389,73,12,5.6,0;30;3
+ANS Performance;Proteína whey;387.1,71,9.7,6.7,0;31;3
+ARN;Proteína whey isolate;360.7,79.5,3.6,1.6,0;29;3
+AS all Stars;Proteína whey;395,76,8.3,5.3,0;30;3
+Accelerate;Proteína whey;369,70,7.6,5.6,1.6;30;3
+Addict Sport Nutrition;Proteína whey isolate;378,92,2,1,0;30;3
+Adonis;Proteína whey isolate;396,77.3,11,4.3,0;30;3
+Aldi;Proteína clear whey;350,83,2.4,0.4,0;30;3
+Allmax nutrition;Proteína whey isolate;387.1,87.1,6.5,0,0;31;3
+Alter Nutrition;Proteína vegetal;355,47,8.9,11,2.8;25;3
+Altered Nutrition;Proteína whey isolate;390,88.2,5.9,1.5,0;34;3
+Amazing Muscle;Proteína whey;418,73.5,17.6,5.9,0;34;3
+Amino Z;Caseína;365.6,62.6,20.4,3,1.3;37;3
+Amix;Caseína;360,80,4.9,2,0;35;3
+Amix Advanced Nutrition;Proteína whey;431.4,77.1,10,9.4,0;35;3
+Anea;Proteína whey isolate;364,78.8,6.5,1.5,3;33;3
+Anea Nutrition;Proteína whey isolate;363.6,78.8,6.5,1.5,3;33;3
+Applied Nutrition;Iso xp protein;368,88,1.2,0.8,0;25;3
+Applied Nutrition Professional;Proteína whey;369.7,72.4,11.8,3.3,0;33;3
+Apurna;Proteína whey isolate;375,81,7.4,1.8,0;30;3
+Arms Race Nutrition;Proteína whey isolate;357,85.7,3.6,0,0;28;3
+As Nutrition;Proteína whey;356.7,72.3,5,5,2;30;3
+Athletech;Proteína whey;365,51.4,24.7,5.6,0.7;43;3
+Atlhetica;Proteína whey;397.1,67.6,16.8,6.5,0;37;3
+Atom asitis;Proteína whey;375,75,13.1,2.8,0;36;3
+Atron;Proteína whey isolate;370,88,1.3,0.7,0;30;3
+Aware;Proteína whey;377,77,6.4,4.8,0;30;3
+Aware Nutrition;Proteína whey;375,77,5.3,4.8,0.4;30;3
+Azgard;Proteína whey isolate;369,88,2,1,0;32;3
+Azgard Nutrition;Proteína whey isolate;375,88,1.9,1.2,0;32;3
+BPI Sports;Proteína whey isolate;375,78.1,6.2,3.1,0;32;3
+Bad Ass;Proteína whey;388,75.8,14,4.1,0;30;3
+Baia;Proteína whey isolate;363,88,3.2,1.1,1.5;30;3
+Banter;Proteína whey isolate;380,89.7,1.3,1,0;30;3
+Barebells;Proteína whey;379,71,6.7,7.1,0;30;3
+Basic;Proteína whey;371.4,72.5,14.3,4.3,0;34;3
+Battle Whey;Proteína whey;389,75.2,9,6.7,0.8;30;3
+Beast Pharm;Proteína whey;390,70,17.3,4,2.7;30;3
+Beyond Raw;Proteína whey;361,69.4,11.1,2.8,0;36;3
+Big Joy;Proteína whey isolate;390,82,6.1,4,0;30;3
+BioSalma;Proteína whey;391.9,75,7,7,0;37;3
+BioX Performance Nutrition;Proteína whey isolate;400,85.7,2.9,2.9,2.9;35;3
+Biovitt;Proteína vegetal;375,75,17.5,0,5;40;3
+Biovitt;Proteína whey isolate;375,85,5,2.5,5;40;3
+BlueLab;Proteína whey;382.4,73.5,7.8,5.9,2.9;34;3
+Body Builder;Proteína whey isolate;351,87.7,0,0,0;28;3
+Body&fit;Proteína clear whey;337,74.1,5.6,0.4,1.9;27;3
+Bodylab;Caseína;364,71,8.1,3.5,0.9;28;3
+Bodylab Sports Nutrition;Proteína whey;386.7,73,8.7,6.7,0;30;3
+Bombbar;Caseína;342,80,2,2,0;30;3
+Booster Juice;Proteína whey;380.6,70,16.1,4.8,0;30;3
+Booty N Buff;Proteína whey;399.1,81.7,8.6,5.1,0.9;35;3
+Bulk powder;Proteína whey isolate;361,84,5,0.6,0;30;3
+Canada Protein;Proteína whey isolate;400,85,5,5.8,0;30;3
+Cantein;Proteína vegetal;342.9,62.9,5.7,11.4,5.7;35;3
+Cellgenix;Proteína whey hidrolizada;368,88,4,0,0;25;3
+Cellucor;Proteína whey;366.5,64.1,10,6.4,2.5;38;3
+Clean Simple Eats;Proteína whey;357.1,71.4,14.3,1.9,3.6;28;3
+Clear Nutrition;Proteína whey;386.8,78.7,9,4,3;30;3
+Clever;Proteína whey isolate;363.3,80,8.4,0,1.7;25;3
+Colnatur;Proteína whey hidrolizada;365,90.4,0.9,0,0;30;3
+Conteh Sports;Proteína whey;360.4,67.3,20.3,2.3,0;30;3
+Core Nutritionals;Proteína clear whey;331,78.4,3.3,0,0;30;3
+Core Nutritionals;Proteína whey;388.1,74.6,6,6,0;34;3
+Corength;Proteína whey;374,70,15,3.7,0;30;3
+Corgenic;Proteína whey;383,76.2,6.8,5.5,1.2;50;3
+Cosmix;Proteína vegetal;364.6,61.1,27.3,2.1,9.7;38;3
+Crossfuel;Proteína whey;370.5,61.8,18.5,5.1,4.1;49;3
+DY Nutrition;Proteína whey isolate;378,85,3.1,3.3,0;30;3
+Dark Lab;Proteína whey isolate;370,65,21.2,2.5,0;40;3
+DayOne;Proteína whey isolate;378,74.7,4.4,6.8,0;34;3
+Decathlon;Pure whey;379,81,11,1.7,0;30;3
+Dedicated;Caseína;371.9,71.3,9,5,0.9;32;3
+Designer Wellness;Proteína whey;354.8,64.5,19.4,4.8,9.7;31;3
+Diamond Cut Nutrition;Proteína whey;409,74.8,7.3,7.9,0;33;3
+Diesel;New zealand whey;342.9,68.6,11.4,2.9,0;35;3
+Diet Food;Proteína whey;382,71,3.5,7.6,0;20;3
+Dion Sportlab;Proteína whey;383,76,6,6,0;30;3
+Dl;Proteína whey;387,86.1,3,3.6,0;50;3
+Dorian Yates Nutrition;Proteína whey;386.7,76.7,8.7,6,0.3;30;3
+Drasanvi;Proteína whey;380,79.6,6.4,2.5,1.7;30;3
+Driven Nutrition;Proteína whey;406,75,12.5,7.8,0;32;3
+Dymatize;Caseína;369,71.4,8.3,4.9,0;35;3
+EAS;Proteína whey;406,78.1,6.2,6.2,0;32;3
+ESN;Caseína;351,80,4.1,1.6,0;30;3
+ESN;Isoclear whey;348,81,2.6,0,0;30;3
+ESN;Proteína clear whey;348,82,2.5,0,0;30;3
+EU Nutrition;Proteína whey hidrolizada;378.6,82.5,6.8,2.6,0;30;3
+EVL;Proteína whey;372,72.5,8,5.4,0;34;3
+Efectiv;Proteína whey;380,76.7,7.3,4.7,0;30;3
+Efectiv;Proteína whey isolate;396.7,90,3.6,2.7,0;30;3
+Ekopura;Proteína whey;380,78,7.7,5.4,0;25;3
+Elit Nutrition;Proteína whey;370,81,4.7,3.3,0.5;30;3
+Energy Body;Proteína whey;370,73.3,5.7,4,0;30;3
+Engel Nutrition;Proteína clear whey;341,78.9,2.8,0.2,0;30;3
+Equate;Proteína vegetal;378,55.3,26.3,9.4,5.3;40;3
+Everbuild;Proteína whey isolate;371.4,83,3.9,1.1,0;28;3
+Evo;Proteína whey;383.3,81,3.3,3.3,0.5;30;3
+Evolve Nutrition;Proteína whey;376.4,72.8,10,5.6,0;32;3
+Fairnatural;Proteína whey;386.7,70,10,5,0;30;3
+Finaflex;Proteína whey isolate;367,83.3,3.3,0,0;30;3
+Fit & Co;Proteína whey;380,77.3,6.3,5.3,0;30;3
+FitFor Me;Proteína whey;366.7,90.8,2.8,0.6,0;30;3
+Fitness Boutique;Proteína whey isolate;383,84,6.6,1.6,3.1;30;3
+Fitness Bull;Proteína whey;355,77.4,6.7,2.5,21.4;31;3
+Fitnessnord;Proteína whey isolate;368,86.8,2.6,0.8,1.2;25;3
+Flow;Proteína whey isolate;373,90,1.2,1,0;30;3
+GLO;Proteína whey;394,72.7,9.4,6.1,0;33;3
+GS Sport;Proteína whey;409,75.5,9.1,7,0;33;3
+Gannikus;Proteína whey isolate;342,81,2.6,0.4,0;30;3
+Gaspari Nutrition;Proteína whey;333.3,75.8,3,1,0;34;3
+Genius;Proteína whey isolate;380,82,5,3,2;33;3
+Go Active;Proteína whey;383.3,76.7,8,5.3,0;30;3
+Go Good;Nz whey protein;400,75,6.3,7,0.3;30;3
+Go Good;Proteína vegetal;353,76,4.7,2.3,5.7;30;3
+Greenwhey;Caseína;343,82.1,1.2,1.4,0;30;3
+Grenade;Proteína whey;371,77.5,5,4.5,0.6;40;3
+Gym High;Proteína whey;352.7,81.3,4,1.7,0.7;30;3
+H&B Precision Engineered;Proteína whey;373.3,72,8,5.9,0;30;3
+HSN;Proteína whey hidrolizada;345,81,2.7,0.5,0;25;3
+Hershey's;Proteína whey;361.1,69.4,8.3,5.6,2.8;36;3
+Hoch Sport;Proteína whey;363.2,63.2,13.2,6.6,0;38;3
+Holistic;Proteína clear whey;345,85.6,0.4,0.1,0;25;3
+Holland & Barrett;Proteína vegetal;384,79,1.5,5.7,2.4;30;3
+Hosstile;Proteína whey isolate;354,82.8,3.3,0,0;31;3
+Huge Supplements;Proteína whey isolate;418,83.6,8.4,5.6,0;36;3
+INN Supplements;Proteína whey;390,77.7,7.4,5.8,0.7;30;3
+ISO;Proteína whey isolate;353,84.4,2.4,1.6,0;33;3
+ISOPRO;Proteína whey isolate;376,81.2,6.8,2,0;25;3
+Impact Whey;Proteína whey;392.9,69.8,10.7,6.3,0;32;3
+Imtenan;Proteína whey;353,68.3,23.3,0,2.3;30;3
+Intek Advanced Body Solutions;Proteína whey isolate;321,67.4,4.7,4.7,2.3;43;3
+Iron Brothers;Proteína whey isolate;368,84,3.4,1.4,0;30;3
+IronMaxx;Clear whey;341,79,2.1,0.5,0;30;3
+Isogold;Proteína whey;375,84.4,6.2,3.1,0;32;3
+Isogold;Proteína whey isolate;387.1,87.1,6.5,3.2,0;31;3
+Jacked Factory;Proteína whey isolate;361,74,8.9,2.9,0;34;3
+Kaizen Naturals;Proteína whey isolate;366.7,83.3,6.9,2,2.4;30;3
+Kalleh Pro;Proteína whey;369.2,73.8,9.2,4.6,3.1;32;3
+Keep Going;Proteína whey;379.3,71.4,14.3,5.7,0;35;3
+Kiwi Nutrition;Proteína whey;412.7,79,6.7,6,0;30;3
+Kruidvat;Proteína whey isolate;362,86,3.6,0.5,0;29;3
+Kulturistika.com;Proteína whey;393,71.5,6.4,7.5,1;40;3
+Lab Nutrition;Proteína whey hidrolizada;363.6,78.1,6.1,1.6,0;32;3
+Labz;Proteína whey isolate;373,81.8,4.2,2.6,2;30;3
+Layenberger;Proteína whey;370,71,6.4,6.3,0;30;3
+Lazar Angelov Nutrition;Proteína whey;386.7,76.7,14,1.7,1.3;30;3
+Leanfit;Proteína whey isolate;351.4,81.2,7.1,1.6,3.1;37;3
+Legion;Proteína clear whey;345,75.9,6.9,0,0;29;3
+Levels;Caseína;354.8,77.4,3.2,1.6,3.2;31;3
+Life Pro;Caseína;360,76.7,5.3,2.7,0;30;3
+Life Pro;Proteína clear whey;351.6,81.2,4.6,0.8,0;25;3
+Life Pro Nutrition;Proteína clear whey;344,80,4.8,0.8,0;25;3
+Life Pro Nutrition;Proteína vegetal;377,81,7.7,2.4,1;30;3
+Limitless;Proteína whey;414.3,68.6,17.1,8.6,0;35;3
+LinusPro;Proteína whey;382,77,6.4,4.2,0;30;3
+Lionlab;Proteína whey;380,75,6.5,5.5,0;28;3
+MO4T;Proteína whey isolate;367,86.7,0,0,0;30;3
+MTS Nutrition;Proteína whey;392,69.9,11.2,8.4,0;36;3
+Marchon Supplements;Proteína whey;400,80,6.7,5,0;30;3
+Masmusculo;Proteína vegetal;370.6,80.5,3.7,2.1,0;30;3
+Max's;Proteína whey isolate;388.4,81.3,9.3,6.7,0;30;3
+Maxi Nutrition;Proteína whey isolate;366.7,83,2.7,0.7,0;30;3
+Mooveat;Proteína whey;380,70.9,16.6,3.7,3;30;3
+Morph;Proteína whey;378,72.7,7.3,5.8,0;33;3
+Mt Capra;Proteína whey;400,80,10,3.3,0;30;3
+Muscle Core;Proteína whey;367,80,6.7,1.7,0;30;3
+MuscleAdd;Proteína whey isolate;382,88.2,4.4,1.5,2.9;34;3
+My Protéine;Proteína clear whey;346.2,80,2.8,0.5,0;26;3
+My Protéine;Proteína whey;366.7,74,5.7,4.9,0;33;3
+MyProtein;Essential whey;399,68,5,10,0;30;3
+MyProtein;Proteína de res;404,94,1.8,1.9,0;25;3
+MySupps;Proteína whey;387,70,11.5,6.2,0;30;3
+MyWhey;Proteína whey;387.8,59.2,28.6,2,4.1;49;3
+NF Nutrition;Proteína whey;403,80.6,4.5,7.1,0;31;3
+NNT Labs;Proteína whey;386.7,77.7,7.2,4.9,0;30;3
+NXT Level;Proteína clear whey;353.3,84,3.5,0.5,0;30;3
+Naduria;Proteína vegetal;400,60,21,7.4,4.5;30;3
+Naduria;Proteína whey;382,76,7.9,5.2,0;25;3
+Naked Nutrition;Proteína whey isolate;378.4,81.1,10.8,0,2.7;37;3
+Nakpro;Proteína whey isolate;371,82.4,8.5,0.8,0;34;3
+Naoskingdom;Proteína whey;396,71,14.5,6,0;30;3
+Natural Factors;Proteína whey;384.6,66.7,7.7,9.3,3.8;27;3
+New Millen;Proteína whey isolate;343.3,86.7,0,0,0;30;3
+Nine9;Proteína whey;393,76,7.2,6.8,0;33;3
+No Brand;Proteína whey;410,72.7,13.7,6.7,0;30;3
+Noka;Proteína clear whey;367,91,0.3,0.1,0;25;3
+Nutra gold;Proteína whey;402.5,80,10,4.8,0;40;3
+Nutrabay;Proteína vegetal;380.3,77.9,7,2.9,0;32;3
+Nutrabio;Caseína;362.1,75.4,6,3,0;33;3
+Nutrabolics;Proteína whey isolate;392.1,57.9,13.2,11.3,1.3;38;3
+Nutrex;Proteína whey;416.7,66.7,13.9,9.7,2.8;36;3
+Nutrex Research;Proteína whey;417,66.7,13.9,9.7,2.9;36;3
+Nutri+;Proteína vegetal;372,81,5.4,2.4,2.7;30;3
+Nutrimuscle;Proteína clear whey;306.7,50,25.7,0.6,0.4;30;3
+Nutripure;Whey isolat;380,81,6,1.9,0;30;3
+Nutrisport;Proteína whey;416,75,9.7,8.6,0;30;3
+Nutrition Solution;Proteína whey;373,69.3,20,1.3,0;30;3
+ORKLA HEALTH AS;Proteína whey;378,73.3,7.9,7.1,1.8;45;3
+Oath;Proteína clear whey;379,75.8,7.7,1.9,0;26;3
+Oath;Proteína whey;363.6,67.6,10.8,3,2.4;37;3
+Olimp Sport Nutrition;Whey protein complex;382.9,74.3,11.1,4.3,0;35;3
+One Fit Nutrition;Proteína whey;370,60,11.2,9.5,6.2;40;3
+Optavia;Proteína whey;400,68.6,9.7,6.5,2.9;35;3
+PBN;Proteína whey isolate;363.3,87,1.7,0.7,1;30;3
+PLUS;Proteína whey;386.7,74.7,7.6,6.3,0;30;3
+PVL Gold Series;Proteína whey;394.7,63.2,21.1,7.9,5.3;38;3
+Pack Nutrition;Proteína whey;402,57.4,29.7,5.4,0;39;3
+Pandy;Proteína whey;383,67,13.5,6.4,2.2;37;3
+Parmalat;Proteína whey;406.5,67.7,19.4,6.5,0;31;3
+Peak;Caseína;343,79,2.3,2,0;30;3
+Peak Active;Proteína whey;362,76,6.8,3.3,0;30;3
+Peak Performance;Proteína whey;356.7,76.7,3,3.3,0;30;3
+Per4m;Proteína clear whey;333.3,76.7,2,1.7,0;30;3
+Pn;Proteína whey;404,77.6,8.3,5.9,0;30;3
+Polleo Sport;Caseína;358,79,4.9,2,1.9;30;3
+PowerBar;Proteína whey;361,83,5.2,1.3,0;25;3
+Powerstar Food;Caseína;367,86.8,0.1,1.4,0;30;3
+Powerstar Food;Proteína whey isolate;386,92.5,1.1,1,0;30;3
+Powertech Nutrition;Proteína whey;397,77.3,8.5,6.1,0;33;3
+Pretorian;Proteína whey isolate;370,83.3,5.3,1.7,6.7;30;3
+ProAction;Proteína whey;392,73,5.4,7.5,0.8;30;3
+ProAction;Proteína whey isolate;358,84,0.8,1.8,1.5;30;3
+Progressive;Proteína whey isolate;375,85,5,1.2,2.5;40;3
+Prolabs;Proteína whey;371,70,9.4,5.9,0;30;3
+Proline;Proteína whey isolate;346.4,81.7,2.8,0,0;37;3
+Prom-In;Proteína whey;389,73.6,8.6,6.4,0;30;3
+Promix;Caseína;362,71.4,14.3,0,0;35;3
+Protein Supplies Australia;Proteína whey isolate;370,82.7,5.3,0.7,0;30;3
+Prothin;Proteína whey;383,83.3,10,1.7,3.3;30;3
+Prozis;100% real protein;356,81,4.2,1.6,0;33;3
+Prozis;Whey hydro;366,80,3.1,2.4,0;31;3
+Pulsin;Proteína vegetal;389.6,80,1.2,7.4,1.4;30;3
+Pumplab;Proteína whey;375,80,2.8,4.9,0.6;30;3
+PurAqua;Proteína clear whey;321.4,71.4,7.1,0,0;30;3
+Pure Choice;Proteína whey isolate;393.5,80,9.7,1.6,0;35;3
+Pure Nutrition;Proteína whey;393,76,7.3,6.3,0;30;3
+Purist;Proteína whey isolate;364,75.8,9.1,3,3;32;3
+REYS;Proteína whey isolate;372,85.3,6,0.7,0;30;3
+RYSE;Proteína whey;375.9,68.6,12.5,6.9,2.8;36;3
+Raiseys;Proteína whey;390.6,75,9.4,5.6,0;31;3
+Raiseys;Proteína whey isolate;366.7,91,2,1,0;30;3
+Raw;Proteína clear whey;359.7,71.9,11,0,0;28;3
+Real Food Source;Proteína whey isolate;375,90,1.5,0.8,0;50;3
+Real Pharm;Caseína;353,82,4,1,0.8;30;3
+Rebel Line;Proteína whey;372,78.1,12,0.3,0;32;3
+Red Dragon Nutritionals;Proteína whey;385.7,72.8,13.9,4.6,0;35;3
+Redcon1;Proteína whey isolate;381.2,78.1,9.4,1.6,3;32;3
+Rise;Proteína whey;417,69.4,11.1,9.7,2.8;36;3
+Rival Nutrition;Proteína whey isolate;375,76.2,6.3,3.1,3.1;32;3
+Rocketeer;Proteína whey;372.1,75.7,13.5,2.3,0;37;3
+Ronnie Coleman;Proteína whey;375,68.8,15.6,5.3,0;34;3
+Rule 1 Proteins;Proteína whey;382.4,71.6,11.8,5.9,0;34;3
+Rühls Beste;Proteína whey isolate;348,87,0.4,0.2,0;30;3
+Rühls Bestes;Casein protein;362,86,1.2,1.4,0;30;3
+Rühls Bestes;Clear whey;348,87,0.2,0.1,0;30;3
+Rühls Bestes;Kristall whey;348,87,0.4,0.2,0;30;3
+Rühls Bestes;Proteína whey hidrolizada;333,82.4,1.5,0.1,0;24;3
+SEEQ;Proteína whey isolate;357.1,78.6,7.1,0,0;28;3
+SFH;Proteína whey;402,71.2,9.3,6.2,0;32;3
+SOULWAY;Proteína whey;329,67,9,4,0;30;3
+SSN;Proteína whey isolate;350,86,1.7,1.7,0;30;3
+STRT;Proteína whey;370.9,70.4,10.3,4.2,4.8;30;3
+Sci-core;Proteína whey;382,71.9,10,5.9,3.3;32;3
+Science In Sport;Proteína whey;395,74,6.8,6.7,0;30;3
+Scientiffic Nutrition;Proteína whey;409,75,13.7,8.9,0;30;3
+Scimx;Proteína whey;382.2,75.6,11.6,3.6,0.7;45;3
+Scitec;Proteína whey isolate;372,82,6.3,1.3,0;25;3
+Scitec nutrition;Proteína whey hidrolizada;375,84,6.5,2,0;25;3
+Scitech;Proteína whey;380,73.3,9,5.7,0;30;3
+Scorpion Supplements;Proteína whey isolate;388,90.9,1.9,0.9,0;32;3
+Self;Proteína whey;380,84,3.3,3,0;30;3
+Shotgun;Proteína whey;410,72.7,13.7,6.7,0;30;3
+Six Star;Proteína whey isolate;357.1,71.4,7.1,4.8,0;42;3
+Spacemilk;Proteína whey isolate;407.4,71.4,17.9,5.4,6.9;28;3
+Sporter;Proteína whey isolate;366.2,80.6,6.2,1.7,0;30;3
+Sportnahrung.at;Proteína whey;425.2,80,6,7.5,0;32;3
+Sportness;Proteína clear whey;351,85,0.5,0.5,0;25;3
+Sports Nutrition;Proteína whey;400,80,7.7,5.7,0;30;3
+Sports Research;Proteína whey;389,69.4,5.6,9.7,0;36;3
+Sprouts;Proteína vegetal;387,64.5,19.4,4.8,9.7;31;3
+Superior 14;Proteína whey;403.1,75,8.4,7.8,0;32;3
+Superior 14;Proteína whey hidrolizada;376.5,88.2,1,2.2,0;34;3
+Supplementer;Proteína whey;393,76.7,5.7,6.7,0;30;3
+Supplementler Nutrition Company;Proteína whey;390,76.7,8,6,0;30;3
+Swolverine;Proteína whey isolate;355,83.9,6.5,0,0;31;3
+Syform;Proteína whey;404,90,2.1,2.9,0;20;3
+Syntech;Proteína whey;380,77.9,8,5.3,0;30;3
+TNT;Proteína clear whey;349,81,2.9,0.5,0;30;3
+Tesla Sports Nutrition;Proteína whey;373.6,86.7,1.8,2.1,0;30;3
+Thrive;Proteína whey isolate;367.6,79.4,8.8,2.9,5.9;34;3
+Titan;Proteína whey;393.9,78,6,6,0;25;3
+Titan Nutrition;Proteína whey isolate;379.7,85.4,3.2,3.2,0;28;3
+Trained By JP;Proteína whey isolate;383,80,8,3.7,0.7;30;3
+Transparent Labs;Proteína de res;354,73.7,10.3,3.9,2.6;34;3
+Transparent Labs;Proteína whey;367,82.4,3,2.6,0;34;3
+Transylvania Nutrition;Proteína whey isolate;383.3,93.3,0,0.4,3.7;30;3
+Trec;Caseína;360,75.9,9.4,2.1,0;30;3
+Trekpleister;Proteína whey;391,76,5.6,7.2,0.6;30;3
+True Source;Proteína whey hidrolizada;389.3,71.9,7.8,6.2,0;32;3
+Tryall;Proteína clear whey;375,82,10.8,0,0;25;3
+Tryall Impact;Proteína whey;440,72,20,8,4;25;3
+Tsunami;Caseína;371,80,6.4,4.2,0;38;3
+USN;Proteína clear whey;340,84,1.8,0.2,0;25;3
+Ugly Face;Proteína whey isolate;343,77.8,6.5,0,0;35;3
+Ultimate;Proteína whey isolate;360.3,76.9,6.2,3.1,0;30;3
+Ultimate Performance;Proteína whey;383,72.8,8.7,6.3,0.6;30;3
+Uprotein;Proteína whey isolate;375,85,3.5,1.5,0;40;3
+VITAS;Proteína whey;403,70,15,7.5,1.6;32;3
+Vega;Proteína vegetal;418.6,69.8,14,8.1,5;39;3
+Vitabolic;Proteína whey isolate;376,88.7,3.9,0.3,0;30;3
+Vital Nutrition;Proteína whey;388,81,4,7,0.3;30;3
+Vitaprana;Proteína whey;389,73,6.3,7,0.5;30;3
+Vitaprana;Proteína whey isolate;381,88,3.4,1.5,0.5;30;3
+WILD;Proteína whey;374,65,18,5.5,0;40;3
+WKDZIK;Proteína whey;396,72.8,9.7,7.1,0;25;3
+Warrior Lab;Proteína whey isolate;360,84.3,2,1,0;30;3
+Watson Nutrition;Proteína vegetal;390,80,4,5.4,3;30;3
+Watt Nutrition;Proteína whey;397,76.3,7.7,8,0;30;3
+Weider;Proteína clear whey;348,86,1.3,0.2,0;25;3
+Wellbeing Nutrition;Proteína whey isolate;367.6,74.9,13.8,1.4,2.9;36;3
+Wellness Nutrition;Proteína whey;391,72,11,6.5,0;30;3
+Wfn;Caseína;386.7,86.7,2,1.7,0;30;3
+Whey Up;Proteína whey;350,76,7,3.7,0;30;3
+Wheyl;Proteína whey;373.3,76.7,6.7,4.7,0;30;3
+WhiteWolf;Proteína whey;406,70,14.8,7,0;33;3
+Wild Protein;Proteína whey;378,67.2,14,5.5,0;33;3
+Wild Society;Proteína whey;394,75.8,6.1,7.6,0;33;3
+Within You;Proteína whey;355,71,7.1,4.8,3.6;31;3
+Women's Best;Fit pro whey;367,80,5.3,3.3,0;30;3
+Wpink;Proteína whey;398,77.5,8.8,5.7,0;40;3
+X-Gear;Proteína whey isolate;380,85,0,2.5,0;40;3
+XXL Nutrition;Caseína;365.8,88,3,1,0;40;3
+Xnative;Proteína whey;382,77,9.3,3.7,0.3;30;3
+Xtreme Nutrition;Proteína whey;397,74.6,14.8,4.2,0;34;3
+Xxl;Proteína whey;400.3,79.2,4.6,6.3,0.5;30;3
+Xxl;Proteína whey isolate;365,89.4,3.9,0.3,1.5;30;3
+Yam Nutrition;Proteína whey;363.1,63,10.9,7.5,0;40;3
+Yamamoto;Caseína;342,73,5.1,2.5,3.1;30;3
+Yaoca;Proteína whey;367.8,73.5,6.6,5.3,0;32;3
+Yoga Bar;Proteína vegetal;402.6,66.6,14.5,9.7,5.5;38;3
+Zec+;Proteína clear whey;342,80.5,2.4,0.2,0;30;3
+Zombie Labs;Proteína whey;409,72.4,14.5,7.4,0;32;3
+Zumub;Proteína whey hidrolizada;361,84,3.5,1.4,0.5;30;3
+all stars nutrition;Proteína whey;386.7,76.7,8.2,5.7,0;30;3
+allfitnessfactory.de;Proteína whey;389,78,8.8,4.6,0.1;31;3
+amazin foods;Proteína whey;405,72.8,11.9,9.2,0;30;3
+leanfit SPORT;Proteína whey isolate;375,87.5,3.3,1.3,0;40;3
+natural athlete;Proteína whey;345,85,1.4,0.9,0;30;3
+natural elements;Proteína whey;372,75,4.7,4.7,2.5;30;3
+natural force;Proteína whey;412,75,11.2,5.6,0;28;3
+now;Proteína whey isolate;375,78.1,6.1,1.6,3.1;32;3
+puori;Proteína whey;369.6,70,13.3,4.8,0;30;3
+1 One Whey;Proteína whey;381.8,72.1,9.8,6.2,0;32;2
+1 Rule;Proteína whey;391,69.6,13.1,6.5,1.4;34;2
+1 Up;Proteína whey isolate;325.7,77.5,0,0.8,0;29;2
+100% pure;Proteína whey isolate;353.7,82.8,6,0.7,0;30;2
+1WIN;Proteína whey;419.4,75.9,11.4,7.8,0;30;2
+1st Phorm;Proteína whey;375.5,77.4,9.4,3,0;30;2
+226ers;Proteína whey;392.6,75.9,6.7,5.1,0;30;2
+226ers;Proteína whey isolate;369.5,85.2,3.5,1.3,1.5;30;2
+247 NUTRition;Proteína whey;387,75.5,5.5,6.9,0.2;30;2
+3XL Nutrition;Proteína whey isolate;390,92,1.1,1.6,0;30;2
+4+ Nutrition;Proteína whey isolate;373,86,3.1,1.6,0;30;2
+4GOLD;Proteína whey;355,85,2,0.8,0;30;2
+6D;Proteína whey;354.3,83.3,2.6,1,1.3;35;2
+AGN ROOTS;Proteína whey;379.2,86.2,3.4,0,0;29;2
+AGYM Nutrition;Proteína whey;357.8,66.7,21.2,0.9,0;33;2
+ALPHA LION;Proteína whey isolate;371.3,76.5,12.2,0,3.1;33;2
+AMZ Nutrition;Proteína whey isolate;361,83.8,5.1,0.9,0;33;2
+Acaz;Proteína whey;386.5,70.1,18.1,3.8,0.5;35;2
+Activ Max;Proteína whey;389.3,75,6.2,7,0.5;30;2
+Ad Astra;Proteína whey;391,80.8,6.5,4.6,0;30;2
+Adaptogen;Proteína whey isolate;391.7,82,5.7,4.9,0;30;2
+Addict;Caseína;371,84.9,3,2.2,0;30;2
+Addict;Proteína whey;359.1,74.3,4.6,4.9,0.1;32;2
+Addict Sport Nutrition;Proteína whey;383.2,75.6,10.6,5,0.8;30;2
+Albert Heijn;Proteína clear whey;352.5,86,1.4,0.5,0;25;2
+Aldi;Proteína whey;383.5,75.5,11.1,3.9,0;30;2
+Alfa Wellness Sport;Proteína whey;393,73.9,8.9,6.4,0;33;2
+All protein;Proteína whey;316,52,11.6,6,10;25;2
+All star;Proteína whey;400,74.7,10.5,5.3,0;30;2
+Alldeynn;Proteína whey;387.3,74.3,7.6,6.6,0;30;2
+Allin Life;Proteína whey;388.5,77.5,9.1,4.6,0.1;33;2
+Allmax;Proteína vegetal;383.5,66.7,13.3,7.5,0;30;2
+Allmax Isonatural;Proteína whey isolate;379.3,93.1,2.6,0,0;29;2
+Allmax nutrition;Proteína whey;409.6,70.1,18.2,6.4,1.1;39;2
+AlpenPower;Bio whey;396,72.7,9.6,5.6,0;30;2
+Alpha Prime;Proteína whey;380.5,70.4,7,8.4,1.4;36;2
+Alpha Sports Nutrition;Proteína whey;361.3,68.9,5.7,5.8,4.8;32;2
+Alpha Supps;Proteína whey isolate;338.5,74,8.9,1.5,0;34;2
+Amazing Grass;Proteína vegetal;371,57.3,21.4,7.8,0;30;2
+American Nutrition;Proteína whey;374,78,3.7,4.5,0;30;2
+Amino Nutrition;Proteína whey;407.6,78,7.1,7,0;30;2
+Aminopörssi;Proteína whey isolate;368,84,3.6,1.4,1.3;30;2
+Amix;Proteína clear whey;344,88,2,0.1,0;25;2
+Amix;Proteína whey hidrolizada;350,86,2.7,0.5,0;25;2
+Amix Advanced Nutrition;Proteína whey isolate;367.4,85.7,2.7,1.1,0;35;2
+Antler Farms;New zealand whey;383.5,88.3,1.7,1.7,0;30;2
+Applied Nutrition;Proteína de res;371.5,90.8,1.9,0.3,0;30;2
+Arki 360;Proteína whey;388.3,73.5,7.7,7,0;30;2
+Arla;Proteína whey;357,77.6,8.5,2,0;30;2
+Arla;Proteína whey isolate;371.5,86.9,2,2.1,0;30;2
+As It Is Nutrition;Proteína whey;382,75,14.5,2.8,0;36;2
+Ascent;Caseína;355.3,65.8,15.8,3.9,3.9;38;2
+Ascent;Proteína clear whey;385,76.9,13.4,0,0;26;2
+Asitis;Proteína vegetal;377.1,85.7,5.7,1.4,0;35;2
+Ask The Pharmacist;Proteína whey;377.5,80.3,8,0,0.8;31;2
+Athlene;Proteína vegetal;403.7,73.1,10,6.6,0;30;2
+Athlene;Proteína whey isolate;361,86,3.4,0,0;29;2
+Athletica;Proteína whey;386.6,67,15.8,6.1,2.5;38;2
+Athletica Nutrition;Proteína whey;404.5,66,19.3,6.9,2.4;25;2
+Athletics;Proteína vegetal;351.2,50,19,8.4,10.4;40;2
+Autumn’s;Proteína whey;360,80,4,3,0;25;2
+Avvatar;Proteína whey isolate;356.7,77,5.6,2.9,0;38;2
+Aware;Caseína;358,76.3,6.5,2.9,0.2;30;2
+Awhey;Proteína clear whey;347.3,84.2,1.7,0.1,0;30;2
+Axe & Sledge Supplements;Proteína whey;393.5,72.7,7.5,7.6,2.2;33;2
+BAAL CIENTIFICA;Proteína whey isolate;354.5,86,4,1.4,0;30;2
+BAAM!!;Proteína whey isolate;303.3,70,2.3,0,0;43;2
+BBfl;Proteína whey;333.3,63.6,18.2,3,9.1;33;2
+BEC;Proteína whey;407.2,72.8,14.3,6.7,1.6;36;2
+BGS Nutrition;Proteína whey isolate;405,88,6.9,2.8,0;25;2
+BHP Nutrition;Proteína whey;354.1,60.8,21.9,2.8,0;38;2
+BOA;Proteína whey isolate;388,86.4,1.8,2.6,1.8;28;2
+BPI Sports;Proteína whey;391.5,67.6,8.1,8.8,1.4;37;2
+BPI Sports;Proteína whey hidrolizada;419.8,80.7,6.5,6.5,0;30;2
+BSN;Proteína whey isolate;381.5,65.8,17.1,5.3,4;38;2
+Balsa Nutrition;Proteína whey;400,72.7,13.6,6.1,0;33;2
+Barbell Medicine;Proteína whey;349.5,79.6,5.8,0,0;26;2
+Bare Performance Nutrition;Proteína whey isolate;382.2,76.5,7.6,3.8,1.5;33;2
+Barebells;Caseína;348,76,6.5,1.5,0;35;2
+Base Pro Nutrition;Proteína whey isolate;343.8,84.4,0,0.3,0;32;2
+Basic Nutrition;Proteína whey;393,80,7.9,4.2,1.9;30;2
+Basix;Proteína clear whey;375.2,92.5,0.7,0,0;30;2
+Battery;Proteína whey isolate;356.5,85,2.6,1.6,0.9;28;2
+Be Keto;Proteína whey isolate;359.5,57.2,2.5,13.6,5;20;2
+BeRule;Proteína whey;379.9,59.6,14.6,9.5,0.9;33;2
+Bear Well;Proteína whey;403,76.7,9.3,6,0;30;2
+Bear Well;Proteína whey isolate;382.5,90,2.2,1,0.2;30;2
+Beast Life;Proteína whey isolate;377.7,74.2,10.1,4.5,0;33;2
+Believe Supplement;Proteína whey isolate;372.7,83.8,7.8,2.3,1.5;32;2
+Best Body Nutrition;Proteína whey;375,79.5,7.2,2.2,0;25;2
+Best Elite;Proteína whey;391.7,85,5.3,1.8,0;30;2
+Beyond Yourself;Proteína vegetal;341,65.6,6.6,5.9,3.3;30;2
+Beyond limits;Proteína whey;381.5,77,6,5.5,0;30;2
+Bi Pro;Proteína whey;388.9,64.8,19.6,3.9,0.6;40;2
+Big;Proteína whey isolate;365,84.5,4.1,1.6,2.3;30;2
+Big Ramy Labs;Proteína de res;350.2,83.3,6.7,0,0;30;2
+Big Whey;Proteína whey;379,71.7,11.7,5.7,0;34;2
+BigZone;Proteína clear whey;342,80.4,2.9,0.2,0.1;30;2
+BigZone;Proteína whey isolate;352.7,80.7,4.8,1.1,0.8;30;2
+Bio Trust;Proteína whey;380.6,80.3,5.9,1,0;25;2
+BioX;Caseína;371.4,72.9,7.1,5.7,1.4;35;2
+Biofair;Proteína vegetal;369.5,78.8,11.3,1.1,8.8;25;2
+Biofinest;Proteína clear whey;360,80,8,0,0;25;2
+Biotechnie;Proteína whey isolate;377,88,1.9,1.9,0;30;2
+Birdman;Proteína vegetal;385.1,75.9,8,5.7,6.1;32;2
+Black Wolf;Proteína whey isolate;365.5,85.2,5.7,0.7,0;30;2
+Black bull;Proteína whey;332,68.4,11.9,1.6,1.5;32;2
+Blackstone Labs;Proteína whey isolate;379,82.8,6.9,3.5,3.5;29;2
+Blast Nutrition;Proteína whey;368.3,71.4,5.9,6.8,1.8;34;2
+Bloom;Proteína whey;359.5,75.6,8.5,0.8,3.2;29;2
+Bloom;Proteína whey isolate;357.5,78.8,9,0,1.8;28;2
+Bmxx;Proteína whey isolate;399.5,90,3.9,2.6,1.2;30;2
+Boba Tea Protein;Proteína clear whey;343.9,81,5,0,0;25;2
+Body Action;Proteína whey;383.3,70,17,4,0;30;2
+Body Action;Proteína whey isolate;370,87.7,5.7,0,0.3;30;2
+Body Advance;Proteína whey;358.2,64.3,12.9,5.4,0;38;2
+Body Attack;100% casein;375.5,88.5,3.5,1,0;24;2
+Body Builder;Caseína;355.9,75,6.3,2.3,0;34;2
+Body Energy Club;Caseína;363.3,86.7,5,3.3,0;30;2
+Body goals;Proteína whey;404.7,67.8,17.4,8.5,0;31;2
+Body&Co;Proteína clear whey;369,74.7,16,0.7,0;30;2
+Body&amp fit;Proteína vegetal;406.5,75.5,8.8,6.6,3.2;30;2
+BodyLab PRO;Proteína whey;358,87,1.8,0.1,0.9;32;2
+Bodybuilding Depot;Caseína;369.5,88.6,1.3,1.2,0.1;30;2
+Bodybuilding Warehouse;Caseína;375,77.7,13.1,1.1,0;25;2
+Bodyfuel;Proteína whey isolate;370,86.3,3,2.4,0;30;2
+Bodymass nutrition;Proteína whey;394,66,17.7,6.5,0;33;2
+Bodyshake;Proteína whey;372.5,75.6,5.9,4.8,0;30;2
+Bodytech;Caseína;355.2,77.5,6.5,0,1.6;31;2
+Bodytech;Proteína clear whey;338.5,76.9,3.1,0,0;32;2
+Born Winner;Proteína whey;378.3,71.7,8.5,6.5,0;30;2
+Briahlabs;Proteína whey;331.5,76.5,3,1.5,0;33;2
+BuckedUp;Proteína whey;369.5,72.4,9.5,6.1,1.3;37;2
+Buff Chick Supplements;Proteína whey;364,87.3,0.9,0,0;28;2
+Built With Science;Proteína whey isolate;375,80.6,4.2,3.5,1.4;36;2
+Bulk Nutrients;Caseína;351.1,79.8,4.9,1.3,0;30;2
+Bulk Nutrients;Proteína vegetal;381.6,83.3,3.4,3.6,1.1;30;2
+Bulk Powders (updated 2024);Proteína whey;401.7,75,11,4.2,2.7;30;2
+Bulk pro;Proteína whey;380,81,4.5,4,0;30;2
+CINNAMON-CHURRO;Proteína whey;377.5,74.3,10,5.3,0;30;2
+Cabau;Proteína whey;404.2,78.3,5.6,7.2,1;30;2
+California Gold Nutrition;Proteína whey isolate;377.8,79.1,9.2,0.7,0;38;2
+California Gold Nutrition SPORT;Proteína whey isolate;371.7,69.3,19.2,1.3,1.2;39;2
+Canadian Protein;Proteína vegetal;391.9,79.7,5.2,6.2,3.6;30;2
+Carbon Fire;Proteína whey isolate;375.5,72.7,12.5,5.8,0;35;2
+Celeiro;Proteína whey;399,73.2,13.2,5.7,0.6;30;2
+Chained Nutrition;Caseína;355.8,76.9,6.9,1.9,0;52;2
+Challenger Nutrition;Proteína whey;389.7,72.1,16.2,4.4,2.2;34;2
+Choklers;Proteína whey;381,67.5,17.4,5.2,0;40;2
+City Fitness;Proteína whey;406.1,78.1,9.4,6.2,0;32;2
+Clean Simple Eats;Proteína clear whey;335.4,70.2,10.5,3.5,0;28;2
+Clean Simple Eats;Proteína whey isolate;361.2,72.2,9,2.7,1.9;28;2
+Clear Nutrition;Proteína clear whey;385.7,79.2,9,3.7,1.8;32;2
+Clever;Proteína clear whey;358,80,9.6,0,0;25;2
+Clever Muscle;Proteína whey isolate;363.2,81.3,7.3,1.6,2.6;30;2
+Cn;Proteína whey;393.6,79.9,4.7,7.4,0;35;2
+Complex;Proteína whey isolate;374,86.6,4.1,1.3,0;30;2
+Core Champs;Proteína whey;388.2,73.5,11.5,4.4,1.8;34;2
+Core Nutrition;Proteína whey;398.7,69.2,12.2,7,0.2;32;2
+Cybernetics;Proteína clear whey;396,74.5,12.5,4.9,1.2;32;2
+DY Nutrition;Proteína whey hidrolizada;374,86,2.5,2.5,1.4;25;2
+Daily Life;Proteína whey;373,75,11,3,1.3;30;2
+Davel;Proteína whey;352.1,82.9,2.9,1.8,0;32;2
+Decathlon;Proteína vegetal;396,70.5,4.2,9.2,0;30;2
+Deep Impact;Proteína whey isolate;356.5,64,17.8,3.8,0;39;2
+Designs for Sport;Proteína whey hidrolizada;363.5,62.4,13,5.8,1.3;38;2
+Diamond Nutritional Supplements;Proteína whey;388,72,10.6,7.7,0;30;2
+DotFit;Proteína whey;396.5,66.5,12.4,8,1.2;38;2
+Dragon Pharma;Proteína whey hidrolizada;365.3,76.1,6.1,3,1.5;33;2
+Drasanvi;Proteína whey isolate;376.5,90.3,4,1.3,1.5;30;2
+Dutch Giant Nutrition;Proteína clear whey;339,84.2,0.1,0.1,0;25;2
+Dutch Giant Nutrition;Proteína whey isolate;385,87.3,3.4,1.1,1.6;30;2
+Dux Nutrition;Proteína whey isolate;364.5,81.4,5.1,2.2,0;30;2
+Dymatize;Proteína vegetal;380.4,63.4,15.1,6.3,5;38;2
+Dynamic Nutrition;Proteína whey;376.5,65.3,17.4,4.3,0;32;2
+EFX Sports;Proteína whey isolate;368,84.2,5.3,0.9,0;28;2
+EHPlabs;Proteína whey isolate;358.2,81,7.7,0,0;32;2
+ENERGY FEELINGS;Proteína vegetal;357,80.4,8.3,4.2,7.4;30;2
+EVL;Proteína clear whey;313.9,78.4,0,0,0;26;2
+EVL;Proteína whey isolate;335.7,79.9,4.8,0,1.6;31;2
+Eafit;Caseína;346,76.6,4.3,2,2;30;2
+Earth Fed Muscle;Proteína whey isolate;366.9,68.5,20.5,0,1.4;32;2
+Efectiv Nutrition;Proteína whey;380,70,13,5.3,0;30;2
+Effectiv;Proteína whey;383,70,14.3,5.2,5.3;30;2
+Effectiv Nutrition;Proteína whey;376.7,70,14.3,5,0;30;2
+Effective;Proteína whey;381.7,70,13,5.3,0;30;2
+Eiyolab;Proteína clear whey;347,85.6,0.8,0.1,0.1;25;2
+Elemento Puro;Proteína whey;391,68.9,14.3,7.4,0;26;2
+Elevation;Proteína clear whey;357.1,78.6,5.4,0,0;28;2
+Elite Gold Pure;Proteína whey;366.8,86.7,4,0.4,0.7;30;2
+Elitemax;Proteína whey;390.5,83.3,7.7,1.4,0.4;28;2
+Emana;Proteína whey;378.3,70,11.3,5.8,2;30;2
+Eminent Nutrition;Proteína whey isolate;366.5,81.3,6.2,0.8,1.7;31;2
+Empose;Proteína whey;383,80,7.2,4.3,0;30;2
+Energybody systems;Proteína whey;358.3,80,1.3,2.7,0;30;2
+Enervit;Proteína whey isolate;339.2,82.6,1.5,1,0;30;2
+Enhanced;Proteína clear whey;341.1,81.9,0,0,0;29;2
+Enso;Proteína whey isolate;371,80,11.4,0,5.7;35;2
+Ephlabs;Proteína whey;377.5,72.6,8.7,3.6,0;34;2
+Equip;Proteína de res;405.9,81.2,11.9,0.8,0;26;2
+Erdschwalbe;Proteína vegetal;390,84.5,1,5.2,9.4;30;2
+Eric Favre;Proteína vegetal;353.5,69.2,4,4.6,2.8;30;2
+Essencial;Proteína whey;349.3,80.7,3.2,1.5,2.7;26;2
+Essentials;Proteína whey;364.3,70,16.3,2,0;30;2
+Everbuild Nutrition;Caseína;355.7,72.1,9,1.5,7.5;33;2
+Evlution Nutrition;Proteína whey;382.6,61.7,20.9,7.4,2.5;40;2
+Evo Sports Fuel;Proteína clear whey;348,80.5,3.2,0.5,0.2;40;2
+Evolene;Proteína whey;401.5,76,17.9,3,0;33;2
+Evolite;Proteína whey;399,79.3,9.7,7,0;30;2
+FA;Proteína whey;375,71.7,7,6.7,0;30;2
+FITWHEY;Proteína whey;341.5,67.7,6.5,5.9,1.4;38;2
+FIXIT;Proteína whey;385,78.5,8.5,4.8,0;30;2
+FORMUFIT by H-E-B;Proteína whey;400.1,73.9,9.2,6.2,0;32;2
+Factor 5;Proteína whey;411.5,71.7,12.8,8.3,0;30;2
+Factor Form;Proteína whey;359,74.8,6,3,1.4;34;2
+Far East Alchemy;Caseína;378.5,62.1,13.8,7.7,0;40;2
+FarmaFusion;Proteína whey;386.5,86,3,3.6,0;50;2
+Farmacias Ahumada;Proteína whey;397.6,71.7,14.2,5.2,4.8;34;2
+Fast;Proteína whey;383,80.5,4.5,4.5,0;40;2
+Fellas;Proteína whey;400,68,17,6.3,0;35;2
+Femfuels;Proteína whey;357.6,82.5,0.8,1.4,0;30;2
+Feral;Proteína whey;371.9,63,17.7,4.1,0;37;2
+Feral Supplements;Proteína whey;337.7,64.9,12.2,3.4,5.2;37;2
+Fire And Spear;Proteína whey;324.2,75.1,6,0,0;33;2
+Fit & healthy;Proteína whey;383.3,76.7,7.2,6,1.3;22;2
+FitCookie;Proteína whey;353.8,74.3,1.8,5.5,0;30;2
+FitRx;Proteína whey isolate;355.6,82,6.2,1.5,0;32;2
+Fitadium;Proteína whey;383.2,75.3,8,6.8,0;30;2
+Fitness Bull;Proteína whey isolate;360.8,82,3.3,1.6,0;30;2
+Fitwin;Proteína whey;376,76,6.3,5.3,0;30;2
+Fluid;Proteína whey isolate;366.7,86.4,6.4,0,0;23;2
+Foodspring;Caseína;349,76.5,4.7,1.5,0;30;2
+Foodspring;Proteína whey isolate;369.5,80,8.8,1.2,0;30;2
+Forall;Proteína whey isolate;357.1,89.3,0,0,0;28;2
+Fresh Life;Proteína whey;388.3,70.3,13.1,5.7,0.5;30;2
+Frontrunner;Proteína whey;395,75,7.8,7.1,0.8;30;2
+FullGas;Proteína whey;368.5,70.5,8.3,6.5,0;30;2
+FutureBody;Proteína whey isolate;366,90,0.8,0.3,0;30;2
+GEN German Elite Nutrition;Proteína clear whey;345.5,82.8,1.3,0.3,0;30;2
+GNC;Proteína vegetal;379.1,77.7,7.9,3.7,4.7;30;2
+Galvanize Nutrition;Proteína whey;375.5,73,5.2,6.8,0;32;2
+Gatorade;Proteína whey;383.9,67,16.5,5.8,3.1;30;2
+Genetix;Lean whey premium;400,79.2,10.4,3.8,0;40;2
+Genetix;Proteína whey isolate;408.8,85.9,9,2.1,0;40;2
+Gf nutrition;Proteína whey;363,80.8,2.9,2.8,0;25;2
+Giants;Proteína whey;376.7,80,13.3,3,0;30;2
+Gigas Nutrition;Proteína clear whey;342.5,81.7,1.9,0.2,0;30;2
+Go Active;Proteína whey isolate;346.8,85,0.5,0.5,0;30;2
+Go Fitness;Proteína whey isolate;352.5,82.5,3.5,1.4,0;25;2
+Go Good;New zealand whey protein;392.5,82.2,4.2,4.4,0;30;2
+Go Power;Proteína whey isolate;336,70,6.1,3.3,0;30;2
+Go Primal;Proteína whey;384,80.4,4.5,3,0.9;30;2
+Gold’s Gym;Proteína whey;375.5,78.7,11.8,1.5,0;30;2
+Gold’s Gym Japan;Proteína whey;374,82.9,8.5,0.9,0;30;2
+Goliath Labs;Proteína whey;361.2,74.6,9,3,3;34;2
+Gorilla;Proteína whey;381.7,63.2,21,4.6,0;40;2
+GreenWise;Proteína whey;398,72.6,11.9,4.8,2.3;21;2
+Greenic;Proteína whey;363.3,73.3,4.3,5.4,2.1;30;2
+Greenwhey;Proteína clear whey;355.3,83.2,3.2,1.3,0;30;2
+Gsn;Proteína whey;383.8,75,6.5,5.6,0;30;2
+Gym King;Proteína whey;392.2,75.8,6.5,6.8,0;30;2
+Gym Nutrition;Proteína whey;373.3,76.3,5.6,2.8,1.9;30;2
+GymBeam;Proteína clear whey;343.9,85.5,0.5,0.5,0;25;2
+GymBeam;Pure isowhey;345,82.5,1.2,1.1,0;25;2
+GymOn;Proteína whey;386.8,71.4,10.3,5.9,0;32;2
+HI TEC Nutrition;Proteína whey;359.5,82,3.3,1.7,0;30;2
+HIQ;Proteína whey isolate;345.8,81,2.2,2.3,0;30;2
+HMT;Proteína whey;407,78.3,10,6.7,0;30;2
+HON Supplements;Proteína whey;404.5,78.5,8.3,6.3,0;25;2
+HP Vitality;Proteína whey isolate;347.5,80.5,3,0.7,0.7;32;2
+HX Nutrition;Proteína whey;383,77.3,10.1,4.4,1.3;30;2
+HX Nutrition;Proteína whey isolate;381.3,88.3,0.9,1.8,0;30;2
+Hannaford;Proteína whey;353.5,60.6,17.2,5.1,0;50;2
+Happy Day;Proteína whey;388.2,77.6,10.4,6,1.5;34;2
+Harder;Caseína;365,81.7,5.6,1.5,0.8;30;2
+Hardline;Proteína whey;401.5,79.5,4.6,7,0;30;2
+Hart-Sport;Proteína whey;374.8,78.3,5.8,3.7,1.5;30;2
+Health&Body;Proteína whey isolate;378.2,90,4,1.4,0;30;2
+Healthspan Elite;Proteína whey;347.8,62,14.3,4,0.8;39;2
+Healthy Choice;Proteína whey;401.5,78.5,7,6.5,1.1;30;2
+HealthyFit;Proteína vegetal;374,81.5,2,5,7.2;34;2
+Heart & Soil;Proteína whey;369.4,69.1,18.4,2.8,1.2;36;2
+Hej;Proteína clear whey;352,81,6.2,0.4,0;30;2
+Hexacore;Proteína whey;379,82.2,7.4,2,0;26;2
+High 5;Proteína whey;358.5,60,17.7,5.1,0;35;2
+HolixLab;Proteína whey isolate;401,90.8,2.9,2.4,2.7;30;2
+Holland & Barret;Proteína whey;368.7,71,6.8,5.8,0.4;30;2
+Hosstile;Proteína whey;343.7,77.7,5.9,1.5,1.5;33;2
+House Of Gains;Proteína whey;375.5,72.5,9.2,4.5,0;33;2
+Hubba Hubba;Proteína clear whey;314,74.5,3.4,0.1,0;27;2
+Huge;Proteína whey;387.4,73.9,7.2,6.8,2.5;33;2
+Human Protect;Proteína whey;390,77,4.2,6.7,0;30;2
+INC;Proteína whey;408.6,72.4,8.4,8.6,1.8;36;2
+ISO TRIPLE ZERO;Proteína whey isolate;347.5,87,0,0,0;30;2
+ISOFLEX;Proteína whey isolate;387.5,87.2,6.5,0,1.7;31;2
+ISOXP;Proteína whey;370.8,80.7,4.9,2,0.2;31;2
+ISOXP;Proteína whey isolate;393.1,66.8,12.7,7.1,8.9;38;2
+Iconfit;Proteína vegetal;374.5,87.5,0.5,4,0.5;25;2
+Illegal Nutrition;Proteína whey;391,66.6,24.1,4.2,0;38;2
+Infisport;Proteína whey isolate;395,77,5,7.1,0;30;2
+Inject Nutrition;Proteína whey isolate;393,87.5,3.4,3,0;30;2
+Innpower;Proteína whey isolate;392,93.7,2.2,0.9,0;25;2
+Inside Nutrition;Proteína clear whey;360,76.7,2.8,3,0.3;30;2
+Inspire;Proteína clear whey;333.5,74.2,3.7,0,0;27;2
+Integralmedica;Proteína whey isolate;365,86.7,5,0,0;30;2
+Intek;Proteína whey isolate;321,66.3,4.7,4.7,2.3;43;2
+Iridium Labs;Proteína whey;396.7,60,27.8,4.9,0;45;2
+Iron Max;Proteína whey;369,70.5,8,5.7,0;30;2
+Iron plant;Proteína vegetal;340.7,79.7,4.9,0.2,0;30;2
+IronMaxx;Caseína;353.5,72.5,10.8,1.8,0;30;2
+Isolean;Proteína whey isolate;356,80.9,6.5,0,0;31;2
+Isostar;Proteína whey;387,72.7,7.1,6.5,0;30;2
+It’s just;Proteína whey;390.6,81.2,6,4.3,0;32;2
+JNX Sports;Proteína whey;365.5,76.2,6.1,3.8,1.5;33;2
+Jarrow Formulas;Proteína whey;367.5,73.5,6.1,8.2,2;24;2
+John’s Killer Protein;Proteína whey isolate;360,92,0,0,0;25;2
+KFD;Proteína clear whey;366,88,1.8,1.2,0;30;2
+KIFFER LABORATORIES;Proteína whey;404.5,73.5,5.9,8.8,0;34;2
+KONO;Proteína whey isolate;376,85.9,3.2,0.8,1.6;29;2
+KRC Nutrition;Proteína whey isolate;357,83.8,2,1.6,0.2;30;2
+Kaha;Proteína whey isolate;371.4,88.6,0,0,0;35;2
+Kaizen Naturals;Proteína whey;406.6,75.1,9.3,7.1,3.1;32;2
+Keep Going;Caseína;343.8,75,4.7,3.1,0;32;2
+Keep Going;Proteína whey isolate;377.2,83.6,6.6,2.4,1.7;30;2
+Kiffer;Proteína whey isolate;338.5,76.9,4.6,1.5,1.5;32;2
+Kiwi Nutrition;Proteína whey isolate;383,92.5,0.7,1,0;30;2
+Kobho;Proteína whey isolate;381.4,78.9,5.9,2.9,0;30;2
+Kruidvat;Pure whey;386.5,75.5,6.1,6.3,1.1;15;2
+Kulturistika;Proteína whey;388,72.7,6.8,7.8,0.3;30;2
+L-Men;Proteína whey;403.4,60.9,22.5,8.7,0;35;2
+LINEA;Proteína whey;338.3,73.3,10.8,0,0;30;2
+LSP;Proteína whey;375.6,72.9,9.5,5.5,0;30;2
+Labrada;Proteína whey;375.2,74.7,11.1,3.5,0;36;2
+Lackmann;Proteína whey;390.6,63.9,16.2,6.7,1.2;32;2
+Ladder;Proteína whey;352.2,67.7,14.3,2.6,6.6;38;2
+Lake Avenue Nutrition;Proteína whey;377.5,67.2,15.4,5.6,5.6;36;2
+Lazar Angelov;Proteína whey;377,72.5,7.8,5.3,3.9;41;2
+Lazar Angelov;Proteína whey isolate;375.5,87,1.2,2.7,0;25;2
+Lazar Nutrition;Proteína whey;380,76.7,13,2.1,1.3;30;2
+Leap Nutrition;Proteína whey;371.1,73.3,9.2,4.6,0;30;2
+Lee Sport;Cfm whey;397.5,74.5,6,6.6,0;30;2
+Legit;Proteína whey;393.3,78.1,10,3,0;30;2
+Lidl;Proteína clear whey;341.7,80,3.2,1.7,1;30;2
+Life Time Fitness;Proteína whey;385.9,61.1,16.1,11.4,2.6;42;2
+Life allin;Proteína whey;385.5,78,10.7,3.5,0;33;2
+Lifeplus;Proteína whey;356,76.9,6,2.4,0.3;26;2
+Lunar Lifts;Proteína whey;359.6,72.8,12.6,2.8,1.4;36;2
+Lunar Lifts;Proteína whey isolate;358,72.8,12.5,2.8,0;36;2
+Lunar Lifts Nutrition;Proteína whey isolate;352,71.2,12.3,2.7,1.4;36;2
+Lushprotein;Proteína whey;376,76,6.4,5.2,0;25;2
+M-Nutrition;Proteína clear whey;337,73.7,9.8,0.1,0.2;30;2
+M-Nutrition;Proteína whey;364,81.2,3.8,2,0;30;2
+MB;Proteína whey;390.9,75.7,12.5,4.1,0;36;2
+METAPURE;Proteína whey isolate;349,84,2.7,1,0;30;2
+MNT Labs;Proteína whey;384,75.7,8.5,4.7,0;30;2
+MP;Proteína whey;368.5,78.5,6.2,3.5,0.7;28;2
+MST;Proteína clear whey;348,84.5,1.8,0.2,0;25;2
+MST;Proteína whey hidrolizada;375,80,8.9,1.3,7.8;36;2
+MVP Biotech;Proteína whey;400,75,11.2,6.6,3.1;32;2
+Magnum;Proteína whey isolate;389.2,83.4,5.6,2.1,0;36;2
+Manitoba Harvest;Proteína vegetal;388.9,50,25,9.7,22.2;36;2
+Marchon;Proteína whey;390,79.2,6.8,4.7,1.7;30;2
+Marchon Supplements;Caseína;325.7,65.7,13,1,0;35;2
+Mars Protein;Proteína whey hidrolizada;403.5,74.2,13.2,6,0;35;2
+Masmusculo;Proteína whey isolate;377.7,87.2,5.2,0.9,0;30;2
+Master Isolate;Proteína whey isolate;356.7,86.7,1.6,1.4,0;30;2
+Matas;Proteína whey;397,73.5,3.1,9.2,0;30;2
+Max Balance;Proteína clear whey;343.5,81.7,3,0,0;30;2
+Max Titanium;Proteína whey isolate;393.3,86.7,7.8,1.8,0;30;2
+Maxi;Proteína whey;364.5,81,3.9,2.6,0;30;2
+Maxler;Proteína whey isolate;371,89.5,3.5,1.1,0.6;30;2
+Me:First;Proteína whey hidrolizada;354.5,86.8,0.7,0.6,0.3;30;2
+Medi Evil Nutrition;Proteína whey;423.3,71.7,15.3,7.8,0.1;30;2
+Meganutrition;Proteína whey;420,72.5,16.3,9,0;40;2
+Met-Rx;Proteína whey;382.8,61.8,22.2,5.5,0;30;2
+Miami Vibes;Proteína whey;372.4,78.1,9,5.1,0;32;2
+Miami Vibes;Proteína whey hidrolizada;380.9,89.7,1.4,2.1,0;34;2
+Miami Vibes;Proteína whey isolate;382.5,86.3,3.2,2.6,0;30;2
+Mlekovita;Proteína whey;396.7,76.7,9,6,0;30;2
+Momentous;Proteína whey;356,71.2,12.4,2.7,5.4;28;2
+Momo;Proteína whey;387,80.6,6.5,3.2,0;31;2
+Msupp;Proteína whey;396.6,73,12.2,6,0;30;2
+Mts;Proteína whey;382,67.6,13.4,5.4,1.3;37;2
+Mullins Whey;Proteína whey;363.6,75.8,12.1,0,0;33;2
+Musashi;Proteína vegetal;396.9,70,11.9,6.1,5.3;32;2
+Musashi;Proteína whey isolate;365,81.3,4.7,1.5,1.8;30;2
+Muscle Clinic;Proteína whey isolate;395.9,93.5,2.2,1.5,0;30;2
+Muscle Core Nutrition;Proteína whey isolate;354,80.3,3.2,1.6,9.1;31;2
+Muscle Feast;Proteína whey hidrolizada;393.8,77.7,8.7,6.2,0;29;2
+Muscle First;Proteína whey;400,62.5,25,6.2,7.5;40;2
+Muscle First;Proteína whey isolate;383,77.1,14.3,0,0;35;2
+Muscle Kingdom;Proteína whey;372,81.2,5.6,3.4,4.1;32;2
+Muscle Milk;Proteína whey;377.5,75.4,8.7,5.1,1.4;33;2
+MuscleMeds;Proteína whey hidrolizada;354,68.3,14.8,0,4.5;34;2
+Musclesport;Proteína clear whey;310.3,69,10.3,0,10.3;29;2
+Muscletech;Caseína;346,77.5,6.5,0.8,0;30;2
+Muscletech;Nitro tech protein;348.9,73.2,8.2,3.1,0;42;2
+Muscletech;Proteína clear whey;333.2,81.5,3.7,0,0;27;2
+My Muscle;Proteína whey isolate;385.3,85.7,5.1,2.2,0;30;2
+My Muscle Chef;Proteína whey;394,71.4,9.9,7,0.9;35;2
+My Wellness;Caseína;385,75,9.3,5.5,0;30;2
+MyProtein;Grass fed impact protein;351.9,79.1,5.1,2.4,3.1;28;2
+MyProtein;Impact whey protein matcha;390,73.5,8.5,6.5,0;25;2
+MySupps;Caseína;369,89.5,0.2,1.2,0;30;2
+MyVegan;Proteína whey isolate;341.8,76.7,6.5,1.2,5.8;30;2
+Myprotein pro;Proteína whey;371.4,78.6,5.4,3.3,0.5;32;2
+Mëtta;Proteína whey;360,70.3,10.4,3,1.6;35;2
+NAR Labs;Proteína whey;396.8,78,7.6,6.1,0.6;38;2
+NLS;Proteína whey;391.5,78.3,13.9,2.7,0;30;2
+NPL;Caseína;378.7,73.2,14.7,1.7,3.9;30;2
+NXT;Proteína whey isolate;369.8,87,3.4,0.9,0.5;30;2
+NXT Nutrition;Proteína whey isolate;373.3,84,3.9,1.9,1.4;30;2
+Naked;Proteína whey isolate;381.5,79,8,1.9,2.6;38;2
+Naked Nutrition;Caseína;380.8,78.9,7.9,2.6,1.3;34;2
+Naked Nutrition;Proteína vegetal;380,85.5,6.3,0.8,0;30;2
+Naked Shake;Proteína vegetal;393.5,58.9,19.2,9.5,2.9;34;2
+Nakpro;Caseína;365,76.8,12.2,1.1,0;34;2
+Nakpro;Proteína whey hidrolizada;381.4,75.4,6.6,5.9,0;35;2
+NamedSport;Proteína whey isolate;371,83,4.3,1.8,0;25;2
+Nativ Protein;Proteína whey;383.5,74.5,8.7,5.2,0.9;30;2
+Natreve;Proteína whey;364,72.7,19.5,1.3,11.7;38;2
+Natural Nutrients;Proteína whey;360,75.5,5.7,3.5,0.8;30;2
+Natural mojo;Proteína whey;392.5,76.7,7.6,6,0;30;2
+Natural plus;Proteína whey;400,85.6,11.5,1.4,0;35;2
+Natural plus;Proteína whey hidrolizada;386.3,94,1.5,0.5,0;35;2
+Naturalpower;Proteína whey;368,73.2,8.8,4.1,0;30;2
+Nature TECH;Proteína whey;381,71.3,14.8,4.1,1.2;34;2
+Nature Zen;Proteína vegetal;351,59,11,5.4,12.5;30;2
+Nature's Wonder;Proteína whey isolate;385,77,13.3,2,6.2;35;2
+Naturecan;Proteína clear whey;357.5,82.8,5.3,1.6,2.2;28;2
+Naughty Boy;Proteína clear whey;353.3,86.7,1.2,0.1,0;30;2
+Nectar;Proteína whey;339.1,82.1,1.8,0,0;28;2
+Neosupps;Proteína whey isolate;364,82.5,6.1,0,0;30;2
+New Millen;Proteína whey;412.1,67.5,21.2,6.2,0;35;2
+Nitro Tech;Proteína whey;359,69,8.3,5.9,1.2;44;2
+NorCal Organic;Proteína whey;405.4,79.5,9.4,6.6,1.8;26;2
+North Coast Naturals;Proteína vegetal;373.8,65.5,15.7,7.4,14.5;26;2
+North Nutrition;Proteína whey isolate;368,86.3,1.7,2.4,0;30;2
+Nothing Naughty;Proteína whey isolate;369.5,79.1,8.5,1.1,0;25;2
+Notorious Select;Proteína whey isolate;367.9,75,10.1,3,0;40;2
+Novogen;Proteína whey;348.7,75.7,7.6,2.3,0;33;2
+Novogen;Proteína whey isolate;333.2,77.3,3,1.5,0;33;2
+Novoma;Proteína whey isolate;370,81.7,4.8,2,1;30;2
+Now Sport;Proteína vegetal;369.3,78,0,4.1,0;28;2
+Now Sports;Proteína whey isolate;383.9,83.7,3.1,1.7,1.6;30;2
+Nu3;Proteína clear whey;338.3,75,10.3,0.6,0.2;25;2
+Nu3;Proteína whey isolate;363.5,82.6,4.2,1.1,0;30;2
+Nutra Organics;Proteína whey;406.7,76.7,10.7,6.2,0.7;30;2
+Nutra Pharm;Proteína whey;397.5,71.8,11.7,5.5,0;34;2
+Nutrabay;Proteína whey isolate;357.1,80.6,5.7,1.3,0;32;2
+Nutrabio;Proteína clear whey;317.7,79.4,4,0,0;25;2
+Nutramerican;Proteína whey isolate;357.7,76.9,4.6,2.7,0.4;26;2
+Nutrata;Proteína whey isolate;383.3,83.3,8.3,2,0;30;2
+Nutrend;Caseína;349,76.1,6.3,1.8,2.3;30;2
+Nutrend;Proteína whey hidrolizada;361,80,3,1.5,1.5;30;2
+Nutrex Research;Proteína whey isolate;363.6,75.8,9.1,5.3,3;33;2
+Nutri&Co;Proteína whey;356.8,73.7,12.8,1.8,0;30;2
+Nutriathletic;Proteína whey isolate;362,85.2,1.8,1,0;46;2
+Nutricost;Proteína clear whey;346.2,76.9,3.8,1,0;26;2
+Nutrify;Proteína whey;386.7,75,12.7,3.3,1.5;30;2
+Nutrija;Proteína vegetal;401.5,86.2,2,5.4,0;30;2
+Nutripure;Proteína vegetal;417.8,80,11.2,6.8,0;30;2
+Nutristat;Proteína whey isolate;378,83.4,6,3.7,1.4;32;2
+Nutritech;Proteína clear whey;359.7,83.2,1.2,0.2,0.8;25;2
+Nutrition On The Go;Proteína whey;314,71.4,2.9,2.1,0;35;2
+NutritionX;Proteína clear whey;319.6,79.4,1.6,0.4,0;25;2
+Nutriversum;Proteína whey isolate;379.5,87,2.8,2.1,0;40;2
+Nyttoteket;Proteína whey;378.5,80,3.8,5,0;30;2
+OWYN;Proteína vegetal;361.4,60.2,12,7.5,7;50;2
+Oath Nutrition;Proteína whey;378.4,67.6,10.8,5.4,2.7;37;2
+Olimp;Pure whey;351.7,85.9,1.2,1,0;35;2
+One Science Nutrition;Proteína whey isolate;360.3,86.5,1.6,1,0;31;2
+Open Nature;Proteína vegetal;411.8,61.8,20.6,8.8,1.5;34;2
+Opportuniteas;Proteína whey isolate;400,73.3,23.3,0,0;30;2
+Optimum Nutrition;Proteína clear whey;331.3,76.7,2.5,0.3,0;26;2
+Ora;Proteína vegetal;424,71.4,12,10.6,6.1;33;2
+Organika;Proteína whey isolate;326.3,74.7,12.3,0.3,8.6;28;2
+Osoaa;Proteína whey;370,50.5,33.5,3.7,0;48;2
+OstroVit;Proteína clear whey;335,85,0.5,0,0;20;2
+OstroVit;Proteína vegetal;398,87.5,1.7,4,4.7;30;2
+Outwork Nutrition;Proteína whey isolate;374,81.3,8.1,0,0;31;2
+Overshield;Capri clear protein;343.8,81.3,1.7,0.3,0.8;30;2
+PNS;Proteína whey;396,80,5.4,5.4,0;25;2
+PURE PLANT PROTEIN;Proteína vegetal;370,82.7,2.7,4.7,0;30;2
+PURESWE;Proteína whey;391,72.9,7.7,6.9,0.3;33;2
+PVL;Proteína clear whey;307.7,76.9,0,0,0;26;2
+Parrillo Performance;Proteína whey;375,85,8.8,0,0;40;2
+Peach Perfect;Proteína whey;367,75.8,3.8,6.6,0.9;30;2
+Per4m;Proteína de huevo;380,76.7,5.8,4.7,1.5;30;2
+Per4m;Proteína vegetal;415.3,70,10.5,9.1,7.4;30;2
+Perform;Proteína clear whey;348,83.2,2.8,0.4,0;25;2
+Performance Inspired;Proteína whey isolate;369.8,68.8,16.7,4.9,7.7;33;2
+Performance Nutrition;Proteína whey;378.3,77.4,9.5,3.9,0;29;2
+Personal protein;Proteína clear whey;350,87.2,0.1,0.1,0;25;2
+PhD Nutrition;Proteína whey;400,75.8,7.6,7.3,0;33;2
+Phat Muscle;Proteína whey;359,86.2,1.7,0,1.7;29;2
+Phat Muscle Project;Proteína whey isolate;358.6,86.2,3.4,0,3.4;29;2
+Physiquenutrition;Proteína whey;408.3,80,11,4.4,0.2;32;2
+Pillar Performance;Proteína whey isolate;358.2,80,5.3,3,1.5;33;2
+Plantforce;Proteína vegetal;367.7,80,0.6,4.8,2.1;26;2
+Plix;Proteína vegetal;372.7,72.8,17,1.9,9.5;34;2
+Plnt;Proteína vegetal;395,62,14.7,9.2,8.4;40;2
+Podium;Proteína whey isolate;352.8,80.1,3.2,0,0;31;2
+Power Pro;Proteína whey;308,72,4.5,0,9;40;2
+Powerfood;Proteína whey isolate;377.3,79.5,5.4,3.1,2.3;30;2
+Powerful People;Proteína whey;396,76.8,5.7,7,0.5;30;2
+Powergym;Proteína whey;386,79,5,5.1,1.4;30;2
+Powertech;Proteína whey;398,75.3,10,6.3,0;33;2
+Precision Engineering;Proteína whey;378.5,73.5,6.6,6,1.6;28;2
+Precision Whey;Proteína whey;374.9,73.4,7.5,5,3.9;32;2
+Premium Nutrition;Proteína whey isolate;360,85.9,2,1,0;32;2
+President's Choice;Proteína vegetal;359,73.7,6.4,4.7,0;30;2
+Primacore;Proteína whey;409.5,77,9.3,5.3,0.7;30;2
+Primal;Proteína whey;379.3,70,7.5,6.2,5;30;2
+Primal;Proteína whey isolate;379,72.5,10.2,4.2,2.7;29;2
+Prime Protein;Proteína de res;398.9,79.5,14,0.8,0;26;2
+PrimeSelf;Proteína whey;373.1,68.6,5.2,7.4,9.3;29;2
+Primeval Labs;Proteína whey isolate;366.5,76.9,7.7,2.4,0;31;2
+Pro Nutrition;Proteína clear whey;360.4,74.4,14.7,0.5,0;28;2
+Pro Performance;Proteína whey;380.5,70.3,11.7,6.6,0;34;2
+Pro Series;Caseína;348.2,78.3,4.5,2.2,0;30;2
+Pro Whey;Proteína whey;375.5,78.7,9.1,2.1,0.3;30;2
+ProSupps;Proteína whey isolate;355,80.6,4.8,0,0;31;2
+Professional Whey;Proteína whey;395.3,79.5,10.8,5.8,0;30;2
+Profit;Proteína whey;389.7,68.6,14.8,5.7,0;36;2
+Prolabs;Proteína whey isolate;349.5,80.5,3.4,1.8,0.5;30;2
+Promix;Grass fed protein;425,88.8,2.7,3.5,0;31;2
+Pronativ;Proteína whey;388,81.9,7.9,0,0;24;2
+Protein Ocn;Proteína whey isolate;364,85.4,3,1,0;25;2
+Protein Source;Proteína whey isolate;375,78.1,3.1,3.1,0;32;2
+Protein Supplies Australia;Caseína;361,79.5,7.3,1.8,0;30;2
+Protein Supplies Australia;Proteína vegetal;409.5,81.3,1.7,9.3,1.8;30;2
+Protein Works;Diet whey;362,86,6.2,0.6,1.2;25;2
+Protein.ke;Proteína whey;349.6,74.1,8.3,2.7,0.5;30;2
+Protein.se;Proteína clear whey;365.5,88.5,2.8,0,0.1;25;2
+Proteinocean;Proteína clear whey;348,88.1,0.5,0.1,0;25;2
+Protelicious;Proteína whey;409.5,70.5,12.8,7.2,3.4;25;2
+Protella;Proteína whey;374.5,73.8,9.9,5.3,0;30;2
+Protero;Proteína whey;393.8,83,2,5.4,0;20;2
+Proteus Nutrition;Proteína whey;377,71.8,8.5,6,0;30;2
+Proteus Nutrition;Proteína whey isolate;354.8,81,4.2,2,0;30;2
+Protocol;Proteína whey isolate;337.5,61.6,6.2,8.2,2;49;2
+Prozis;Pure native whey;370.5,82.5,7.3,1.3,0;30;2
+Publix;Proteína whey;378.4,60.9,22.9,4.1,2.3;22;2
+Puls Nutrition;Proteína whey isolate;364.5,84.3,2.1,1.2,1.2;30;2
+Pulsin;Proteína whey;386.5,78.8,4.7,5.8,0;30;2
+Pura Vida;Proteína whey isolate;318.3,73.3,11.5,1,3.8;30;2
+Pure;Proteína whey;396,81,6.5,6,0;28;2
+Pure Nutrition USA;Proteína whey;393.3,76.2,7.8,5.8,0.7;30;2
+Pure Power;Proteína whey;355.5,57.5,24,5,8.2;30;2
+Pure Product;Caseína;377.3,90,0.4,0.7,0;30;2
+Pure Protein;Proteína whey;406.3,64.6,19.5,6.8,1.2;42;2
+Pure Vita Labs;Proteína whey isolate;375.7,83.5,5.5,2.7,0;33;2
+Pureness;Proteína whey;352,72,4.1,5.1,1.6;26;2
+Purition;Proteína whey;407.5,83,4,7,0;25;2
+Purition;Proteína whey isolate;368,93,2.5,0.2,0;22;2
+Purity;Proteína whey;382.5,77,9,4.7,0;30;2
+Puro;Proteína whey;383.3,73.3,15,3.3,0;30;2
+Puro;Proteína whey isolate;367,90,1.7,0,0;30;2
+Pálikos;Proteína whey;366.7,78.8,4.5,3,0;33;2
+QLF;Proteína vegetal;397.5,79,4.2,6.4,3.5;30;2
+QNT LIIFE;Proteína whey;371,70.5,9.8,5.5,3.1;20;2
+Quamtrax;Caseína;364,77.1,7.8,2.9,0.5;35;2
+R1;Proteína whey;396.5,75.3,10.4,5.2,1.4;33;2
+RAW ESSENTIALS;Proteína whey isolate;334.7,69.7,8.4,2.1,2.8;36;2
+RC;Proteína whey;390.7,66.7,20.8,5,1.4;36;2
+Radix Nutrition;Proteína whey;373,79.3,9.5,2.4,0.5;32;2
+Raptor nutrition;Proteína whey isolate;364.5,82,9.2,1.4,0.2;30;2
+Raw Nutrition;Proteína clear whey;342.1,72.1,10.8,0,0;28;2
+Raw Sport;Proteína whey;388.2,77.5,5.1,5.2,0.3;28;2
+Rawfoodshop;Proteína vegetal;398,87.8,2.4,5.6,1.3;30;2
+Raze;Proteína whey;390.2,72.1,6,7.5,0;33;2
+Real Food Source;Proteína whey;402.5,78.3,8.1,5.8,0;25;2
+Real Pharm;Proteína whey;380,76,7.4,5.2,0.4;30;2
+Real science athletics;Proteína whey isolate;363.8,76,9.4,0,2.4;32;2
+Realsupps;Proteína clear whey;348,83.8,2.6,0.2,0;25;2
+Reckful;Proteína whey;402.4,76.7,12.4,4.8,0.8;30;2
+Red Rex;Proteína whey;382,70.6,14.7,5.1,0;34;2
+Red support;Proteína whey isolate;377.3,85.3,2.7,2.9,0;30;2
+Reese's;Proteína whey;365.6,65.1,9.3,6.4,1.2;39;2
+Refined Nutrition;Proteína whey isolate;390.5,91.7,1.8,1.7,11.1;30;2
+Reflex;Proteína clear whey;357.5,67.3,20.1,0.2,0;30;2
+Respect;Proteína whey isolate;392.5,82.5,7.7,5.4,1.7;30;2
+Revolution;Proteína whey;397.3,67.6,13.5,8.1,0;37;2
+Revolution Nutrition;Proteína clear whey;331,82.8,0,0,0;29;2
+Revolution Nutrition;Proteína de huevo;387.1,65.8,13.2,7.9,0;38;2
+Rival;Proteína whey isolate;363.8,74.2,9.1,3,1.5;33;2
+Rivalus;Proteína whey;369.2,73.8,10.8,3.8,3.1;32;2
+Rocka;Proteína vegetal;363.3,66.7,9,5.2,7.7;30;2
+Rocka Nutrition;Proteína clear whey;345.9,62.8,10.2,2.9,2.8;18;2
+Rocks Nutrition;Proteína vegetal;381.5,69.5,9.3,6,5.7;30;2
+Rule 1;R1 protein;380.1,82.7,6.6,1.6,0;30;2
+Rule 1 Proteins;Proteína whey isolate;373.9,81.4,6.4,0.8,1.6;31;2
+Rule One;Proteína whey;368.6,75.6,9.1,3.7,1.6;32;2
+Rule One Proteins;Proteína clear whey;352.9,78.4,3.9,0,0;26;2
+Rule One Proteins;Proteína whey;384.6,72.7,13.3,5.1,3;34;2
+Rühls Beste;Proteína clear whey;348,87,0.2,0.1,0;30;2
+SFD Nutrition;Proteína whey isolate;378,85.8,2.2,2.9,0;30;2
+SIS;Proteína whey;391.7,71.7,7.7,6.8,0;30;2
+SO Nutrition;Proteína whey;381.3,77.3,6,4.5,0;30;2
+SPARTAN;Proteína whey;390.5,78,8.3,5.1,0;30;2
+SSA Supplements;Proteína whey;371,71.5,9.9,4.1,0.9;32;2
+Sabor;Proteína whey isolate;336.5,67.2,17.4,1.3,5.4;37;2
+Sana wey;Proteína whey;363.5,71.5,8.4,4.9,0;25;2
+Santa Cruz Paleo;Proteína de res;344.5,74.5,3.7,5.6,3.7;27;2
+SbN;Proteína whey isolate;391.7,88.5,4.7,2.5,0;30;2
+Scientiffic Nutrition;Caseína;377.1,82.7,6.9,2.1,0;30;2
+Scifit;Proteína whey;315.8,64.9,12.2,0.8,0;37;2
+Scitec nutrition;Proteína clear whey;351.5,83.5,2.6,1.2,0;25;2
+Scorpion Supplement;Proteína whey;403,75.6,8,7,0;32;2
+Select PROformance;Proteína whey isolate;383,85.1,4.3,0,0;24;2
+Self;Caseína;353,81,3.3,1.7,0.7;30;2
+Self Evolve;Proteína whey isolate;365.5,83.6,4.9,1.6,0;30;2
+Self Nature Line;Proteína clear whey;352,88,0,0,0;25;2
+Self Nutrition;Proteína whey isolate;384,96,0,0,0;40;2
+Self Omninutrition;Proteína vegetal;380,83.5,2.3,3.5,1.3;30;2
+Shape Republic;Proteína whey;369,77.6,5.8,3.7,0.7;30;2
+Shop Santé;Vrac proteine;384.2,58,24.3,3.6,2.3;43;2
+Simply;Proteína whey hidrolizada;366.9,83.3,5,1.6,0;30;2
+Six Star;Caseína;342,60.8,22.8,1.3,2.5;40;2
+Skytrition;Proteína whey isolate;370,84.2,4.2,2.7,0;30;2
+SmartforLife;Proteína whey;400,68,20,3,0;25;2
+Snickers;Proteína whey;395,60,15.2,10,0;35;2
+Soldiers Nutrition;Proteína whey;388,63.3,29.8,2,1;40;2
+Solgar;Proteína whey;396.6,69,12.1,7.8,1.7;30;2
+Solid Nutrition;Proteína clear whey;323.2,80.4,0.2,0.2,0;25;2
+Splash;Proteína clear whey;331,82.8,0,0,0;29;2
+Sponser;Proteína clear whey;352,80,3.4,1.2,0;25;2
+Sport RX;Proteína whey;366.8,75.2,8.8,5.3,0;33;2
+SportLife Nutrition;Proteína whey isolate;384.7,88,1.5,1.3,0;30;2
+Sportbionier;Proteína whey;365.8,77,3.7,5,0;30;2
+Sportnahrung.de;Proteína whey;391,77.6,6.5,4.5,0;30;2
+Sports Factory;Proteína clear whey;347,79,2.8,0.5,0.5;30;2
+Sports Fuel;Proteína whey;380,79.9,14.1,0.7,0.1;30;2
+Sports factory - Müller;Proteína whey;378.5,78.5,5.8,4.2,0.4;30;2
+Sprouts Farmers Market;Proteína whey;388.8,66.8,14.8,5.5,3.7;28;2
+Stacker;Proteína whey;390,79.5,9.5,3.7,0;30;2
+Stacker;Proteína whey isolate;396.7,90,3.3,3.3,0;30;2
+Star nutritio;Proteína whey;373.5,79.5,4.2,4,1;40;2
+Starlabs;Proteína whey isolate;346.7,85.6,2.3,0.5,1.1;30;2
+Staut;Proteína whey;381.5,74.2,8.1,7.7,0.8;30;2
+Steel Supplements;Proteína whey;338.4,67.7,15.2,3.4,3.4;30;2
+Steel Supplements;Proteína whey isolate;359.1,71.8,7.2,2.7,0;28;2
+Sterrenstof;Proteína whey;385,75,5,6.8,1.2;30;2
+Strive;Proteína whey;405,78.1,9.3,5.7,2.7;32;2
+Strive Nutrition;Proteína whey isolate;360,85,1.3,1.1,0;34;2
+Strom;Proteína whey;336.7,71.7,3.4,3.2,0;30;2
+Sum;Proteína whey;321,58.1,18.9,3,16.1;35;2
+Sundalp;Proteína whey isolate;357.2,74.7,10.1,0.7,1.4;37;2
+Sunday Natural;Proteína clear whey;369,87.5,4.2,0.5,0.5;30;2
+Supa Duck;Proteína whey isolate;412.5,67.5,21.2,7.5,0;40;2
+Super Egg;Proteína de huevo;382,76.2,9.4,4.3,0;30;2
+Superset;Proteína whey isolate;357.8,83.7,3.1,1.2,0;30;2
+Superset Nutrition;Proteína whey isolate;359,84,3.2,1.1,0;30;2
+Supplement Source;Proteína whey isolate;375,78.1,3.1,3.1,0;32;2
+Supplement Union;Proteína whey;392.2,77,4.3,7.4,0.1;50;2
+Supplement World;Proteína whey isolate;370.4,88.5,4.1,0,0;30;2
+Supptrue;Proteína vegetal;387,90,4,0.6,0;25;2
+Supreme Nutrition;Proteína whey isolate;375,81.8,5.2,1.9,3.2;40;2
+Svensk Kosttillskott;Proteína whey;384.8,75.5,5.8,5.8,3.9;33;2
+Swedish Supplements;Proteína clear whey;332,80,0.5,0.3,0;25;2
+Swee_Thy;Proteína whey;360,89,3,0.2,0;25;2
+Switch Nutrition;Proteína de res;414.6,84.2,4.8,5.3,0;30;2
+Switch Nutrition;Proteína whey isolate;380.2,88.2,4.3,0.5,0;30;2
+Syntax Nectar;Proteína whey isolate;339,82.1,1.8,0,1.8;28;2
+TBJP;Proteína whey hidrolizada;383.7,80,8,3.6,2;30;2
+THE HUMBLE GOAT;Proteína whey;385.6,71.5,15.7,2.9,4.2;34;2
+TNT;Proteína whey isolate;363,83.1,3.8,0.7,1.1;30;2
+TWP Nutrition;Proteína whey;372.2,66.3,16.7,3.8,1.3;30;2
+Taha;Proteína whey;371.5,78.4,7.2,2.9,1.5;35;2
+Take A Whey;Proteína whey;367.3,70.7,14.7,2.9,0;30;2
+Tata 1mg;Proteína whey;377,68.2,16.3,4.3,0;36;2
+Team RH;Proteína whey;379.8,60.2,17.8,6.9,2;36;2
+Tesco;Proteína whey;368.5,76.7,6.8,4.5,1.3;30;2
+Tesla;Proteína whey;370.8,75.7,10.9,2.1,0;31;2
+The Curse;Proteína whey;365.5,76.2,6.1,3.8,1.5;33;2
+The Feed Lab;Proteína whey;369.3,76.9,6.2,3.1,0;32;2
+The Nutrition;Caseína;364,84.4,6.9,0.9,0;30;2
+The Nutrition;Proteína whey hidrolizada;399.9,82.8,4.5,5.3,0;38;2
+The Protein;Proteína whey;400,73.2,12.2,6.7,0;30;2
+The Protein Factory;Proteína whey;396.9,80.9,7.3,5.5,2.1;33;2
+The Unicorn Co;Proteína whey;365.6,78.1,9.4,3.1,3.1;32;2
+Tnuva;Proteína whey;388.5,75.9,12,3.2,0;33;2
+Tommy Nutrition;Proteína whey;390,76,7.2,6.2,0;38;2
+Top Athlete;Caseína;363.2,73,12.7,2.4,0;33;2
+Top Nutrition;Proteína whey;401,80,7,7.7,0;30;2
+Topway;Proteína whey;362.9,60,25.9,2.1,1.4;35;2
+Training Monster;Proteína whey;384.8,75.9,10.1,4,0;30;2
+Transparent Labs;Caseína;344.4,75,10.4,0.7,1.4;33;2
+Transparent Labs;Proteína clear whey;333.8,78.9,3,0,0;33;2
+Transylvania Nutrition;Proteína whey;400,85.6,11.5,1.4,0;35;2
+Trec Nutrition;Proteína whey isolate;350.5,82.8,2.5,0.3,0;30;2
+Trip Nutrition;Proteína whey;395,62.6,20.3,6,0;35;2
+True Athlete;Proteína whey;366.7,66.7,13.3,6.7,3.3;30;2
+True Natural Goodness;Proteína whey;368.2,77.3,3.8,5.2,0;30;2
+Trulean;Proteína whey;349.5,82.4,6.1,0,4.1;24;2
+Trutein;Caseína;353,73.5,13.2,1.5,8.1;34;2
+Tryall;Proteína vegetal;422.8,76.7,9.5,9.2,0;30;2
+Tsunami;Proteína whey;397.7,77.8,9.8,5.3,0;30;2
+Tyngre;Proteína whey;386,73,7.4,7,0;35;2
+ULTRAISO;Proteína whey isolate;379.7,89.7,1.6,1.6,0;30;2
+USN;Blue lab protein;399,72.7,9.4,6.4,1.4;32;2
+USN;Hardcore whey;396.9,80.4,5,5,4.3;33;2
+Ugly Face;Proteína whey;365.9,72,9.5,4.4,0;35;2
+Undefined Nutrition;Proteína whey isolate;358.3,73.1,12,1.5,3;34;2
+Unisupps;Proteína whey;395.8,73.7,7.7,7.2,0;30;2
+Unity;Proteína clear whey;300,75,0,0,0;36;2
+Universe Nutrition;Proteína whey isolate;371,80,6.7,1.2,0;30;2
+Urban Muscle;Proteína whey isolate;382.5,89.4,3.1,0.7,1.1;35;2
+ValueLab Nutrition;Proteína whey;367,71,11,4.8,0;30;2
+Vectorlabs;Proteína whey;377.8,55.6,28.9,4.4,0;45;2
+Vetain;Proteína clear whey;340,72,8.6,0.2,1.2;30;2
+Vh. Nutra;Proteína whey;390.3,69,14.7,6,2;30;2
+Vicious Whey;Proteína whey;400,85.5,11.5,1.4,0;35;2
+Vilgain;Clear whey;352,85.5,2.2,0.2,0;25;2
+Vilgrain;Proteína whey;382,79,7.8,3.6,0;30;2
+Villain;Proteína whey;390,76.7,7.5,6.2,0;30;2
+Vit4ever;Proteína vegetal;383.8,76,5.6,6.2,0.5;30;2
+Vitabolic;Proteína whey;383.3,75,10.7,4.1,0;32;2
+Vitafor;Proteína whey isolate;380,71.7,19.5,1.8,0;30;2
+Vitakruid;Proteína whey;370,80.9,5.2,3,0.2;20;2
+Vitaldin Sport;Proteína whey;362.3,70,11,4.3,1.7;30;2
+Vitality Line;Proteína clear whey;360.5,88,0.8,0.1,0;25;2
+Vitamin Power;Proteína whey;389.3,69.3,15.8,6.4,4.7;50;2
+Vitamin Power;Proteína whey isolate;364.5,87.5,2.5,0.8,5;30;2
+Vitastrong;Proteína whey;374,82.8,2.3,3.5,1.2;30;2
+Vitauthority;Proteína whey;369.3,70.8,10.8,5.4,1.5;32;2
+Viterna;Caseína;354.5,80.5,3,2,0;30;2
+Vivo;Proteína vegetal;391.7,69.4,6.5,8.2,4.9;36;2
+Volchem;Proteína whey;369,94,2,0.4,0;30;2
+Vplab;Caseína;362.3,77.8,5.8,2.8,1.7;30;2
+Vplab;Proteína whey;380,74.5,10.4,4.5,0.5;30;2
+WHEYD;Proteína whey;364.5,86.5,1.5,1.3,0.2;24;2
+WHITEWOLF NUTRITION;Proteína whey;398.5,71.2,11.2,6.2,0;33;2
+WHYsport;Proteína whey;381.5,81.5,4.2,4.3,0;30;2
+WPC;Proteína whey;396.5,77.5,14.3,4.2,0;30;2
+WRKETHIC;Proteína whey isolate;368.1,82.6,2.8,2.2,1.4;34;2
+Wanted1;Proteína whey;400,80,10,3.3,3.3;30;2
+Watson;Proteína vegetal;392.8,77.6,6.7,5.5,2.3;30;2
+Way Better;Proteína whey;381.3,79.7,7.2,3.6,0;22;2
+Wehle Sports;Proteína clear whey;341,82.6,1.9,0.1,0;30;2
+Weider;Caseína;364.5,83,4,1.6,0.7;30;2
+Wellah;Proteína whey;351.6,70.3,10.5,1.8,5.2;28;2
+Wellah;Proteína whey isolate;354.6,70.9,10.6,1.8,0;28;2
+Wellbeing Nutrition;Proteína whey;375.3,72,13.1,3.9,0;36;2
+West Nutrition;Proteína whey;403.7,73.7,10.7,6.8,0;33;2
+Wheyl Nutrition Co;Proteína vegetal;363.3,75,6.7,6.7,3.3;30;2
+Wheyl Nutrition Co;Proteína whey;385,73.3,6.7,5.5,0.2;30;2
+White Lion;Caseína;397,77,7.6,6.5,2.5;30;2
+Wisehealth;Proteína whey;402.9,72.1,11.8,7.4,1;34;2
+Women's Best;Caseína;362.5,84,2.5,1.5,0;30;2
+Women's Best;Proteína vegetal;387.2,71.7,4.5,8.5,0;30;2
+X nutri;Proteína whey;387.5,65,22.5,6.2,0;40;2
+X-Tone;Proteína clear whey;371.8,80.7,12.1,0.3,0;30;2
+X-Tone;Proteína whey;379.2,80.8,6.8,2.9,0;30;2
+XLR8;Proteína whey;409.4,75.3,9.2,7.7,0;32;2
+XONE;Proteína whey hidrolizada;380.6,80.7,5.4,4.9,2.9;25;2
+XP Labs;Proteína whey;363.6,75.8,9.1,3,3;33;2
+XPN;Caseína;343.8,81.2,1.9,1.3,0;32;2
+XXL Nutrition Delicious Series;Proteína whey;386.7,78.5,5.3,6.4,1.3;30;2
+Xcore;Proteína whey;404.8,82,9.8,4.4,0;40;2
+Xfuel;Proteína whey;388.3,73.7,9.3,6.3,1.2;30;2
+Xl Nutrition;Proteína whey;406.7,70,11,9.7,1;30;2
+Yalla Protein;Proteína whey isolate;373,86.3,2.4,1.2,0;33;2
+Yam;Proteína whey isolate;360.5,85.5,1.4,0.9,3.6;40;2
+Yaoca;Proteína whey isolate;353.4,82.7,3.3,1,0;28;2
+Yava Labs;Caseína;373,74,6.4,5.7,0;30;2
+Yoga Bar;Proteína whey;385.7,74.3,9.3,5.7,0;35;2
+Yummy Sport;Proteína whey isolate;361.5,87.2,1.6,1.6,0;32;2
+YummyLab;Proteína whey;357.6,68.8,6.6,8.7,4.1;32;2
+Z Natural Foods;Proteína whey;376.5,67.9,14.9,3.2,6;28;2
+Zealea;Proteína whey;376.3,75.9,5.3,6.3,0;31;2
+Zec+;Proteína whey isolate;358.5,80.7,5.2,1.1,0.4;30;2
+Zec+ Nutrition;Proteína clear whey;339.2,80.2,1.7,0.2,0.2;22;2
+Zec+ Nutrition;Proteína whey isolate;355.5,82,4.2,1,0.8;30;2
+Zelthy;Proteína whey isolate;373.3,74,9.2,3.3,4.2;30;2
+ahead;Clear whey;342.7,82.6,1.6,0.3,0.2;30;2
+amfit nutrition;Proteína whey;386.2,77.3,5.9,6.4,2.3;30;2
+asitis ATOM;Proteína whey;378,75,13.1,2.8,0;36;2
+atplab;Proteína whey;361.5,69.9,12.1,7,3.8;34;2
+atplab;Proteína whey isolate;408.3,88.3,9.8,1.7,3.3;30;2
+be LEGEND;Proteína whey;389,70.8,10.7,5.7,0;30;2
+best protein;Proteína whey;411,70,26.6,2.4,0;20;2
+best protein;Proteína whey isolate;377.5,89.2,3.1,1,0;18;2
+delicious;Proteína whey;383.5,74.4,7.3,6.4,2.3;30;2
+edubily;Proteína whey;356.5,76.5,2.5,4.3,0.7;25;2
+ezobolic;Proteína whey;402.5,72.2,10.6,8.1,0;35;2
+fitboom;Proteína whey;386,70,16,6.5,0;35;2
+for you;Proteína whey;367,78.7,5.6,1.8,0;30;2
+i-force nutrition;Proteína whey;397.8,71,17,5.7,0;35;2
+me:f1rst;Proteína whey;393.5,78,5.6,6.6,1.1;30;2
+mm supplements;Proteína whey;391.5,75.2,7.8,6.4,0;30;2
+mucki;Proteína whey;363.5,70,7.7,4.6,0;35;2
+natural elements;Proteína clear whey;342.7,81,2.1,1.1,1.1;30;2
+naturya;Proteína vegetal;361,49.5,10,11,13;20;2
+prairie naturals sport;Proteína whey;398.5,73.9,7.7,6.9,0;32;2
+scimx nutrition;Proteína vegetal;390.1,80,3.9,5.2,1.6;45;2
+simple truth;Proteína vegetal;385.6,57.2,22.9,7.8,7.4;34;2
+volksshake;Proteína vegetal;372.5,74.4,7.6,6.2,1.2;22;2
++Mu;Proteína whey hidrolizada;370.4,81.5,11.1,0,0;27;1
++Mu;Proteína whey isolate;406.7,73.3,13.3,6.7,4.3;30;1
++Watt;Caseína;368,84,0.3,3.2,2.2;30;1
+1 Rule;Proteína whey isolate;366.7,83.3,6.7,0,0;30;1
+17nutrition;Proteína whey isolate;386,90.5,1.6,0.6,0;40;1
+1st Phorm;Proteína vegetal;395.7,68.3,10.8,7.2,3.6;28;1
+226ers;Proteína vegetal;350,69,12,2,4.9;30;1
+365 Whole Foods Market;Proteína whey isolate;333.3,75.8,9.1,0,0;33;1
+3721 Nutrition;Proteína whey;336,65.5,6.8,5.2,0;31;1
+4EverFit;Proteína vegetal;333.3,66.7,13.3,0.7,0;15;1
+4EverFit;Proteína whey;363.6,72.7,12.1,6.1,3;33;1
+4EverFit;Proteína whey hidrolizada;360,80,4,0,0;25;1
+4GOLD;Proteína clear whey;343.8,81.2,8.8,0.6,0;16;1
+4GOLD;Proteína vegetal;383.3,73.3,5.7,7.7,3;30;1
+7 Nutrition;Caseína;353.3,74.7,12.3,1.3,0;30;1
+7 Nutrition;Proteína clear whey;324,80,0.1,0.1,0;25;1
+7 Nutrition;Proteína de huevo;392,92,2.4,0,0;25;1
+7 Nutrition;Proteína whey hidrolizada;362,90,1.3,0.6,0.5;30;1
+ALT;Proteína whey hidrolizada;365.9,81.3,4.1,0,0;25;1
+ALT;Proteína whey isolate;344.8,72.4,6.9,0,0;29;1
+AM Nutrition;Caseína;360,74.3,11.4,1.7,0;40;1
+AN Black Series;Proteína clear whey;360,84,4,0,0;25;1
+AN Black Series;Proteína whey isolate;382.4,73.5,8.8,4.4,2.9;34;1
+ANS Performance;Proteína whey isolate;366.7,83.3,6.7,1.7,3.3;30;1
+ASL;Proteína clear whey;357.3,88.5,0.1,0.9,0;30;1
+ASN;Proteína whey;363.6,75.8,3,1.5,1.4;33;1
+ASN;Proteína whey isolate;388,81.2,15.6,0,0;32;1
+Adaptogen;Proteína de res;375,78.1,7.8,1.6,3.8;32;1
+Addict Sport Nutrition;Caseína;371.4,84.9,3,2.2,0;30;1
+Addict Sport Nutrition;Proteína whey hidrolizada;376.7,92,2,1,0;30;1
+Albert Heijn;Proteína vegetal;403.7,78,3.2,8,2.8;27;1
+Aldi;Proteína whey isolate;374,85,5,1.4,0;30;1
+Aldi Sports;Proteína vegetal;379,74,6.4,5.1,5.5;30;1
+AldiSport;Proteína clear whey;346.7,80,1.7,0,0;30;1
+AldiSport;Proteína whey;347,81,1.7,0,1.7;30;1
+Alfa;Caseína;356,73,6.7,3.1,0;31;1
+Alfa;Proteína whey isolate;368,81,2.7,3,0;34;1
+Alien;Proteína whey;411,68.8,16.6,7.5,0;32;1
+Alien;Proteína whey isolate;378,84,6,2.6,0;35;1
+All Sports Labs;Proteína clear whey;353.7,88.5,0.1,0.9,0;25;1
+All Sports Labs;Proteína whey isolate;387.7,84,8,3.3,0.3;30;1
+All Stars;Caseína;368,81.2,3.6,2.8,0;25;1
+All Stars;Clear isolate;366.7,84.2,4.6,1.7,0;24;1
+All musculation;Caseína;360,73.3,11.4,1.7,1;40;1
+All musculation;Proteína whey isolate;379,84.6,7.4,1.8,1;30;1
+Allin Life;Proteína whey isolate;392,77.6,6.8,5.5,0;33;1
+Allmax;Caseína;393.9,75.8,6.1,7.6,3;33;1
+Allmax;Pure whey protein;400,90,3.3,0,0;30;1
+Allmax nutrition;Caseína;393.9,75.8,9.1,7.6,3;33;1
+AlpenPower;Clear whey;343.3,83.3,3.3,0.3,0;30;1
+Alpha ISO;Proteína whey;324.4,74.4,8.9,0,0;34;1
+Alpha ISO;Proteína whey isolate;324,74.4,8.9,0,0;34;1
+Amazing Nutrion;Proteína whey isolate;362.9,81.8,6.6,1.2,0;33;1
+Amazonia;Proteína vegetal;375,76.2,5.3,7.1,2.7;30;1
+Amazonia;Proteína whey isolate;349,78.2,1.2,5.9,2.9;30;1
+Amino Nutrition;Caseína;369.3,81,3,3,0;30;1
+Amix;Whey pro fusion;383.3,75,7.7,4.7,0;30;1
+Anabolix;Proteína whey hidrolizada;361.5,83.1,4.1,3.1,0;30;1
+Anea;Proteína de huevo;371,85.7,2.9,0,2.9;35;1
+Antler Farms;Proteína whey;406,81.2,6.2,6.2,3.1;32;1
+Apollon;Caseína;394,72.7,9.1,7.6,0;33;1
+Apollon;Proteína whey;405,67.6,8.1,10.8,0;37;1
+Apollon Nutrition;Caseína;389,69.4,8.3,9.7,2.8;36;1
+Apollon Nutrition;Proteína whey;397,66.1,7.9,10.6,0;38;1
+Apollon Nutrition;Proteína whey isolate;376.8,69.6,8.7,5.8,5.8;34;1
+Applied Nutrition;Beef xp protein;373,91,1.8,0.2,0;30;1
+Applied Nutrition;Iso xp whey;368,86.4,1.6,1.6,1.6;25;1
+Applied Nutrition;Proteína whey hidrolizada;360,85.1,4,0.5,0;25;1
+Aptonia;Proteína whey isolate;377,82,5,3,0;30;1
+AqeeLab;Proteína vegetal;381,73,20,3.7,0;30;1
+AqeeLab;Proteína whey;396,76,14,2.4,0;30;1
+Archain;Proteína clear whey;344,84,0.4,0.1,0;25;1
+Archain;Proteína whey isolate;347,80,4.5,1.7,4.2;30;1
+Arriba;Proteína whey;417,71,9.7,9.2,4.7;30;1
+Arriba;Proteína whey isolate;365,88,3.4,1.5,0.4;30;1
+Ascent;Native whey protein;363.6,75.8,12.1,3,0;33;1
+Asitis;Caseína;353,78.1,7.2,1.2,0.9;32;1
+Athletics;Proteína whey;370.6,79.7,4.4,2.6,0;34;1
+Atlhetica Nutrition;Proteína vegetal;355.6,55.6,20,5.8,0;36;1
+Atomic Strength Nutrition;Proteína whey;352.9,73.5,11.8,1.5,0;34;1
+Autfit;Proteína clear whey;343,81.4,2.6,0.2,0.1;30;1
+Aware;Proteína clear whey;356,88,0.7,0,0.1;25;1
+Awhey;Proteína whey isolate;346.7,83.3,1.7,0,0;30;1
+Axe & Sledge Supplements;Proteína whey isolate;364,75.8,9.1,3,0;33;1
+Axe And Sledge;Proteína whey isolate;363.6,75.8,9.1,3,3;33;1
+Azgard Nutrition;Caseína;373,81,6.8,2.4,0;30;1
+Azgard Nutrition;Proteína whey;385.7,74.3,11.7,5.4,0;35;1
+B&F;Proteína clear whey;337,74.1,5.6,0.4,1.9;27;1
+B&F;Proteína whey;367,78,5.8,3.5,0.3;28;1
+BEYOND;Proteína whey;386,75,7,6.5,0;30;1
+BEYOND;Proteína whey isolate;375,84.4,9.4,0,0;32;1
+BLUE STAR;Proteína whey;400,80,10.7,2.7,0;38;1
+BLUE STAR;Proteína whey isolate;393.9,90.9,6.1,0,3;33;1
+BPN;Proteína whey isolate;384.6,74,8.9,4.4,3;34;1
+BUILD;Proteína whey;408.2,61.2,16.3,12.2,8.2;49;1
+BUILD;Proteína whey isolate;381,79.4,3.2,4.8,0;32;1
+BUM;Proteína whey;342.9,71.4,11.4,2.9,2.9;35;1
+BUM;Proteína whey isolate;352.6,63,12.6,3.8,5;40;1
+Bad Ass;Proteína clear whey;330,77,5.2,0.1,0;26;1
+Bad Ass;Proteína whey isolate;343,83.3,2.5,0,0;30;1
+Barebells;Proteína clear whey;334,81,1.9,0.3,0;25;1
+Basic;Proteína de res;380,93.3,0.3,0,0;30;1
+Basic Nutrition;Proteína whey isolate;392,88.1,3.8,2.7,0.3;30;1
+Basic Supplements;Proteína whey hidrolizada;360.7,88.5,3.3,0,0;30;1
+Basix;Proteína de res;373.3,93.3,0.7,0,0;30;1
+Basix;Proteína whey isolate;355,80.6,3.2,1.6,0;31;1
+Battery Nutrition;Proteína whey isolate;366.7,89.1,2.4,0.6,0.1;30;1
+Believe;Proteína de res;371.5,83.6,6.2,0,0;32;1
+Believe Supplement;Proteína de huevo;374.2,87.1,4.8,0,0;31;1
+Believe Supplements;Proteína de res;342.2,76,7.6,0,0;26;1
+Best Body Nutrition;Proteína clear whey;340,76.7,4,0.3,0;30;1
+Best Elite;Proteína vegetal;400,83.3,0,5,0;30;1
+Best Elite;Proteína whey isolate;353,88.2,2.9,0,0;34;1
+Beverly;Proteína clear whey;350,85,2,0.1,0;30;1
+Beverly;Proteína whey;397.1,78.3,7.4,6,0;35;1
+Bi Pro;Proteína whey isolate;357.7,80.8,3.8,2.3,0.4;26;1
+Big Joy;Proteína clear whey;337.5,84.4,0,0,0;32;1
+Big Man;Caseína;355.7,61.9,24.2,1.3,0;30;1
+Big Muscles Nutrition;Proteína whey;368,67.6,13.5,4.9,0;37;1
+Big Muscles Nutrition;Proteína whey isolate;408.7,69.6,19.6,6.5,2.2;46;1
+Big Ramy Labs;Proteína whey;382.4,70.6,14.7,4.4,0;34;1
+Bio Trust;Proteína vegetal;373,59.7,19.9,6.2,9.9;40;1
+BioX;Power whey;400,74.3,8.6,7.1,0;35;1
+BioX Performance Nutrition;Proteína whey;388.9,63.9,11.1,5.6,0;30;1
+Biofair;Proteína whey;367,77,3.5,5,0;30;1
+Biohealth;Proteína whey;364,81.8,3,1.5,0;33;1
+Biomax;Proteína whey;388,79.7,6.9,1.9,0;32;1
+Biomax;Proteína whey isolate;360,83.3,3.3,1.4,0;30;1
+Biotechnie;Proteína whey;366,78,3.7,4.3,0;30;1
+Birdman;Proteína whey;412,67.6,11.8,10.3,2.9;34;1
+Black Protein;Proteína vegetal;350,83.3,4,0,3.7;30;1
+Blacklabel;Proteína whey;364.7,79,6.1,1.5,0;33;1
+Blacklabel;Proteína whey isolate;379,86.2,3.5,0,0;29;1
+Blackline;Proteína whey;405,76.3,7,7.9,0;30;1
+Blackline;Proteína whey isolate;384,84,2.8,3.2,2.3;33;1
+Bloom Nutrition;Proteína whey;363,79.9,7.3,0,3.6;28;1
+Bloom Nutrition;Proteína whey isolate;358,78.9,10.8,0,3.6;28;1
+Bmxx;Proteína whey;392,78,11,4,0.7;32;1
+Boba Tea Protein;Proteína whey;385,64.1,11.5,10.3,0;39;1
+Body Attack;Proteína vegetal;406.7,73,9.3,7.7,24.3;30;1
+Body Builder;Proteína clear whey;373,93.3,0,0,0;30;1
+Body En Fit;Proteína clear whey;346,76.9,2.3,0.4,6.5;26;1
+Body En Fit;Proteína vegetal;393,71,12,6.1,5.3;30;1
+Body En Fit;Proteína whey;367.9,78.6,5,3.6,0.7;28;1
+Body Fortress;Super advanced whey;361,83.3,5.6,2.8,2.8;36;1
+Body IP;Proteína vegetal;405,77.9,8.2,5.6,4.2;30;1
+Body Science;Proteína whey hidrolizada;370,80,4.8,2.7,0;30;1
+Body&amp fit;Caseína;360,76,6,2.8,0;25;1
+Body&amp fit;Proteína clear whey;343,82,3,0.2,0;30;1
+Body&amp fit;Proteína whey isolate;364,89.3,1.8,0.4,0;28;1
+Body&fit;Micellar casein;362,80,5.7,1.6,2.6;25;1
+Bodybuilders;Proteína vegetal;370,80,12.5,0,0;60;1
+Bodybuilders;Proteína whey;367.5,80,12,0,0;40;1
+Bodybuilding Depot;Proteína clear whey;352,87.1,0.6,0.2,0;30;1
+Bodybuilding Depot;Proteína whey isolate;362,83.1,4.5,1.1,0.8;30;1
+Bodybuilding.com;Caseína;333,75.8,6.1,1.5,3;33;1
+Bodybuilding.com;Proteína whey;379,86.2,3.5,0,0;29;1
+Bodybuilding.com;Proteína whey isolate;375,78.1,9.4,3.1,3.1;32;1
+Bodybuilding.com Signature;Proteína clear whey;346,76.9,3.9,0,0;26;1
+Bodybuilding.com Signature;Proteína whey isolate;375,78.1,9.4,3.1,3.1;32;1
+Bodyfuel;Proteína clear whey;336,81,1.3,0.8,0;30;1
+Bodylab24;Caseína;374,82,7,2,0;39;1
+Bodymass;Proteína whey isolate;378,90.3,1.6,1.2,0;30;1
+Bodytech;Proteína vegetal;379.3,69,6.9,8.6,0;30;1
+Bodyworld;Proteína vegetal;363.3,86,1.7,2.7,0;30;1
+Bodyworld;Proteína whey;390,70,9.3,6.5,0;30;1
+Bombbar;Proteína whey isolate;350,83.3,1,1.3,0;30;1
+Brain Max;Proteína whey;408,68.2,11.6,8.1,7;35;1
+Brain Max;Proteína whey isolate;342,73.3,8.4,1.4,3.5;35;1
+Broadwhey;Proteína whey;364,76,14,0.3,0;30;1
+Broadwhey;Proteína whey isolate;362,84,4.9,0.3,0;30;1
+Buff Chick Supplements;Proteína whey isolate;365,79.7,6.6,0,3.3;30;1
+Built With Science;Proteína whey;361,80.6,5.6,1.4,0;36;1
+Bulk;Essential whey;369,55,26,3.9,5.2;35;1
+Bulk;Hydrolysed whey;367,81,8.6,0,1.1;30;1
+Bulk;Proteína de huevo;375,85,8.1,0.3,0;30;1
+Bulk;Proteína de res;407,90,6,2.5,0;30;1
+Bulk powder;Proteína vegetal;371,65.5,10.3,6.1,6.6;30;1
+Bull;Proteína whey;376,75,9.1,4,2.6;30;1
+Bull;Proteína whey isolate;366,83,6,0.6,2.3;30;1
+Byopure;Proteína whey hidrolizada;373.3,80,6.7,0,0;30;1
+Byopure;Proteína whey isolate;373.3,80,6.7,3,0;30;1
+CN Supplements;Proteína whey;394,77.6,7,6.4,0;35;1
+CN Supplements;Proteína whey isolate;366,89.7,4.9,0.3,0;35;1
+Canada Protein;Proteína whey hidrolizada;350,80,3.3,1.7,0;30;1
+Carbamide Forte;Proteína vegetal;365,66.7,18.7,2.7,0;38;1
+Carbamide Forte;Proteína whey isolate;421,66.7,24.9,6.1,0;45;1
+Caseges;Caseína;363.3,88,0,1.3,0;30;1
+Cellgenix;Proteína whey;366.7,73.3,6.3,8.3,2.3;30;1
+Cellgenix;Proteína whey isolate;396.3,92.6,2.6,1.9,1.9;27;1
+Chained Nutrition;Proteína vegetal;386,72,1.8,8.8,0;33;1
+Chained Nutrition;Proteína whey;374,77,5,5.1,0;50;1
+Challenger Nutrition;Proteína whey isolate;367,83.3,5,1.7,1.7;30;1
+Cibeles;Proteína whey;372,70,9.2,6.5,0;40;1
+Cibeles;Proteína whey isolate;370,92.5,0,0,0;40;1
+Clean Nutrition;Proteína clear whey;348,88,2.4,0,0;25;1
+Clear Nutrition MX;Proteína whey;382,68.6,14.3,5.7,2.8;35;1
+Clear Whey;Proteína clear whey;325,80,0.6,0.3,0;25;1
+Clear Whey;Proteína whey isolate;354,86,0.7,0.5,0;30;1
+Complete Strength;Proteína whey;403.3,74.3,8.3,7.7,2.3;30;1
+Complete Strength;Proteína whey isolate;360,88.3,2.3,0,0;30;1
+Confident Sports;Proteína whey isolate;376.8,81.2,8.7,1.4,0;34;1
+Coop;Proteína vegetal;408,80,2,8,4;30;1
+Core Champs;Proteína whey isolate;361,83,5,0,0;30;1
+Corength;Proteína whey isolate;373,86,4.2,1.4,0;30;1
+Corgenic;Proteína whey isolate;370.4,83.3,8.7,0.9,0;54;1
+Crossfuel;Proteína whey isolate;360.1,67.5,15.8,2.3,4.5;44;1
+Crown Sport Nutrition;Proteína de res;380,84,3.1,3.7,0;27;1
+Crown Sport Nutrition;Proteína whey;379,72,6.7,6.4,0;30;1
+Crown Sport Nutrition;Proteína whey hidrolizada;362,81,3,2.6,0;30;1
+DNA Sports;Caseína;343.3,80,7.3,1.3,0;30;1
+DUX Human Health;Proteína whey isolate;366.7,80,5,2.3,0;30;1
+Decathlon;Caseína;360,73,11,2.3,2.3;30;1
+Deep Impact;Proteína whey;378,63.2,15.4,7.1,0;38;1
+Delta Nutrition;Caseína;365,80,9,1,0;24;1
+Delta Nutrition;Proteína whey isolate;380,86.7,2,2,0;30;1
+Diesel;Proteína de huevo;400,68.6,14.3,8.6,5.7;35;1
+Diet Food;Proteína vegetal;428,83,4.5,7.6,0;30;1
+Doppelherz;Proteína clear whey;327,79,2.9,0.1,0;30;1
+Doppelherz;Proteína whey isolate;326.7,80,1,0,0;30;1
+Doterra;Proteína vegetal;405,76,3,8.8,0;30;1
+Doterra;Proteína whey;378.4,56.8,27,6.8,0;37;1
+Dragon Pharma;Proteína whey isolate;348,87.1,3.5,0,0;29;1
+Dutch Giant;Proteína whey;403,75.7,8.7,6,5;30;1
+Dutch Giant;Proteína whey isolate;387,87.7,3.3,1,1.7;30;1
+Dux;Proteína whey hidrolizada;376.7,83.3,5.7,2.3,0;30;1
+ESN;Flexpresso whey;368,75,8.8,3.6,1.1;30;1
+ESN;Fruity whey;364,90,1,0.1,0;30;1
+ESN;Proteína whey hidrolizada;363,80,2.3,2,2.7;30;1
+EVOLUTION WP100;Proteína whey;340,80,0,1.5,0;30;1
+Eafit;Proteína vegetal;363,70,4.7,5.6,7.6;30;1
+Earth Fed Muscle;Caseína;325,45,25,3.8,7.5;40;1
+Eiyolab;Caseína;354,80,4,2,0;30;1
+Eiyolab;Proteína vegetal;387,71,4,8.6,5.6;30;1
+Ekkovision;Proteína whey isolate;355,78,7.1,0,0;28;1
+Elemento Puro;Proteína clear whey;328,80,2.4,0,0;25;1
+Elevation;Proteína vegetal;393.9,60.6,18.2,9.1,0;30;1
+Elit Nutrition;Caseína;367,81.8,3.9,3,0;30;1
+Emerald Labs;Proteína whey isolate;380,81.7,3,4.7,0;30;1
+Eminent Nutrition;Proteína whey;365,83.1,3.3,0,3.3;30;1
+Empose;Proteína clear whey;353,83,3.5,0.7,0;30;1
+Empose;Proteína whey isolate;353,83,3.5,0.7,0;25;1
+Eric Favre;Iso zero protein;374,85,2.7,2.6,0;30;1
+Eric Favre;Proteína clear whey;328,81,0.5,0.2,0;30;1
+Eric Favre;Pure whey;408,78,9.7,6,0;30;1
+Essential Nutrition;Proteína whey hidrolizada;352,88,0,0,0;25;1
+Europharmasupplements;Proteína whey isolate;437.5,78.1,6.2,9.4,0;38;1
+Everbuild;Caseína;396.7,80,10,1.7,8.3;30;1
+Everybuddy;Proteína clear whey;350,83.3,1.7,0.3,0;30;1
+Everybuddy;Proteína whey isolate;363,76,6.9,2.1,3.5;30;1
+Evlution Nutrition;Caseína;340,75.5,7.5,1.9,3.8;26;1
+Evlution Nutrition;Proteína whey isolate;318,79.6,3.2,0,3.2;31;1
+Evo Sports Fuel;Proteína vegetal;389,75,3.4,6.8,2.9;30;1
+Evolite Nutrition;Caseína;354.5,84,3.9,1.5,0;25;1
+Evolite Nutrition;Proteína whey isolate;383.4,91.2,1.4,1.4,0;30;1
+Evolution Nutrition;Proteína whey isolate;383.4,91.2,1.4,1.4,0;25;1
+Evolve;Proteína whey hidrolizada;375,72.8,11.9,5.3,0.3;32;1
+Evolve;Proteína whey isolate;386,88,4.7,3.3,0;30;1
+Evolve Nutrition;Caseína;300,69.1,1.6,3,9;35;1
+Evolve Nutrition;Proteína whey isolate;349,83,2.6,0.7,1.5;30;1
+Exalt;Proteína whey;371.5,80,7.1,2,0;30;1
+Exalt;Proteína whey isolate;383,83.3,7.5,2,0;30;1
+FA;Proteína whey isolate;343,83.3,2.5,0,0;30;1
+FITWHEY;Proteína vegetal;359,76.9,10.3,1.3,2.6;39;1
+FITWHEY;Proteína whey isolate;303,70,2.3,0,4.7;43;1
+FSB;Proteína whey;386.7,73.3,7.3,7,0;30;1
+Fairnatural;Proteína vegetal;341,68,10,5.6,0;30;1
+Farmasi;Proteína whey;363.8,71.7,7.2,5.4,0;28;1
+Favre;Proteína whey;367,84.6,2.4,2.2,0;30;1
+Favre;Proteína whey isolate;374,85,2.7,2.6,6;30;1
+Fayn;Proteína clear whey;343,80,4.3,0.3,0;30;1
+Fayn;Proteína vegetal;374,81,5,3.2,0;30;1
+Femfuels;Proteína clear whey;355,80,0.2,5.1,0;30;1
+Femfuelz;Proteína vegetal;390,66.7,4.3,10.7,7.3;30;1
+Feral Supps;Proteína whey;351.4,64.9,16.2,4.1,2.7;37;1
+Feral Supps;Proteína whey isolate;367,83.3,3.3,0,3.3;30;1
+Finaflex;Proteína whey;412,73.5,11.8,7.3,0;34;1
+Fit & healthy;Caseína;360,90,5,1.7,1;30;1
+FitCookie;Proteína whey isolate;366.7,80,6.7,1.7,0;30;1
+FitFor Me;Proteína whey isolate;368,93,2.5,0.3,0;30;1
+Fitness Boutique;Proteína vegetal;364,71.4,12.8,2.4,2.8;30;1
+Fitnessnord;Caseína;359,74,7.9,2.7,0;20;1
+Fitnessnord;Proteína clear whey;347,83.3,2.7,0.3,0;30;1
+Flex;Caseína;358.2,65.7,11.9,6,9;30;1
+Flex;Proteína whey;392.9,71.4,10.7,7.1,3.6;28;1
+Flex Brands;Caseína;365.4,73.1,6.6,5,6.6;30;1
+Flex Brands;Proteína whey;410,69.4,15.8,6.3,6.3;32;1
+Flow;Proteína clear whey;344.8,75.9,10.3,0,0;29;1
+Flow;Proteína whey;355,80.6,3.2,0,3.2;31;1
+Food Strong;Proteína whey;370.6,76.5,7.6,3.8,0;34;1
+Food Strong;Proteína whey isolate;351,77.1,7.7,1.4,0;35;1
+Foodelis;Proteína whey;380.7,75.1,10.2,4.3,0.3;30;1
+Foodelis;Proteína whey isolate;355,89.2,2.2,0.6,0;30;1
+Foodin;Proteína vegetal;387,89,1,3,1;30;1
+Forza;Proteína whey;384.7,69.4,11.1,6.9,0;36;1
+Forza Whey Pro;Proteína whey;432.8,78.1,12.5,7.8,0;32;1
+Frey;Proteína whey;381.5,83.1,5.3,3.1,0;30;1
+Frey;Proteína whey isolate;380,92.7,0.8,0.7,0;30;1
+Frey Nutrition;Proteína whey isolate;380,90.4,2.6,0.9,0;30;1
+Frontrunner;Proteína clear whey;346,86,0.7,0,0;30;1
+Frontrunner;Proteína whey isolate;387,70,8,7.4,2.4;30;1
+Fuel One;Proteína whey isolate;386.6,82.4,9.2,2.1,0;34;1
+G6 Sports;Proteína clear whey;338,77.7,6.8,0,0;30;1
+G6 Sports;Proteína whey isolate;352,88,3.5,0,0;28;1
+GN;Proteína whey isolate;349,76.8,4.4,2,3.1;30;1
+GN Genetic Nutrition;Caseína;356,73.6,7.3,2.8,3.7;30;1
+GN Genetic Nutrition;Proteína whey;390,70,10.3,7,1.3;30;1
+GN Genetic Nutrition;Proteína whey hidrolizada;344,81.2,1.9,0.2,0;30;1
+GNC;Pro 100% protein;351,71.4,10,2.9,0;35;1
+Gainful;Proteína whey isolate;357.1,89.3,0,1.8,0;28;1
+Galvanize Nutrition;Caseína;353.3,73.3,11.3,1.3,0;30;1
+Gannikus;Proteína whey hidrolizada;413.3,93.3,5,2.7,0;30;1
+Gannikus Original;Proteína whey isolate;337,79.9,2.4,0.8,0;30;1
+Garden of Life;Proteína clear whey;379.3,69,17.2,3.4,0;29;1
+Gaspari Nutrition;Proteína de huevo;323.5,73.5,5.9,0,0;34;1
+Gaspari Nutrition;Proteína whey isolate;333,75.8,3,0,0;33;1
+Genetic Nutrition;Proteína clear whey;345,83,1.7,0.2,0.1;60;1
+Genius Nutrition;Caseína;357,82,3.7,1.3,0;30;1
+Genuine Health;Proteína vegetal;381,63.5,12.7,7.9,6.3;30;1
+Genuine Health;Proteína whey isolate;373.6,71.8,11.5,2.9,11.5;35;1
+Giant Eagle;Proteína vegetal;400,66.7,13.3,8.3,0;30;1
+Gigas Nutrition;Caseína;364,81.8,5.1,1.8,0.2;30;1
+Go On Nutrition;Proteína whey;375,71,6.8,5.7,0;30;1
+Go On Nutrition;Proteína whey isolate;383,76,6.8,5.7,0;30;1
+Go Power;Proteína whey hidrolizada;392,72,10.4,6.8,0;25;1
+Go Primal;Proteína whey hidrolizada;390,75.3,8,6,0;30;1
+Gogonuts;Proteína whey isolate;400,76.7,6.7,6.7,3.3;30;1
+Gold Nutrition;Caseína;350,73.3,5.7,2.7,2.3;30;1
+Gold Nutrition;Proteína vegetal;434,83,4.1,8.6,3.2;30;1
+Gold Nutrition;Proteína whey isolate;372,87,2,1.4,0;30;1
+Gold Standard;Proteína whey isolate;366.7,83.3,4.3,1.3,0;30;1
+Gold Touch;Proteína whey;432,70,13.5,10,4.2;30;1
+Gold Touch;Proteína whey isolate;412,86.7,4.6,4.6,4.1;30;1
+Gold’s Gym;Proteína whey isolate;383,81.7,10.7,1.7,0;30;1
+Granite;Proteína whey;384,68.6,13.7,6.9,2.7;36;1
+Granite;Proteína whey isolate;381,63.4,17.8,7.6,5.1;39;1
+Grupo Myo Vector;Proteína whey;393.4,82,9.8,1.6,3.3;30;1
+Gym Nutrition;Proteína clear whey;350,83.3,2.3,1.7,0;30;1
+H-E-B;Proteína vegetal;411.8,50,41.2,5.9,0;30;1
+H-E-B;Proteína whey;381,85.7,9.5,2.4,0;30;1
+HABITS;Proteína vegetal;373.3,77,6.9,5.8,3.8;30;1
+HIQ;Caseína;353,75.2,4.7,3.7,0;30;1
+HIQ! Nutrition;Proteína whey;373.3,80,3,3,0;30;1
+HIQ! Nutrition;Proteína whey isolate;347,80,2.5,2,0;30;1
+HS Hero Sport;Proteína whey isolate;376.7,90,0,1.7,0;30;1
+HSN;Proteína clear whey;346,83,2.2,0.5,0;25;1
+Hanuman;Proteína whey isolate;376,92,2.5,0.8,0;25;1
+Harder;Proteína whey;379,81.7,7.3,2.1,1.7;30;1
+Harder;Proteína whey isolate;387,87,6.6,1.3,1.2;32;1
+Healthfarm;Proteína whey;337,68,11.7,3.1,0;50;1
+Healthfarm;Proteína whey hidrolizada;360,78.1,7.9,1.1,0;32;1
+Healthfarm;Proteína whey isolate;352,78.2,6.8,1.2,0;32;1
+Healthspan Elite;Proteína clear whey;340,84,1.6,0.1,0.1;25;1
+Hector Huitzil;Proteína whey isolate;318.8,78.1,0,1.2,0;32;1
+Herbivore;Proteína vegetal;400,81,0,8.4,0;30;1
+Herbivore;Proteína whey isolate;387,78.4,0,8.1,0;31;1
+High Pro Nutrition;Proteína whey;389,76.2,6.4,6.9,0;30;1
+Hiro Lab;Proteína whey isolate;377,85,2.6,2.9,0;30;1
+Hoch Sport;Proteína whey isolate;338,78.1,5.3,0,0;32;1
+Holland & Barret;Proteína vegetal;387,80,11.5,1.5,3.7;30;1
+Holland And Barrett;Caseína;358.8,70.6,9.1,4.7,4.4;34;1
+Holland And Barrett;Proteína whey;376.7,73.3,8.7,6,2;30;1
+Hussl;Proteína vegetal;379,84.3,4.7,2,2;30;1
+Hussl;Proteína whey isolate;394.8,71.3,11.5,6.6,2.1;30;1
+Hype Sports Nutrition;Proteína whey;398.6,73.5,9.6,6.7,0;30;1
+Hype Sports Nutrition;Proteína whey isolate;366,82,5.9,1.6,0;30;1
+ISO TRIPLE ZERO;Proteína whey hidrolizada;361.3,90.3,0,0,0;31;1
+Icon;Caseína;362,73,10,2.8,0;30;1
+Icon;Proteína whey;390.6,78.1,5.9,5.6,0.6;32;1
+Iconfit;Proteína whey hidrolizada;400,92,2.4,2.4,0;30;1
+Iconfit;Proteína whey isolate;368,88.4,3.6,0.8,0;25;1
+Immortal;Proteína whey;321,70,7.4,1.3,0;30;1
+Immortal;Proteína whey isolate;375,85,2.7,2.6,0;32;1
+Immortal Nutrition;Proteína whey hidrolizada;372,75,6.4,5.5,0;32;1
+Impact;Proteína whey isolate;355,80.6,6.5,0,0;31;1
+Impact Nutrition;Proteína whey isolate;376,85,4.3,2,0;30;1
+Imtenan;Proteína vegetal;390,88,0,4,0;30;1
+InShape Nutrition;Proteína clear whey;336,79,4.6,0.6,0;30;1
+Inside Nutrition;Proteína whey isolate;359,84,1.3,1.3,0;30;1
+Inspire;Proteína whey;392.9,71.4,25,0,0;28;1
+Inspired;Proteína whey;383,67.6,9.9,6.8,0;36;1
+International Protein;Proteína whey hidrolizada;412,75.5,8.8,7.5,0;40;1
+International Protein;Proteína whey isolate;380,87.5,3.5,0.8,0.2;40;1
+Iron Brothers;Proteína vegetal;391,80.6,3.9,5.6,0;30;1
+Iron Max;Proteína whey isolate;366,82.8,5.3,0.9,0;30;1
+Iso Clear;Proteína clear whey;346,76.9,3.9,0,0;26;1
+Iso Clear;Proteína whey isolate;346.7,83.3,2.3,1.7,0;30;1
+Iso Pro Zero;Proteína whey hidrolizada;373.3,86.7,1.3,2.7,0;30;1
+Iso Pro Zero;Proteína whey isolate;380,86.7,2,2.3,0;30;1
+IsoJect;Proteína clear whey;346,76.9,3.9,0,0;26;1
+Isolean;Proteína whey;420,88.6,4.3,4.3,4.3;35;1
+Isomorph 28 APS;Proteína whey isolate;382.4,82.4,11.8,1.5,0;34;1
+Isostar;Proteína whey isolate;387,74,7.4,6,0;30;1
+Iswari;Proteína de huevo;398,76,1.3,8.5,5.9;30;1
+Jamieson;Proteína vegetal;366.7,66.7,13.3,8.3,0;30;1
+Jamieson;Proteína whey;392.9,71.4,8.9,7.1,1.8;30;1
+KFD;Proteína vegetal;351,75,3.2,4,0;30;1
+KFD;Proteína whey isolate;367,90,0,0.7,0;30;1
+KRC Nutrition;Proteína whey;375,74.8,8.7,4.6,3.7;30;1
+Kaged muscle;Proteína whey;314,67.6,4.8,2.4,0;41;1
+Kaged muscle;Proteína whey isolate;364,75.8,12.1,1.5,3;33;1
+Kaizen;Proteína vegetal;394.7,65.8,13.2,6.6,10.5;38;1
+Kaizen;Proteína whey;406,75,9.4,7.8,3.1;32;1
+Kaizen Naturals;Proteína vegetal;365.9,61,17.1,7.3,12.2;41;1
+Kiffer Labs;Proteína whey hidrolizada;333,80,0,0,0;30;1
+Kiffer Labs;Proteína whey isolate;363.6,75.8,6.1,3,3;33;1
+Kiwi Nutrition;Proteína vegetal;374,78.7,4,4,2.3;30;1
+KoRo;Proteína whey;378,75,8,5,0.5;30;1
+Kosso;Proteína clear whey;354,83.1,1.8,1.4,0;30;1
+Kosso;Proteína whey;342,67.8,6,5.8,1.5;40;1
+Kosso Nutrition;Proteína whey hidrolizada;370.2,87.5,2.3,1.3,0.4;30;1
+Kosso Nutrition;Proteína whey isolate;363.3,81.3,5.3,1,0;30;1
+Kruidvat;Proteína vegetal;409,77,4.7,7.9,4.4;30;1
+L1FT;Proteína whey;388.9,61.1,22.2,6.9,2.8;36;1
+La French Nutrition;Proteína whey;391,80,6,4.7,2.5;30;1
+La French Nutrition;Proteína whey isolate;361,88,2.2,2.1,0;30;1
+Labrada;Caseína;359,70.6,16.2,1.3,0;34;1
+Ladder;Proteína whey isolate;378,70.3,13.5,2.7,8.1;37;1
+Laperva;Proteína whey;394,78.1,6.6,5.6,0;32;1
+Leader;Proteína whey;409,76,9.4,7.1,0.1;30;1
+Leader;Proteína whey hidrolizada;340,83.3,1.7,0,0.3;30;1
+Leader Performance;Proteína clear whey;340,80,4.3,0,0;30;1
+Leader Performance;Proteína whey;410,76.7,9.3,7,0;30;1
+Leader Performance;Proteína whey hidrolizada;340,83.3,1.7,0,0.3;30;1
+Leap Nutrition;Proteína vegetal;390.7,80,3.5,6.3,0;30;1
+Leap Nutrition;Proteína whey isolate;390.7,80,3.5,6.3,0;30;1
+Lee Sport;Proteína whey hidrolizada;413.5,80,3,8,0;30;1
+Lee Sports;Caseína;369,83,3,2,0;30;1
+Lee Sports;Proteína whey;407,77,6.1,6.7,0;30;1
+Lee Sports;Proteína whey hidrolizada;399,73.7,5.8,7.9,0;30;1
+Lee Sports;Proteína whey isolate;370,86,5.3,0.9,0;30;1
+Legacy;Proteína whey;389,72.2,5.6,6.9,0;36;1
+Legion;Proteína vegetal;382,70.6,8.8,10.3,2.9;34;1
+Legit;Proteína whey isolate;362,77.2,3.7,2.5,0;32;1
+Levels;Grass fed whey;406,75,9.4,7.8,0;32;1
+Levels;Proteína vegetal;363,66,13.2,8.2,3.3;30;1
+Levron;Proteína whey;410,83.3,6,6,0;30;1
+Levron;Proteína whey isolate;351,83,2.5,1,0;30;1
+Life Pro;Proteína vegetal;368,79,5.6,2.4,0;30;1
+Life Pro;Proteína whey hidrolizada;367,84,3.5,1.4,1.6;30;1
+Life Pro Nutrition;Caseína;366,77,5.9,3.2,3.1;30;1
+Life Pro Nutrition;Proteína whey hidrolizada;363.3,80,6.7,2.3,1.7;30;1
+Lifetime;Proteína vegetal;416.7,62.5,12.5,14.6,8.3;48;1
+Like A Pro;Proteína whey;372,84.5,3.4,1.7,0;30;1
+Limitless;Proteína whey isolate;361.3,87.1,0,0,0;31;1
+Limitless Alpha;Proteína whey;353,74.9,7.2,4.8,0;33;1
+LinusPro;Proteína whey isolate;374,87,3,1.5,0;30;1
+Luxury;Proteína whey;380,88,0,1.2,2;30;1
+Luxury;Proteína whey isolate;390,90,2.7,1.3,3.7;30;1
+MATELL;Proteína whey isolate;311,71.1,2.6,0,2.6;38;1
+MRM;Proteína whey;416.7,75,16.7,4.2,8.3;24;1
+MRM;Proteína whey isolate;367,80,13.3,0,3.3;30;1
+MST;Proteína whey isolate;360,86.7,2.3,1,0;30;1
+MYPROTIEN;Proteína clear whey;338,82.2,1.8,0.2,0;24;1
+Magnum;Proteína whey;378,70.3,13.5,4,2.7;37;1
+Mammut;Proteína whey isolate;365,82,6.3,0.5,0;30;1
+Marchon;Caseína;337,65.6,11.2,2.7,2.5;30;1
+Masmusculo;Caseína;375,78,6.8,4,0;30;1
+Mattisson;Proteína whey;366.7,75,8,5,0.7;30;1
+Mattisson;Proteína whey isolate;368,93,2.5,0.3,0;30;1
+Max Muscle;Proteína whey;333.3,78.8,3,1.5,0;33;1
+Max Muscle;Proteína whey isolate;400,85.7,5.7,2.9,0;35;1
+Max Titanium;Proteína clear whey;366.7,74.1,17.4,0,0;27;1
+Maxler;Caseína;365,82,7.8,2.1,0.6;30;1
+Me:First;Caseína;358,79,4.9,2,1.9;30;1
+Me:First;Proteína whey;388,75,5.9,6.8,1.9;30;1
+Mega Plus Sport Nutrition;Proteína whey;375.5,82.3,1.8,4.4,0;30;1
+Mega Plus Sport Nutrition;Proteína whey isolate;387.2,89.6,2.4,2,0;30;1
+Meijer;Proteína vegetal;400,66.7,13.3,8.3,0;30;1
+Metalab;Proteína clear whey;358,85,4.2,0,1.2;24;1
+Mistic Labs;Proteína whey isolate;343.8,84.4,3.1,0,0;32;1
+Momentous;Proteína vegetal;367,61.2,18.3,7.6,6.1;33;1
+More Nutrition;Caseína;373.1,74.4,5.9,4.7,0;50;1
+More Nutrition;Proteína whey;365,72.9,4.7,5.1,1.6;30;1
+Msupp;Proteína whey isolate;400,85.3,5.2,4.1,0;30;1
+Mt Capra;Caseína;400,86.7,6.7,1.7,0;30;1
+Multipower;Proteína vegetal;376.7,75,4.3,5.5,5.1;30;1
+Musaking;Proteína vegetal;350,70,12.5,2.2,3.2;40;1
+Musaking;Proteína whey isolate;357.1,71.4,11.4,2.6,4;35;1
+Muscle Body Nutrition;Proteína whey;373,74.1,6.5,5.5,0;30;1
+Muscle Body Nutrition;Proteína whey isolate;400,76.7,5.3,7.3,2.3;30;1
+Muscle Core Nutrition;Proteína whey;364.5,77.4,4.8,3.9,0;30;1
+Muscle Genix;Proteína whey;395,85,10,1.7,0;30;1
+Muscle Genix;Proteína whey isolate;398,85,9.7,2.2,0;30;1
+Muscle Nation;Custard casein;355,63,13,4,5.2;40;1
+Muscle Nutrition;Proteína whey;364,75.8,12.1,3,3;33;1
+Muscle Nutrition;Proteína whey isolate;385,87,3.3,1.7,0;30;1
+MusclePharm;Caseína;344,75.9,6.2,1.9,3.1;32;1
+Muscleblaze;Caseína;358,68.6,16,2.2,1;35;1
+Muscleblaze;Proteína clear whey;349,74.1,12.5,0.3,0;27;1
+Musclesport;Proteína whey isolate;371.4,71.4,8.6,4.3,5.7;35;1
+Muscletech;Nitro tech whey;364,68.2,9.1,5.7,0;44;1
+Muscletech;Nitrotech whey;358,66.7,5.3,7.6,1.1;45;1
+Mutant;Caseína;380,69,11.4,5.7,0;30;1
+My Wellness;Proteína whey hidrolizada;392.9,78.1,5,5.9,0;32;1
+My Wellness;Proteína whey isolate;390.8,75,10.3,6.6,2.9;50;1
+MyProtein;Grass fed impact whey;363.3,83.3,5.7,1.7,0;30;1
+MyProtein;Grass fed protein;363.6,75.8,9.1,3,6.1;33;1
+MyProtein;Impact diet protein;376,82,6.1,2.2,2;30;1
+MyProtein;Pea protein;378.1,68.8,10,6.9,10;32;1
+MyProtein;Vegan protein;383.3,70,6,7.7,4.7;30;1
+MySupps;Proteína vegetal;402,81,2.7,6,0;30;1
+MySupps;Proteína whey isolate;368,87.9,2,0.9,0;30;1
+MyVegan;Clear vegan protein;357.1,71.4,14.3,0,0;30;1
+Myo Vector;Proteína whey;393.4,82,9.8,3.3,3.3;30;1
+Myogenix;Proteína whey;428.6,71.4,14.3,10.7,0;28;1
+Myogenix;Proteína whey isolate;350,62.5,10,5,0;40;1
+NLS;Proteína vegetal;378,71.6,4.8,7.3,0;30;1
+NM;Proteína whey;327.5,70,9.2,1.3,0;30;1
+NM;Proteína whey isolate;383,75,10.5,3.7,0;30;1
+NP Nutrition;Proteína whey;376.7,79,5,4.6,0;30;1
+NP Nutrition;Proteína whey isolate;376.7,92,3.7,0.7,0;30;1
+NZ Muscle;Caseína;391,80.6,7.5,4.1,0;32;1
+NZ Protein;Nz whey;413,78.7,6.7,7,0;31;1
+Naima;Proteína whey isolate;423.3,85,3.3,7.7,1.7;30;1
+Naked Nutrition;Proteína clear whey;384.6,76.9,11.5,0,0;26;1
+Naked Nutrition;Proteína de huevo;354.8,80.6,6.5,0,3.2;31;1
+Naked Whey;Proteína clear whey;360,80,8,0,0;25;1
+NamedSport;Proteína vegetal;371,81,2,4,0;30;1
+Naoskingdom;Proteína vegetal;387,88,1.5,4.7,0;30;1
+Nativ Protein;Caseína;368,81.5,6.7,1.5,0.6;30;1
+Natural Nutrients;Proteína whey isolate;373.3,88.3,1.3,1,0;30;1
+Naturalpower;Proteína clear whey;337,79,4,0.5,0;25;1
+Naturecan;Proteína whey isolate;348,80,2,2,2;25;1
+Natureletics;Proteína clear whey;342,83.6,1.1,0.1,0.1;30;1
+Natureletics;Proteína whey isolate;344,76.8,2,2.3,4.2;30;1
+Naughty Boy;Proteína de res;356.7,86.7,1.5,0,0;30;1
+Newnutrition;Proteína whey isolate;370,86.7,8,0,0;30;1
+Next Level;Caseína;353.3,80,5,1.7,0;30;1
+Next Level;Proteína whey isolate;381,91.7,1.2,1,0;30;1
+Noord Code;Proteína vegetal;388,62,19,5.3,8;30;1
+Noord Code;Proteína whey;383,76,7.6,5.3,0;30;1
+North Coast Naturals;Proteína whey;428.6,85.7,7.1,5.4,0;28;1
+North Coast Naturals;Proteína whey isolate;413.8,82.8,6.9,5.2,3.4;29;1
+North Nutrition;Proteína clear whey;365,89,0.5,0.5,0;30;1
+Nothing Naughty;Caseína;388.1,92,0,1.6,0;25;1
+Nothing Naughty;Proteína vegetal;401,69.6,20.9,8.7,0;25;1
+Novoma;Proteína whey;366.7,80,7.3,1.7,0;30;1
+Now Sports;Caseína;375,79.2,4.2,2.1,0;24;1
+NuAge;Proteína whey;371.4,77.1,8.6,4.3,0;35;1
+NuAge;Proteína whey isolate;371.4,88.6,1.4,1.4,0;35;1
+NuclearGen;Proteína whey isolate;364.4,83.6,2.5,1.3,0;30;1
+Number one;Proteína whey;396.5,84.6,8.3,2.6,0;30;1
+Number one;Proteína whey isolate;380.1,90,2.2,1.2,0;30;1
+Nutrabay;Caseína;367,77.1,10,2,0;35;1
+Nutrabox;Proteína vegetal;359.6,81.1,7.6,0.5,0;37;1
+Nutrabox;Proteína whey;394.6,73,11.9,6.4,2.7;37;1
+Nutrabox;Proteína whey isolate;402,81.8,10.6,3.6,0;33;1
+Nutramerican Pharma;Proteína whey;300,65.4,3.9,2.3,0;26;1
+Nutramerican Pharma;Proteína whey isolate;357.7,76.9,4.6,2.7,0.4;26;1
+Nutraone;Caseína;344,71.9,9.4,3.1,3.1;32;1
+Nutraone;Proteína whey;385.8,71.2,11.9,5.9,0;30;1
+Nutraone;Proteína whey isolate;347,78.9,6.3,1.6,0;32;1
+Nutrex;Proteína whey isolate;363.6,75.8,9.1,6.1,3;33;1
+Nutri&Co;Proteína vegetal;388,60,25,8.2,13;25;1
+Nutriathletic;Proteína whey;373,78,7.2,2.9,0;30;1
+Nutricost;Proteína de res;344.8,69,13.8,5.2,6.9;29;1
+Nutricost;Proteína whey hidrolizada;361.1,69.4,8.3,4.2,2.8;36;1
+Nutrimuscle;Native micellar protein;360,78.2,8.3,1.4,0;30;1
+Nutrimuscle;Proteína whey hidrolizada;366,80,8,1.5,0;15;1
+Nutripure;Proteína whey;373,80,13,0.1,0;30;1
+Nutrisport;Proteína vegetal;360,48.3,31.7,3.2,5.5;60;1
+Nutritech;Proteína vegetal;364.5,78,3,4,0;32;1
+Nutrition;Caseína;352,81,3.9,1.5,0;30;1
+Nutriversum;Caseína;413.3,73.3,13.3,7.7,0;30;1
+Nutriworks;Proteína de huevo;343,82,0.9,0.8,2.5;30;1
+Nutriworks;Proteína vegetal;366.7,90,1.2,0.4,0.5;30;1
+Nutriworks;Proteína whey;390,73.3,12,5.7,0.3;30;1
+Nutriworks;Proteína whey isolate;380,85,1.7,3.4,0;30;1
+Olimp Sport Nutrition;Proteína clear whey;305.7,71.4,2,0,0;35;1
+Olimp Sport Nutrition;Proteína whey isolate;352,86,1,0.5,0;30;1
+Only What's Needed;Proteína whey isolate;363.4,77.4,7.6,1.8,0.5;31;1
+Optimize Nutrition;Proteína whey isolate;351,82,1.2,1.5,2.3;30;1
+Optimize Sports Nutrition;Proteína whey isolate;369,89.8,0.6,0.9,0;30;1
+Optimum Nutrition;100% gold standard protein;353.3,83.3,3.3,0,0;30;1
+Optimum Nutrition;Gold standard 100% protein;377,70,10.5,5.2,0;34;1
+Orgain;Proteína whey;382.4,73.5,5.9,5.9,0;34;1
+Orgainic;Proteína vegetal;388,59,25,4.7,6.6;30;1
+Organika;Proteína de res;333.3,70.8,4.2,4.2,0;24;1
+Organika;Proteína whey;346.2,76.9,11.5,0,0;26;1
+Osmo pharma;Proteína whey;357.1,82.1,7.1,3.6,0;28;1
+Osmo pharma;Proteína whey isolate;352.1,88,3.5,0,0;28;1
+OvoProt;Proteína de huevo;381,83.1,11.1,0.8,0;30;1
+OvoProt;Proteína whey hidrolizada;378,90.2,4.2,0,0;30;1
+PE Nutrition;Proteína whey isolate;360,70,9.7,5,0.7;30;1
+PEScience;Proteína vegetal;354.8,64.5,12.9,3.2,3.2;31;1
+Peak Active;Proteína vegetal;317,76,3,0.2,0;30;1
+Peak Performance;Caseína;360,80,5.7,1.7,0;30;1
+Peak Performance;Proteína clear whey;336.7,83.3,1.7,0.3,0;30;1
+Per4m;Advanced whey;373.3,70,10.7,5.3,2;30;1
+Perfect Sports;Diesel new zealand protein;333,86.7,0,0,0;30;1
+Perfect Sports;Diesel new zealand whey;371.4,68.6,11.4,5.7,0;35;1
+Performance Inspired;Proteína whey;350,62.5,25,2.5,12.5;40;1
+Performance Nutrition;Caseína;370,80,8.3,0,0;30;1
+Performance Science Nutrition;Caseína;358.1,77.4,8.1,1.9,0;31;1
+Performance Science Nutrition;Proteína whey isolate;327.3,81.8,0,0,0;33;1
+Personal protein;Proteína whey;390,81.2,4,6.9,0.9;30;1
+Personal protein;Proteína whey isolate;366,91.9,2.5,0.3,1.1;30;1
+PhD;Proteína clear whey;350,83.3,2.3,0,0;30;1
+PhD;Proteína whey isolate;350,83.3,3.3,0,0;30;1
+PhD Intelligent Nutrition;Proteína clear whey;350,83.3,1.7,0,0;30;1
+PhD Nutrition;Proteína vegetal;374,78,9.6,3.8,1.8;25;1
+Phat Muscle Project;Proteína whey;384.7,79.3,7.9,4,4;25;1
+Planet Nutrition;Proteína whey;394.7,60.5,28.9,4.2,0;38;1
+Planet Nutrition;Proteína whey isolate;356.4,89.1,0,0,0;30;1
+Pn;Proteína whey isolate;365,85.5,3.2,1.1,0;30;1
+Poleosport;Caseína;360,80,4.7,1.7,0;30;1
+Poleosport;Proteína whey;386.7,73.3,6.7,6.7,0;30;1
+Polleo Sport;Me first protein;357,83.3,1.7,1,0;30;1
+Post;Proteína whey;366.7,83.3,3.3,1.7,0;30;1
+Post;Proteína whey hidrolizada;366.7,83.3,3.3,0,0;30;1
+Post;Proteína whey isolate;366.7,83.3,3.3,0,0;30;1
+Power Life;High impact protein;336.1,63,16.8,4.2,4.2;24;1
+Power Life;Proteína vegetal;336.1,63,16.8,4.2,4.2;24;1
+Power Nutrition;Proteína whey;398,77.2,8.4,6.2,0;30;1
+Power Nutrition;Proteína whey isolate;357,85,3.9,2.1,0;30;1
+Powerfood;Proteína vegetal;377,70,10,5.5,7.6;30;1
+Powerful Progress;Caseína;354,82.2,4.7,1.7,0;30;1
+Powerstar Food;Proteína vegetal;373,88.2,0.9,0.9,0;30;1
+Powerstar Food;Proteína whey;385,82.8,3.8,3.2,0;30;1
+Powerstar Food;Proteína whey hidrolizada;363.3,90.4,0,0,0;30;1
+Precision;Caseína;323.5,73.5,5.9,1.5,2.9;34;1
+Precision;Proteína whey isolate;375,92.5,0,0.8,0;40;1
+Precision Engineered;Caseína;355,80.6,3.2,0,0;31;1
+Precision Protein;Proteína whey;406.2,78.1,6.2,6.2,0;32;1
+Precision Protein;Proteína whey hidrolizada;406,78.1,6.2,6.2,0;32;1
+Premier;Proteína whey;365.9,73.2,9.8,4.9,2.4;41;1
+Premier;Proteína whey isolate;387,91,2.8,1.3,0;30;1
+Premium Nutrition;Proteína whey;400,76.7,14,4,0;30;1
+Premium Source;Proteína whey;388.5,88.4,2.8,3.1,0;30;1
+Premium Source;Proteína whey isolate;389,88.3,2.8,3.1,0.1;30;1
+President's Choice;Proteína whey;354.8,80.6,6.5,1.6,3.2;31;1
+Primal;Proteína de res;355.9,85.3,2,0,0;30;1
+Pro Fuel;Proteína clear whey;311.1,55.6,6.1,2.8,0;18;1
+Pro Fuel;Proteína vegetal;372,86,1.2,2.3,1.2;30;1
+Pro Nutrition;Proteína vegetal;356.4,85.5,0.3,0.5,2;30;1
+Pro Nutrition;Proteína whey hidrolizada;345.3,83,1,2,3;30;1
+Pro Pharma;Proteína whey;369,78,4.8,4.2,0;30;1
+Pro Pharma;Proteína whey isolate;399,86,7.3,2.9,0;30;1
+Pro Series;Proteína whey;366.7,80,3.7,4,0;30;1
+Pro body;Proteína clear whey;400,75.1,14.7,4.5,0;33;1
+Pro body;Proteína whey;394,73.5,14.4,4.7,0;34;1
+ProAction;Proteína whey hidrolizada;376,71,5.9,7.5,0;30;1
+ProActive;Proteína whey;379,78,8.1,3.7,0;30;1
+ProActive;Proteína whey hidrolizada;432,89,4.8,6.5,0;30;1
+ProDough;Proteína whey isolate;352.9,73.5,11.8,1.5,0;34;1
+ProHD;Proteína whey;337,79.4,3.2,0,0;32;1
+ProHD;Proteína whey isolate;367,80.4,9.7,0.6,1.6;31;1
+ProScience;Proteína vegetal;351,71.4,0,6.6,0;35;1
+ProScience;Proteína whey;369.7,78.8,5.5,3.6,0;33;1
+Probiotica;Proteína whey isolate;363.3,86.7,4.3,0,0;30;1
+Professional Whey;Caseína;357,81.7,4.7,1.3,0;30;1
+Professional Whey;Proteína vegetal;381,91.2,1,3.1,4.3;30;1
+Prolabs;Proteína vegetal;371,88,1.5,1.4,0;30;1
+Proline;Proteína whey;371,84,3.2,2.4,0;30;1
+Prom-In;Proteína whey hidrolizada;395,77,6.6,7.8,0;30;1
+Promix;Proteína de res;418,96.5,0,1.6,0;31;1
+Promix;Proteína vegetal;371,80.6,6.5,0,3.2;31;1
+Promix;Proteína whey hidrolizada;432,81.1,5.4,5.4,0;30;1
+Proteika 4U;Proteína whey;400,76.7,10,3.3,0;30;1
+Proteika 4U;Proteína whey isolate;387.1,74.2,9.7,3.2,0;30;1
+Protein A Co;Caseína;360,81,4.5,1.5,0;30;1
+Protein A Co;Cfm whey;390,77.4,5.3,6.1,0;30;1
+Protein Dynamix;Proteína clear whey;340,84,5.2,0.4,0;25;1
+Protein Dynamix;Proteína whey;386,76,5.2,6.6,2;50;1
+Protein Dynamix;Proteína whey isolate;348,83,4.7,0.2,0;30;1
+Protein Factory;Proteína whey;380,80,4.8,4.4,0;25;1
+Protein Factory;Proteína whey isolate;396.9,80.9,7.3,5.5,2.1;33;1
+Protein Source;Proteína whey;368.4,60.5,21.1,5.3,0;38;1
+Protein Works Nutrition;Caseína;353.3,80,5.7,1.3,0;30;1
+ProteinCo;Caseína;361.1,90.3,0,0,0;29;1
+ProteinCo;Proteína whey isolate;331.6,63.2,17.1,3.9,0;38;1
+Proteini.si;Proteína clear whey;379,83,10,0.5,0;25;1
+Proteini.si;Proteína vegetal;397,71,6.4,9.3,0;30;1
+Proteinocean;Proteína vegetal;405,80,4,7.3,0;25;1
+Protella;Proteína whey isolate;376.7,90,0.9,1.7,0;30;1
+Proteus;Proteína whey isolate;360,83.3,4,1.3,0;30;1
+Prothin;Proteína whey isolate;359,78.1,3.1,1.6,3.1;32;1
+Protien Works;Proteína whey isolate;368,88,4.4,0.4,0;25;1
+Protyze;Proteína whey isolate;336.8,78.9,5.3,0,0;38;1
+Protéine Work;Proteína whey;377,74,8.5,5.3,0;30;1
+Protéine Work;Proteína whey isolate;365,89,4,0.2,0.2;25;1
+Prozis;Clear whey;364,80,10,0,0;25;1
+Prozis;Real whey 100%;370,73,6.1,5.9,0;30;1
+Prozis;Real whey 100% whey;413,79,11,6,0;30;1
+Prozis;Supreme whey;376,80,5.9,3.5,0.9;30;1
+Prozis;Xtreme casein;361,76,9.8,2,0;30;1
+Puls Nutrition;Caseína;364,69,14.3,1.5,0.6;30;1
+Pulver;Proteína vegetal;395,85,14,0,0;40;1
+Pulver;Proteína whey;377.5,72.5,15,5,2.5;40;1
+Pure;Caseína;370,90.4,1.5,1.5,0;27;1
+Pure;Proteína clear whey;344.2,86.6,1.8,0.1,0;25;1
+Pure;Proteína de res;404.3,91.3,1.3,3.3,2;30;1
+Pure AM Nutrition;Proteína clear whey;357,86,3.2,0,0;25;1
+Pure AM Nutrition;Proteína whey;390,76.7,8,5.7,0;30;1
+Pure Choice Farms;Cold filtered protein;362.2,75.7,9.7,1.4,4.3;37;1
+Pure Choice Farms;Proteína whey;362,75.7,9.7,1.4,0;37;1
+Pure Gold Protein;Compact whey;422,78.1,15.6,4.7,0;32;1
+Pure Gold Protein;Proteína vegetal;422,78.1,15.6,4.7,0;32;1
+Pure Life Nutrition;Proteína whey isolate;347.8,84.6,0,1,0;38;1
+Pure Nutrition;Proteína whey hidrolizada;366.7,77,4.3,4.3,0;30;1
+Pure Product;Proteína whey;404,80,7.2,6,0;30;1
+Pure Vita Labs;Proteína whey;342.1,52.6,28.9,3.9,2.6;38;1
+Pure-Product Australia;Proteína whey hidrolizada;366.5,90,1,1,0;33;1
+Purist;Proteína whey;366.7,83.3,3.3,3.3,0;30;1
+Purition;Caseína;371,91,0,0,0;25;1
+Puro;Proteína vegetal;400,70,10,8.3,0;30;1
+QLF;Proteína whey isolate;360,82,4.4,0.6,0;30;1
+QNT;Proteína vegetal;386,76,9,5.8,3.1;30;1
+QNT LIIFE;Proteína vegetal;405,70.2,10.8,6.4,0;20;1
+QNT Life;Proteína vegetal;370,71.8,4.9,6.4,0;20;1
+R1 Protein;Proteína whey;349,79.4,9.5,1.6,3.2;32;1
+R1 Protein;Proteína whey isolate;354.8,80.6,6.5,0,0;31;1
+RYSE;Proteína whey isolate;344.8,75.9,3.4,0,0;29;1
+Radix;Proteína vegetal;421,73.5,11.8,8.8,2.9;34;1
+Raw Nutrition;Proteína whey;358.1,68.9,13.8,2.8,1.4;36;1
+Real Food Source;Proteína vegetal;381,83.7,1.1,4.5,0.7;30;1
+Realsupps;Proteína whey isolate;373.3,85,2.7,2.6,0;30;1
+Reckful;Proteína whey isolate;382.1,80,3.9,3.2,0;30;1
+Red X Lab;Proteína whey isolate;366.7,81.8,3,3,0;33;1
+Red support;Proteína whey;390,70,14.3,5.9,0;30;1
+Reflex Nutrition;Proteína clear whey;363.3,73.3,17.3,0,0;30;1
+RheinNatur;Proteína vegetal;411,80,0.5,9.5,0;30;1
+RheinNatur;Proteína whey;370,91,3.1,0.5,0;30;1
+Ripped Up Nutrition;Proteína whey;384.8,72.7,13,3,0.6;33;1
+Ripped Up Nutrition;Proteína whey isolate;352,81.8,3.9,2.9,0.3;33;1
+Riser Nutrition;Proteína clear whey;347,82,1.1,0.1,0;25;1
+Riser Nutrition;Proteína whey isolate;380,80,4,5.3,1.3;30;1
+Rivalus;Caseína;344,75,9.4,1.6,0;32;1
+Rocka Nutrition;Caseína;363.3,85.7,2.7,1,0;30;1
+Rocka Nutrition;Proteína de huevo;375,67,7.3,7.2,6.6;30;1
+Rocka Nutrition;Proteína whey isolate;364,86,3.7,0.9,0;30;1
+Rocketeer;Proteína whey isolate;378.4,75.7,13.5,2.7,0;37;1
+Rule 1;Proteína whey hidrolizada;393.4,82,6.6,3.3,0;30;1
+Rule 1;R1 protein whey;360,82,3.3,3.3,0;30;1
+Rule 1 Protein;Proteína whey;367,83.3,3.3,0,0;30;1
+Rule 1 Protein;Proteína whey hidrolizada;361,82,3.3,3.3,0;30;1
+Rule 1 Protein;Proteína whey isolate;367,83.3,6.7,0,0;30;1
+Rule 1 Proteins;Caseína;364,75.8,9.1,3,0;33;1
+Rule One;Caseína;349.2,79.4,6.3,1.6,3.2;32;1
+Rule One Proteins;Caseína;364,75.8,6.1,3,0;33;1
+Rühls Beste;Proteína whey;378,75.1,5.9,5.9,0;30;1
+Rühls Bestes;Clear whey protein;348,87,0.2,0.1,0;30;1
+Rühls Bestes;Whey protein isolat zero;368,91,0.5,0.8,0;30;1
+Rührschüssel Bestes;Proteína whey;371,81,2.6,2.5,0;30;1
+Rührschüssel Bestes;Proteína whey isolate;368,92,0.5,0.3,0;30;1
+S Supplement;Proteína whey;410,73.3,12.7,7.7,0.3;30;1
+SAN;Caseína;423,67,14.7,10.7,2.7;37;1
+SAN;Proteína whey isolate;394.7,88.8,3.3,3.3,0;30;1
+SD Nutrition;Proteína whey isolate;375,90.6,3.1,0,0;32;1
+SFD;Proteína whey;403.3,70,15,6.7,0;30;1
+SFD;Proteína whey isolate;380,86.7,2,3,0;50;1
+SFD Nutrition;Proteína whey;379,80,5.6,4.1,0;30;1
+SO Nutrition;Proteína clear whey;379,90,0.6,1.8,0;30;1
+SPARTAN;Proteína whey hidrolizada;393.6,86,11.2,1,0;30;1
+SRS Muscle;Proteína clear whey;343,83.5,1.4,0.2,0;30;1
+SRS Muscle;Proteína whey;374,70.4,6.2,7,0;50;1
+SRS Muscle;Proteína whey isolate;368,85.8,1.4,0.8,0;30;1
+SSN;Caseína;347,76.7,6.7,3.3,0;30;1
+STC;Caseína;360,80,7.2,0.8,1.2;25;1
+STC;Proteína vegetal;322,64,11,2.1,7.8;30;1
+Saiyan Labz;Proteína whey;391.4,78.9,9.9,3.3,0;30;1
+Sana wey;Proteína whey isolate;367,80,3.4,3,2.2;30;1
+SbN;Proteína whey;393.3,88.7,6.7,1.7,0;30;1
+Schinoussa;Proteína vegetal;433.3,66.7,26.7,6.7,20;30;1
+Schinoussa;Proteína whey;366.7,83.3,3.3,1,0;30;1
+Sci-Muscle;Proteína whey hidrolizada;394,78,7.9,5.9,2.2;30;1
+SciTech Nutrition;Proteína whey;376,73,9,5.7,0;30;1
+SciTech Nutrition;Proteína whey isolate;380,84,6.4,2,0;25;1
+Scientific nutrition;Caseína;341,71,4.9,3.3,0;30;1
+Scientific nutrition;Proteína whey;422.1,76,8.1,9.5,0;50;1
+Scimx;Proteína whey hidrolizada;395.6,77.8,11.1,6.9,1.1;45;1
+Scitec Nutrion;Caseína;357,76.7,7,2,0;30;1
+Scitec Nutrion;Proteína clear whey;347,81,3.3,0.5,0;50;1
+Scitec nutrition;Proteína de res;400,80,3.7,6.3,0;30;1
+Scorpion;Caseína;373,72.2,7.5,5.6,0;32;1
+Scorpion Supplements;Proteína clear whey;377,92,2,0,0;25;1
+Self;Proteína clear whey;352,88,0,0,0;25;1
+Self;Proteína vegetal;370,90,1.5,0.4,0.5;30;1
+Self Nutrition;Proteína whey;380,84,4,3,0;30;1
+Self Omnibutrition;Proteína whey;400,75,13,3.5,1.3;40;1
+Self Omnibutrition;Proteína whey isolate;380,90,1.3,1,0;30;1
+Self Omninutrition;Proteína whey isolate;380,90,1.3,1.4,1.3;30;1
+Shark Pro;Proteína de res;365.7,91.4,0,0,0;35;1
+Simply;Proteína whey;382,73.5,8.8,5.9,0;34;1
+Simply;Proteína whey isolate;367,83.3,3.3,0,0;30;1
+Six Star Nutrition;Proteína whey;361.7,63.8,17,5.3,0;47;1
+Six Star Nutrition;Proteína whey isolate;368.4,78.9,5.3,3.9,0;38;1
+Smart Protein;Proteína whey isolate;383.3,79.3,9,3.7,0;30;1
+Smartsupps;Caseína;348.9,77,10,1.5,0;30;1
+Smile Labs;Proteína whey;418.3,80,13.3,5,0;30;1
+Smile Labz;Proteína whey;410.2,80,5,7.8,0;30;1
+Sponser;Caseína;337,71,4.5,3,3.9;30;1
+Sporter;Proteína de res;350,88,0,0,0;30;1
+Sportlife;Proteína whey isolate;363,86,2,1.3,0;30;1
+Sportness dm;Proteína vegetal;385.7,78.6,2.9,6.8,1.1;30;1
+Sportness dm;Proteína whey;370,80,5.9,2.9,0;30;1
+Sports Factory;Proteína vegetal;365,80,4.2,2.5,2.9;25;1
+Sprouts Farmers Market;Proteína vegetal;382.4,62.5,18.8,7.8,5.9;34;1
+Sprouts Farmers Market;Proteína whey isolate;367,86.7,0,0,0;30;1
+Squad nutrition;Proteína whey;376.7,70,8.3,6,0;30;1
+Squad nutrition;Proteína whey isolate;360,83.3,5,1.4,0.5;30;1
+Starlabs Nutrition;Proteína whey;403.3,82.7,5.7,5,0.3;30;1
+Starlabs Nutrition;Proteína whey isolate;360,86.4,2.6,0.4,0.1;30;1
+Stc nutrition;Caseína;360,80,9.1,0.9,0;30;1
+Stc nutrition;Proteína whey isolate;341,50,32.5,0.2,4.7;25;1
+Stillmass;Caseína;359,80.1,5.8,1.2,0;25;1
+Stillmass;Proteína vegetal;388,88.5,4.2,1.6,1.9;25;1
+Sunday Natural;Proteína vegetal;367,78,7.6,1.8,4.1;30;1
+Sunday Naturals;Proteína vegetal;370,71.8,4.3,5.8,11.1;30;1
+Sunday Naturals;Proteína whey isolate;354,73,11,3.3,1.7;30;1
+Superior 14;Caseína;406.7,76.7,12,7.7,0;30;1
+Superior 14;Proteína whey isolate;383,76,15,2,0;30;1
+Superphysique Nutrition;Proteína vegetal;405,76.6,4.4,8.4,5.7;40;1
+Superphysique Nutrition;Proteína whey;349,73.2,3.3,4.8,0.1;40;1
+Superset;Proteína vegetal;392,68,9.9,8.1,0;30;1
+Superset Nutrition;Caseína;360,76.7,8,2.3,0;30;1
+Supplementler;Caseína;370,73.3,10,3.3,0;30;1
+Supplementler;Proteína whey hidrolizada;354,80,3.8,1.8,0;30;1
+Supplementler Nutrition Company;Proteína whey isolate;363.3,86.7,2,1.7,0;30;1
+Supptrue;Proteína whey;391,90,3,1,0;30;1
+Supreme Nutrition;Proteína whey;400,75,10.5,7.5,1;40;1
+Svenskt Kosttillskott;Core whey;391,80,6,5,0.8;33;1
+Svenskt Kosttillskott;Proteína clear whey;368,92,0.4,0,0.4;25;1
+Swedish Supplement;Proteína whey;383,71,8.7,6.9,2.4;33;1
+Swedish Supplement;Proteína whey isolate;343,83.1,2.9,1,0;30;1
+Swedish Supplements;Proteína whey isolate;353,89,2.4,0.3,0;35;1
+Switch;Proteína de huevo;333.3,82.7,0.7,0,0;15;1
+Switch;Proteína whey isolate;370.2,81.3,8.5,1.2,0;30;1
+Sync;Proteína vegetal;412,76.6,6.7,5.7,9.2;30;1
+Sync;Proteína whey;412,76.6,6.7,5.7,9.2;30;1
+Syntrax;Caseína;345,69,17.2,0,0;29;1
+Syntrax Nectar;Proteína whey;357,82.1,3.6,0,0;28;1
+Syntrax Nectar;Proteína whey isolate;321,82.1,0,0,0;28;1
+THP;Caseína;353.3,76.7,7.7,1,0;30;1
+THP;Proteína whey;373.3,67.7,11,5.7,2.7;30;1
+Taha;Proteína whey isolate;351,81.1,5.4,0,0;37;1
+Tall;Proteína vegetal;400,90,1,4,0;30;1
+Tall;Proteína whey isolate;370,76,11,2.2,0;30;1
+Tesla;Caseína;405,77,11,5.9,0;30;1
+Tesla;Proteína whey hidrolizada;386,90,1.8,2.1,0;34;1
+Tesla;Proteína whey isolate;376,86,3.1,1.9,0;30;1
+Tesla Sports Nutrition;Proteína whey hidrolizada;391.5,90,1.8,2.1,0;30;1
+The Bulk Protein Company;Proteína vegetal;336.9,71.3,6.5,2.5,13.7;30;1
+The Bulk Protein Company;Proteína whey;380,80.9,12.5,0.7,0.4;30;1
+The Health Project;Caseína;353.3,77.7,7.7,1,0;30;1
+The Health Project;Proteína whey;363.3,71,11,4,0;30;1
+Thrive;Proteína whey;367.6,79.4,8.8,2.9,5.9;34;1
+Titan;Proteína whey isolate;354,84,0.4,0.6,0;25;1
+Titan Nutrition;Caseína;345,69,13.8,1.7,3.5;29;1
+Titan Nutrition;Proteína clear whey;333,81.5,0,0,0;27;1
+Tommi Nutrition;Proteína whey isolate;356,83,2.1,1.2,0;30;1
+Tommy Nutrition;Proteína de huevo;340,84,0,0,1.3;30;1
+Top Athlete;Proteína whey;424.2,79.7,5.5,5.5,0;30;1
+Topformula;Caseína;374,84,3.9,3.3,0;30;1
+Topformula;Proteína whey;383,75,4.8,7.1,0;30;1
+Trader Joe's;Proteína vegetal;382.4,58.8,23.5,5.9,0;30;1
+Trader Joe's;Proteína whey;400,64,20,6,0;30;1
+Tranont;Proteína clear whey;354.3,78.7,7.9,0,0;25;1
+Tranont;Proteína whey;357.1,79.4,7.9,0,0;25;1
+Trec Nutrition;Proteína whey hidrolizada;403.3,90,8,1.3,0;30;1
+True Athlete;Proteína whey isolate;371.4,80,5.7,1.4,2.9;35;1
+True Nutrition;Grass fed protein;382.4,70.6,11.8,5.9,2.9;34;1
+True Protein;Caseína;341,73,9,2.3,6.3;30;1
+True Protein;Proteína whey;387,73.3,10.3,6.3,6;30;1
+Trunativ;Proteína whey isolate;377.1,86.9,3.1,2,0;35;1
+Tryall;Proteína whey;400,72,16,6,0;30;1
+Tryall Impact;Proteína whey isolate;372.6,80,9.7,5.4,0;30;1
+Tsunami;Proteína whey isolate;373.3,89.3,1.2,1,0;30;1
+Tsunami Nutrition;Caseína;390,80,6.3,5,0;25;1
+Tsunami Nutrition;Proteína whey hidrolizada;374,87.9,2,1.5,0;30;1
+Two Toned;Proteína whey;380.3,84.1,6.7,3.4,3.4;30;1
+Two Toned;Proteína whey hidrolizada;393.5,81.6,9.6,3.2,3.2;31;1
+UNL;Proteína whey;377,76.7,7.7,4.7,0;30;1
+UPN;Proteína whey;376.6,54,34,2.9,0;35;1
+USN;Caseína;382,79.1,6.2,1.9,0.3;32;1
+Ultimate;Proteína vegetal;387.6,85,2.9,4,2.7;30;1
+Ultimate Nutrition;Proteína whey isolate;437.5,65.6,21.9,9.4,0;32;1
+Ultora;Proteína clear whey;390,77,9.7,4.7,0;30;1
+Underlabz;Proteína whey hidrolizada;400,78.1,9.1,5.6,0;32;1
+Unisupps;Proteína whey isolate;366,85.5,2.5,0.8,0;30;1
+Unity;Proteína whey isolate;300,75,0,0,0;36;1
+V Nutrition;Caseína;347,77.7,4,2,2.3;30;1
+V Nutrition;Proteína vegetal;361,87.6,1.2,0.4,0;30;1
+VNM;Proteína whey;380,70.3,15.7,4,0;30;1
+VNM;Proteína whey hidrolizada;347,86.3,3,0,0;30;1
+VPA;Caseína;377,78.7,3,5,0;30;1
+VPA Australia;Caseína;387,79.1,5.6,4.9,0;30;1
+Valuelab;Caseína;361,75,9,2.6,0;30;1
+Vast;Proteína vegetal;420,77.4,10.5,8.8,0;32;1
+Vectorlabs;Proteína whey isolate;364,75.8,12.1,1.5,0;33;1
+Viking Force;Proteína whey;363.3,69.7,11,4.7,0;30;1
+Viking Force;Proteína whey isolate;371,89.6,1.2,0.6,0;50;1
+Vilgain;Grass fed protein;389,76,7.3,6.1,0;30;1
+Vilson;Proteína whey;400,60,22.3,8,0;35;1
+Vilson;Proteína whey isolate;428.6,57.7,19.7,13.1,0;35;1
+Vita Plus;Proteína clear whey;311.1,74.1,3.7,0,0;27;1
+Vita Plus;Proteína whey isolate;393.9,81.8,4.5,4.5,0;33;1
+Vitabolic;Caseína;357,75.7,8.3,2.1,0;30;1
+Vitabolic;Proteína whey hidrolizada;387,70,13,6.7,1;30;1
+Vitakruid;Proteína clear whey;345,81,1.3,0.1,0;30;1
+Vitakruid;Proteína vegetal;408,78,8.3,8,4.7;30;1
+Vital Nutrition;Proteína vegetal;402,73.3,5,8.7,5.1;30;1
+Vitality Line;Proteína whey;375,78,6.6,3.9,0.5;30;1
+Vitalura Labs;Proteína whey;379,75.8,12.1,3,0;33;1
+Vitalura Labs;Proteína whey isolate;364,75.8,12.1,1.5,3;33;1
+Vitanas;Proteína de res;366.7,83.3,3.3,0,10;30;1
+Vitastrong;Proteína whey isolate;352.9,79.4,2.9,1.5,0;34;1
+Vitobest;Caseína;356.7,83.3,3.7,1,0;30;1
+Vplab;Proteína vegetal;367,71.3,7.7,4.8,4.1;30;1
+WHEYD;Proteína vegetal;407,71.4,8.3,8.1,0;30;1
+WHYsport;Proteína whey hidrolizada;384,88,1.8,2.4,1.5;15;1
+WINFORCE;Caseína;373.3,86.7,1.7,1.7,0;30;1
+WINFORCE;Proteína whey isolate;375,90,0.8,1.3,0;35;1
+Watt Nutrition;Proteína vegetal;384,90,3.7,1,0;30;1
+Way Better;Proteína clear whey;332,84,1.2,0,0;25;1
+Way Up;Proteína whey isolate;353,82,1.2,0.8,7.3;25;1
+Weider;Proteína whey hidrolizada;393.3,83.3,5.3,1.3,0;30;1
+WellMix;Proteína clear whey;347,81,3.4,0,0;30;1
+WellMix;Proteína vegetal;372,79,4.6,3.5,2.4;20;1
+Welltech;Proteína whey;406,80,7,7,0;30;1
+Welltech;Proteína whey isolate;370,87,3,1,0;30;1
+Wfn;Proteína whey isolate;372,88.9,2,1,0;30;1
+Whey Labs;Proteína whey;387,80.6,6.5,4.8,3.2;31;1
+Whey Ner Isolate MDN;Proteína whey;375,90,1.6,1.3,0;30;1
+Whey everyday;Proteína whey isolate;359,64.1,12.8,5.1,0;39;1
+White Knight;Proteína whey;396,86,4.6,3.5,0;30;1
+White Knight;Proteína whey isolate;381.2,90.6,2.2,0.9,0.3;32;1
+Whole Foods Market;Proteína vegetal;397.1,86.6,3.6,3.6,0;28;1
+Whole Foods Market;Proteína whey;400,72.7,7.3,9.1,0;30;1
+Whole Foods Market;Proteína whey isolate;400,83.3,10,0,0;30;1
+Wicked Protein;Clear whey isolate;339,82.1,3.6,0,0;28;1
+Winkler Nutrition;Caseína;354,77.5,8.7,1.6,0;30;1
+Wisehealth;Proteína whey isolate;370.6,82.4,10.3,1.5,0;34;1
+Women's Best;Clear whey;366,86,2.2,0.4,0;30;1
+X-Gear;Proteína whey;406.4,70.8,18.1,5.6,2.2;30;1
+XLNT;Proteína clear whey;320,80,0.4,0,0;25;1
+XLNT;Proteína whey;320,80,0.4,0.4,0;25;1
+XPro;Proteína whey;390,83.3,6.7,3.3,6.7;30;1
+XPro;Proteína whey isolate;370,83.3,6.7,3.3,6.7;30;1
+XS;Proteína whey hidrolizada;338,73,2,3.2,3;30;1
+XXL Nutrion;Caseína;367.5,88,3,1,0.5;40;1
+XXL Nutrion;Proteína whey;386.7,80,6,5.7,1.7;30;1
+XXL Nutrion;Proteína whey isolate;365,89.4,3.9,0.3,1.5;30;1
+XXL Nutrition;Clear whey;349,84.2,4.6,0.1,0.4;25;1
+Xcore;Proteína whey isolate;367,86,2.3,1.5,0;30;1
+Xplosiv;Proteína whey;409,79.7,7.3,6.3,0;30;1
+Xtend;Proteína whey isolate;342.9,71.4,11.4,2.9,0;35;1
+Xxl;Proteína whey hidrolizada;359,85.9,2.8,2.6,0;30;1
+Yamamoto;Proteína whey hidrolizada;340,80,1.7,1.3,16.7;30;1
+Yamamoto Nutrition;Caseína;343,75,3.2,2.4,0;30;1
+Yamamoto Nutrition;Proteína whey hidrolizada;420,86,8.6,1.8,0;30;1
+Zec+;Caseína;360,80.7,6,1.3,0;30;1
+Zec+ Nutrition;Caseína;361,76.4,6.6,1.9,2.4;30;1
+Zec+ Nutrition;Proteína vegetal;365,73.6,8.2,3.2,4;30;1
+Zec+ Nutrition;Proteína whey hidrolizada;362,75.1,11,0.7,0;30;1
+Zumub;Zero whey;364,84,2.6,1.9,0.6;30;1
+allfitnessfactory.de;Proteína vegetal;362.9,88.5,1.1,0.5,0;25;1
+betterprotein;Proteína clear whey;353,82,3.1,1.4,0;30;1
+dm;Proteína vegetal;360,75,4,4,3.9;30;1
+dm Sportness;Proteína vegetal;360,75,4,4,3.9;30;1
+elevenfit;Proteína whey hidrolizada;344,82,1.4,1.8,0;30;1
+elevenfit;Proteína whey isolate;344,82,1.4,1.8,0;30;1
+fit&pro;Proteína vegetal;403.3,75,8,6.7,6.2;30;1
+for you;Proteína whey isolate;350,83.3,4,1.7,0;30;1
+hypertrophy nutrition;Proteína whey;381.9,90,2.7,1.2,0;30;1
+hypertrophy nutrition;Proteína whey isolate;364.5,80,5.2,2.6,0;38;1
+isogen;Proteína whey isolate;358.6,86.2,3.4,0,0;29;1
+me:f1rst;Proteína whey isolate;406.7,76.7,7.3,7,5.7;30;1
+mindbodygreen;Proteína clear whey;357.1,78.6,3.6,0,0;28;1
+mindbodygreen;Proteína whey isolate;346.8,72.3,8.7,2.9,2.9;35;1
+natural athlete;Proteína vegetal;359,76,3.2,4.2,2.3;30;1
+natural elements;Proteína whey isolate;343.3,83.3,3,1.7,1.7;30;1
+now;Proteína whey;372,60.5,18.6,4.7,4.7;43;1
+perfect nutrition;Proteína whey;376.7,78,3.8,5.5,0;30;1
+premium body nutrition;Proteína whey;394,76.8,7.5,6,1.7;30;1
+premium body nutrition;Proteína whey isolate;365,89,1.2,0.5,0;30;1
+puori;Proteína vegetal;394,78.7,0,7.9,0;30;1
+true;Proteína vegetal;381,83.7,1.1,4.5,0.7;30;1

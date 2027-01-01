@@ -683,7 +683,7 @@ Jarabe de maple;cucharada 20;@Syrups, maple;miel maple
 Jarabe de chocolate;cucharada 19;@Beverages, chocolate syrup;salsa de chocolate
 Lechera light;cucharada 19;290,9,62,0.5,0;leche condensada light;l
 Levadura nutricional;cucharada 8;350,50,35,5,20;
-Grenetina;cucharadita 3;@Gelatins, dry powder, unsweetened;gelatina sin sabor,colágeno hidrolizado,colágeno
+Grenetina;cucharadita 3;@Gelatins, dry powder, unsweetened;gelatina sin sabor,colágeno hidrolizado,colágeno;m
 Harina de maíz fécula;cucharada 8;@Cornstarch;maizena
 ## dulce E
 Chocolate blanco;cuadro 10;@Candies, white chocolate;;l
@@ -790,7 +790,7 @@ Tepache;vaso 300;35,0.1,8.7,0,0;
 Tejuino;vaso 300;70,0.7,17,0.3,0.5;
 Pozol;vaso 300;75,1.4,14.5,1.3,1.5;
 Tascalate;vaso 300;80,2,14,1.8,0.8;
-Agua de limón con chía;vaso 300;30,0.3,6.8,0.4,0.6;agua de limón,limonada
+Agua de limón con chía;vaso 300;30,0.3,6.8,0.4,0.6
 Naranjada;vaso 300;45,0.2,11,0,0.1;
 Agua de tamarindo;vaso 300;42,0.1,10.5,0,0.2;
 Suero oral;botella 500;10,0,2.4,0,0;electrolit,pedialyte,suero,electrolitos

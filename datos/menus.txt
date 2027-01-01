@@ -1,0 +1,254 @@
+# Recetas del menú. Secciones: d desayuno, c comida, n cena, s colación. Nombre;alimento gramos,...;preparación
+## d
+Huevos divorciados con frijoles;huevo 150,tortilla 56,zsalsaverde 60,zsalsaroja 60,frijol 80,aceite 4;Cocina los huevos con poco aceite sobre las tortillas. Baña uno con salsa verde y otro con roja, y acompaña con frijoles.
+Huevos motuleños ligeros;huevo 150,tostada 24,frijolref 70,jitomate 80,chicharo 30,jamon 50,platanomacho 50;Unta los frijoles en las tostadas, pon el huevo y cubre con jitomate guisado, chícharos y jamón. Sirve con plátano macho asado.
+Huevos ahogados en salsa verde con nopales;huevo 150,zsalsaverde 150,nopal 100,tortilla 56,panela 30;Calienta la salsa con los nopales, casca los huevos adentro y tapa hasta que cuajen. Termina con panela.
+Huevos tirados veracruzanos;huevo 150,frijolref 120,tortilla 56,cebolla 20,aceite 4,salsa 40;Revuelve los huevos y, a medio cocer, intégralos con los frijoles. Sirve con tortillas y salsa.
+Huevos con flor de calabaza;huevo 150,flordecal 60,panela 30,tortilla 56,cebolla 20,aceite 4,frijol 60;Saltea cebolla y flor de calabaza, agrega el huevo y el panela y revuelve. Acompaña con frijoles.
+Huevos con quelites;huevo 150,quelite 100,tortilla 84,cebolla 20,zsalsaroja 40,aceite 4;Saltea los quelites con cebolla hasta que suelten su agua, agrega el huevo y sirve con tortillas y salsa.
+Huevos con rajas y elote;huevo 150,poblano 60,elote 50,panela 30,tortilla 56,aceite 4;Saltea las rajas con el elote, agrega el huevo y revuelve. Termina con queso panela.
+Huevos con chaya;huevo 150,zchaya 60,jitomate 50,tortilla 56,frijol 80,aceite 4;Hierve la chaya 15 minutos y escúrrela. Saltéala con jitomate y agrega el huevo.
+Huevos con tasajo y frijoles;huevo 100,zcecinafresca 60,frijol 80,tortilla 56,zsalsaroja 50,aceite 4;Asa el tasajo en tiras, agrega el huevo y revuelve. Sirve con frijoles y salsa.
+Aporreadillo ligero;zcecinafresca 60,huevo 100,zsalsaroja 120,tortilla 56,frijol 60,aceite 4;Desmenuza la cecina, dórala con el huevo y deja hervir 5 minutos en la salsa.
+Omelette de huitlacoche;huevo 100,clara 90,huitla 80,panela 40,cebolla 20,tortilla 56,aceite 4;Guisa el huitlacoche con cebolla y epazote. Rellena el omelette con él y con el queso.
+Omelette de nopales y panela;huevo 100,clara 100,nopal 100,panela 40,tortilla 56,salsa 50,aceite 4;Asa los nopales en tiras, rellena el omelette con ellos y con panela y baña con salsa.
+Omelette de rajas y champiñones;huevo 100,clara 100,poblano 50,champ 60,oaxaca 25,pan 70,aceite 4;Saltea rajas y champiñones, rellena el omelette y acompaña con pan tostado.
+Chilaquiles verdes horneados con huevo;tostada 48,huevo 100,clara 60,zsalsaverde 150,panela 30,cebolla 20;Baña las tostadas troceadas con salsa caliente y corona con huevo, queso y cebolla.
+Chilaquiles rojos con frijol y panela;tostada 48,frijol 150,zsalsaroja 130,panela 60,aguacate 30,cebolla 20;Calienta la salsa, agrega las tostadas troceadas y sirve enseguida con frijoles, queso y aguacate.
+Chilaquiles de chipotle con pollo;tostada 48,pollo 110,jitomate 130,chipotle 8,yogurt 40,cebolla 20,aguacate 25;Licúa jitomate con chipotle y hierve la salsa. Baña las tostadas y corona con pollo y yogur.
+Entomatadas con huevo;tortilla 84,huevo 130,jitomate 150,panela 30,cebolla 20,aceite 4;Pasa las tortillas por la salsa de jitomate, rellénalas con huevo revuelto y termina con panela.
+Enfrijoladas de huevo;tortilla 84,frijol 150,huevo 120,fresco 20,aguacate 30,aceite 4;Licúa los frijoles con su caldo, baña las tortillas y rellénalas con huevo revuelto.
+Papadzules ligeros;tortilla 84,huevo 150,pepita 15,jitomate 120,cebolla 20;Licúa las pepitas con caldo caliente, baña las tortillas, rellena con huevo cocido y cubre con salsa de jitomate.
+Molletes integrales con panela y pico de gallo;pan 70,frijol 100,panela 60,jitomate 60,cebolla 15,aguacate 20;Unta el pan con frijoles machacados, gratina con panela y sirve con pico de gallo.
+Molletes con champiñones;bolillo 70,frijol 90,champ 80,oaxaca 40,salsa 50;Unta el pan con frijoles, agrega champiñones salteados y queso, y gratina 5 minutos.
+Memela de frijol con huevo;zmasademaizparasope 70,frijol 80,huevo 120,fresco 20,zsalsaroja 50,aceite 4;Forma una tortilla gruesa, cuécela en comal y cubre con frijoles, huevo, queso y salsa.
+Sopes horneados de frijol y pollo;zmasademaizparasope 80,frijol 70,pollo 90,lechuga 50,fresco 15,zsalsaverde 50;Cuece los sopes en comal, pellizca la orilla y cubre con frijoles, pollo, lechuga y salsa.
+Picaditas con huevo;zmasademaizparasope 75,huevo 140,zsalsaverde 60,fresco 20,cebolla 15,aceite 4;Cuece la masa en comal, pellizca los bordes, agrega salsa y termina con huevo y queso.
+Tlacoyo de requesón con nopales;zmasademaizparasope 80,ricotta 90,nopal 100,zsalsaverde 50,fresco 15;Rellena la masa con requesón y epazote, cuécela en comal sin aceite y cubre con nopales.
+Quesadillas de huitlacoche;tortilla 84,huitla 90,oaxaca 50,cebolla 20,zsalsaverde 40,huevo 50;Guisa el huitlacoche con cebolla, rellena las tortillas con queso y dora en comal. Acompaña con un huevo.
+Quesadillas de champiñón con epazote;tortilla 84,champ 100,oaxaca 50,frijol 80,salsa 40;Saltea champiñones con epazote, rellena las tortillas con queso y sirve con frijoles.
+Sincronizada de pavo con nopal;tortillai 82,jamon 75,panela 40,nopal 60,salsa 40;Rellena las tortillas con pavo, panela y nopal asado, y dora por ambos lados.
+Burrito de huevo con machaca;tharina 60,cecina 20,huevo 110,jitomate 50,cebolla 20,frijol 50,aceite 3;Guisa la machaca con jitomate y cebolla, agrega el huevo y envuelve con frijoles.
+Burrito de huevo y frijol;tharina 60,huevo 120,frijol 90,panela 25,salsa 40,aceite 3;Revuelve el huevo, envuélvelo con frijoles y queso, y dora el burrito en el sartén.
+Burrito de papa con huevo;tharina 60,papa 80,huevo 140,salsa 50,cebolla 20,aceite 4;Dora la papa cocida, agrega el huevo y envuelve con salsa.
+Tacos de huevo con chorizo de soya;tortilla 84,huevo 100,soya 15,jitomate 50,cebolla 20,aceite 5;Hidrata la soya y guísala con chile guajillo, ajo y vinagre. Agrega el huevo y sirve en tortillas.
+Tacos de rajas con panela;tortilla 84,poblano 80,elote 40,panela 90,cebolla 30,aceite 4;Saltea las rajas con elote y cebolla, agrega el panela en cubos y sirve en tortillas.
+Torta de huevo con ejotes;bolillo 70,huevo 140,ejote 70,jitomate 40,frijol 40,aceite 4;Revuelve el huevo con los ejotes cocidos y rellena el bolillo con frijoles y jitomate.
+Torta ligera de panela y aguacate;bolillo 70,panela 80,aguacate 35,jitomate 50,lechuga 30,frijol 40;Asa el panela, unta el pan con frijoles y arma la torta con las verduras.
+Calabacitas con huevo y queso;calabacita 150,huevo 140,panela 30,elote 40,tortilla 56,aceite 4;Saltea calabacita y elote, agrega el huevo y el queso y tapa 3 minutos.
+Papas con nopales y huevo;papa 120,nopal 100,huevo 150,cebolla 20,aceite 5,salsa 40;Dora la papa cocida con cebolla, agrega nopales y huevo, y revuelve hasta que cuaje.
+Atole de avena con proteína;avena 45,leche 245,whey 25,platano 80;Hierve la avena con la leche y canela. Retira del fuego, deja entibiar y mezcla la proteína.
+Avena con manzana y canela;avena 50,leche 245,manzana 120,nuezcast 10,whey 20;Cocina la avena con leche y canela, agrega la manzana en cubos y mezcla la proteína al final.
+Avena con guayaba y amaranto;avena 45,yogurt 200,guayaba 110,amaranto 10,almendra 8;Cocina la avena con agua y canela. Sirve con yogur, guayaba en cubos y amaranto.
+Licuado de mamey con avena;mamey 100,leche 245,avena 30,whey 25;Licúa todo con hielo y vainilla. El mamey ya endulza.
+Licuado de papaya con avena y nuez;papaya 180,leche 245,avena 30,whey 25,nuez 8;Licúa todo con hielo hasta que quede cremoso.
+Licuado de nopal, piña y proteína;nopal 60,pina 120,pveg 30,avena 30,bsoya 243;Licúa primero el nopal con la bebida y después agrega lo demás.
+Plato de fruta con cottage y granola;cottage 200,papaya 150,melon 100,granola 30;Sirve la fruta picada con el queso y agrega la granola al final.
+Yogur con tuna y amaranto;yogurt 250,tuna 150,amaranto 20,chia 10;Pela las tunas, córtalas en rodajas y sírvelas con yogur, chía y amaranto.
+Hot cakes de elote y avena;elote 90,avena 35,huevo 100,clara 60,yogurt 80,fresa 80;Licúa elote, avena y huevo. Cocina en sartén antiadherente y sirve con yogur y fresas.
+Hot cakes de amaranto con plátano;amaranto 30,avena 20,huevo 100,clara 60,platano 100,yogurt 80;Licúa todo menos el yogur y la mitad del plátano. Cocina porciones pequeñas.
+Tamal con huevo y fruta;ztamal 0,tamal 140,clara 120,huevo 50,papaya 120;Calienta el tamal al vapor y acompáñalo con huevo revuelto y papaya para sumar proteína y fibra.
+Tostadas de frijol con huevo y aguacate;tostada 36,frijol 100,huevo 120,aguacate 40,jitomate 50,fresco 15;Unta los frijoles, agrega huevo revuelto, aguacate y jitomate.
+Pan tostado con frijol y huevo estrellado;pan 70,frijol 80,huevo 100,clara 60,jitomate 60,aceite 3;Unta el pan con frijoles y coloca el huevo estrellado. Termina con jitomate y pimienta.
+Tofu a la mexicana con nopales;tofu 180,nopal 120,jitomate 80,cebolla 30,tortilla 84,aceite 5;Desmorona el tofu, dóralo y agrega jitomate, cebolla, chile y nopales.
+Chilaquiles verdes con tofu;tostada 48,tofu 170,zsalsaverde 150,aguacate 35,cebolla 20,frijol 60;Dora el tofu en cubos, baña las tostadas con la salsa caliente y mezcla al servir.
+Burrito vegano de frijol y papa;tharina 60,frijol 130,papa 60,tofu 90,salsa 50,aceite 3;Dora papa y tofu, agrega los frijoles y envuelve con salsa.
+Enfrijoladas veganas de papa;tortilla 84,frijol 200,papa 80,cebolla 20,aguacate 30,tofu 60;Baña las tortillas con frijol licuado, rellena con papa y tofu dorados y termina con aguacate.
+## c
+Mole poblano con pollo y arroz;pollo 140,zmolepreparado 90,arroz 130,tortilla 28,ejote 80,ajonjoli 3;Calienta el mole con caldo, agrega el pollo cocido y hierve 5 minutos. Sirve con arroz y ejotes.
+Mole negro con pavo;pavo 150,zmolepreparado 90,arroz 130,tortilla 28,chayote 80;Calienta el mole con caldo de pavo, agrega la pechuga rebanada y sirve con arroz y chayote.
+Coloradito con cerdo;cerdo 140,zmolepreparado 80,papa 80,ejote 80,arroz 100;Hierve la carne cocida en el mole con papa y ejotes 10 minutos. Acompaña con arroz.
+Mole amarillo de res con verduras;deshebrada 120,zsalsaroja 90,ejote 70,chayote 80,zmasademaizparasope 30,tortilla 56;Espesa la salsa de guajillo con masa disuelta y hoja santa. Agrega la carne y las verduras cocidas.
+Pipián verde con pollo;pollo 150,zpipianpreparado 90,arroz 130,calabacita 100,tortilla 28;Calienta el pipián con caldo sin que hierva fuerte, agrega el pollo y sirve con arroz y calabacita.
+Encacahuatado de pollo;pollo 140,cacahuate 18,jitomate 100,chipotle 6,arroz 140,ejote 80;Licúa cacahuate, jitomate y chipotle. Hierve la salsa 10 minutos y agrega el pollo.
+Manchamanteles con cerdo;cerdo 130,pina 70,platanomacho 60,zsalsaroja 90,arroz 80,camote 50;Hierve la carne en la salsa de chile ancho con la fruta hasta que espese. Sirve con arroz.
+Cochinita pibil ligera;cerdo 150,zachioteenpasta 8,zcebollamorada 40,frijol 90,tortilla 84,zjugodelimon 15;Cocina el lomo con achiote y jugo de naranja agria a fuego bajo, desmenuza y sirve con cebolla y frijoles.
+Poc chuc con frijoles;cerdo 150,zcebollamorada 50,frijol 110,jitomate 80,repollo 50,tortilla 56;Marina el lomo en naranja agria, ásalo 3 minutos por lado y sirve con cebolla asada y salsa de jitomate.
+Pollo pibil con arroz;muslo 150,zachioteenpasta 8,arroz 130,frijol 70,zcebollamorada 40,platanomacho 40;Hornea el pollo con achiote y naranja, envuelto, 45 minutos a 180 °C.
+Pescado tikin xic;huachi 180,zachioteenpasta 8,arroz 150,zcebollamorada 40,jitomate 60,aguacate 30,aceite 4;Unta el pescado con achiote y naranja agria y ásalo envuelto 15 a 20 minutos.
+Frijol con puerco yucateco;frijol 180,cerdo 110,arroz 110,rabano 40,zcebollamorada 30,aguacate 30,limon 20;Cocina la carne con los frijoles y epazote. Sirve con arroz, rábano y cebolla picada.
+Puchero de tres carnes;pollo 60,res 60,cerdo 40,camote 70,calabacita 100,zanahoria 60,garbanzo 60,caldo 250;Cocina las carnes hasta que estén suaves y agrega las verduras de la más dura a la más suave.
+Birria de res en caldo;deshebrada 140,caldo 250,chileseco 6,cebolla 30,tortilla 84,frijol 60,limon 15;Cocina la carne con chile guajillo, ancho y especias. Desgrasa el caldo antes de servir.
+Carne en su jugo;res 140,frijol 130,tomatillo 60,caldo 200,cebolla 30,tortilla 56,tocino 8;Dora el tocino, agrega la carne en trozos pequeños y hierve con caldo de tomatillo. Sirve con frijoles.
+Pozole rojo de pollo;maizpoz 200,pollo 140,caldo 250,chileseco 6,lechuga 50,rabano 30,tostada 24,aguacate 20;Hierve el maíz con la salsa de guajillo, agrega el pollo deshebrado y sirve con lechuga, rábano y orégano.
+Pozole verde estilo Guerrero;maizpoz 190,pollo 130,pepita 12,tomatillo 70,caldo 250,aguacate 30,rabano 30;Licúa pepita, tomatillo y hoja de rábano, fríe la salsa y agrégala al caldo con el maíz y el pollo.
+Pozole de cerdo magro;maizpoz 200,cerdo 130,caldo 250,chileseco 6,lechuga 50,rabano 30,tostada 24;Usa lomo en lugar de cabeza. Hierve con la salsa de guajillo y sirve con verduras.
+Pozole de setas y frijol;maizpoz 180,zseta 120,frijol 130,chileseco 6,lechuga 50,rabano 30,aguacate 40,tofu 80;Hierve el maíz con salsa de guajillo, agrega setas, frijoles y tofu en cubos y cocina 15 minutos.
+Mole de olla;deshebrada 130,elote 90,calabacita 100,ejote 60,chayote 60,chileseco 6,caldo 250,tortilla 28;Hierve la carne con la salsa de chile pasilla y xoconostle, y agrega las verduras al final.
+Caldo tlalpeño;pollo 140,garbanzo 110,zanahoria 70,calabacita 60,chipotle 6,aguacate 35,caldo 250,arroz 60;Hierve el caldo con chipotle y epazote, agrega garbanzo y verduras y termina con pollo y aguacate.
+Caldo de camarón con verduras;camaron 170,papa 110,zanahoria 80,chileseco 6,jitomate 60,caldo 250,tortilla 56,aceite 4;Hierve las verduras en caldo de guajillo y agrega los camarones los últimos 4 minutos.
+Caldo de pescado a la mexicana;tilapia 180,papa 110,zanahoria 70,jitomate 80,caldo 250,tortilla 56,aceite 4;Sofríe jitomate y cebolla, agrega caldo y verduras, y pon el pescado los últimos 8 minutos.
+Caldo michi;zbagre 180,calabacita 80,zanahoria 60,jitomate 80,chayote 60,caldo 250,tortilla 84;Hierve las verduras con chiles güeros y orégano, y agrega el pescado al final.
+Chilpachole de jaiba;jaiba 180,jitomate 130,chipotle 6,zmasademaizparasope 50,caldo 250,tortilla 56,aceite 5;Licúa jitomate y chipotle, fríe la salsa, espesa con bolitas de masa y agrega la jaiba.
+Huachinango a la veracruzana;huachi 180,jitomate 130,aceituna 12,pimiento 50,arroz 150,aceite 5;Guisa jitomate, pimiento, aceitunas y alcaparras, y cocina el pescado tapado en la salsa 10 minutos.
+Pescado zarandeado al horno;huachi 190,mayolight 12,chileseco 5,arroz 140,pepino 80,jitomate 60,tortilla 28;Unta el pescado con adobo de guajillo y un poco de mayonesa light, y hornéalo 15 minutos a 200 °C.
+Pescado en salsa verde con nopales;tilapia 180,zsalsaverde 120,nopal 100,arroz 140,aceite 4;Calienta la salsa con los nopales y cocina el pescado en ella 8 minutos, tapado.
+Pescado al mojo de ajo;robalo 180,ajo 8,aceite 7,arroz 140,lechuga 60,jitomate 60,frijol 50;Dora el ajo a fuego bajo y resérvalo. Cocina el pescado en ese aceite y sirve con ensalada.
+Pescado empapelado con verduras;tilapia 190,calabacita 80,jitomate 80,poblano 30,papa 160,aceite 5;Envuelve el pescado con las verduras y epazote, y hornea 18 minutos a 200 °C.
+Camarones a la diabla ligeros;camaron 180,zsalsaroja 80,chipotle 8,arroz 170,pepino 80,aceite 6;Calienta la salsa con chipotle y cocina ahí los camarones 3 a 4 minutos.
+Camarones a la mexicana;camaron 180,jitomate 120,cebolla 40,poblano 30,arroz 140,frijol 60,aceite 5;Sofríe jitomate, cebolla y chile, y agrega los camarones los últimos 4 minutos.
+Camarones con nopales;camaron 180,nopal 150,jitomate 80,tortilla 84,frijol 60,aceite 5;Saltea los nopales escurridos con jitomate y agrega los camarones al final.
+Tacos gobernador ligeros;camaron 150,poblano 50,oaxaca 30,tortilla 84,cebolla 30,repollo 50,aceite 4;Saltea camarón, rajas y cebolla. Rellena las tortillas con queso y dora en comal.
+Tacos de pescado estilo Baja al horno;tilapia 170,panmolido 0,zpanmolido 15,repollo 80,yogurt 40,tortilla 84,salsa 50,aceite 5;Empaniza el pescado, hornéalo 12 minutos a 220 °C y sirve con col y aderezo de yogur.
+Arroz a la tumbada;arroz 180,camaron 90,jaiba 50,pulpo 40,jitomate 120,aceite 6;Sofríe jitomate, cebolla y ajo, agrega caldo, arroz y epazote, y termina con los mariscos. Debe quedar caldoso.
+Pulpo a las brasas con papa;pulpo 170,papa 160,pimiento 60,lechuga 60,aceite 8,zpaprika 1;Asa el pulpo ya cocido 2 minutos por lado con pimentón y sirve con papa cambray.
+Ceviche de sierra con tostadas;zsierra 160,jitomate 80,pepino 60,zanahoria 40,limon 40,tostada 36,aguacate 30;Cocina el pescado picado en jugo de limón en el refrigerador y mezcla con las verduras.
+Chile relleno de picadillo sin capear;poblano 120,molida 130,papa 60,zanahoria 40,jitomate 120,arroz 130,aceite 3;Rellena el chile asado con picadillo, báñalo con caldillo de jitomate y hornéalo 10 minutos.
+Chiles rellenos de panela al horno;poblano 130,panela 110,jitomate 130,frijol 90,arroz 100,aceite 4;Rellena los chiles asados con panela, cubre con caldillo y hornea 12 minutos.
+Chile relleno de atún;poblano 120,atun 140,mayolight 12,zanahoria 40,chicharo 40,arroz 150,aguacate 30;Mezcla atún con verduras y poca mayonesa light, rellena el chile asado y sírvelo frío con arroz.
+Chile en nogada ligero;poblano 130,molida 120,manzana 50,durazno 40,nuezcast 12,yogurt 60,granada 20,pasas 5;Guisa la carne con la fruta, rellena el chile y cubre con nogada de nuez, yogur y queso.
+Picadillo de res con verduras;molida 140,papa 80,zanahoria 60,chicharo 40,jitomate 100,arroz 100,aceite 3;Dora la carne sin aceite, agrega jitomate licuado y verduras y tapa 15 minutos.
+Albóndigas al chipotle en caldillo;molida 140,jitomate 130,chipotle 6,arroz 130,calabacita 80,huevo 15;Forma albóndigas con carne, huevo y hierbabuena, y cuécelas en el caldillo 20 minutos.
+Tinga de res con arroz;deshebrada 130,jitomate 110,cebolla 50,chipotle 6,arroz 130,lechuga 50,aceite 3;Acitrona la cebolla, agrega jitomate con chipotle y la carne, y cocina hasta que espese.
+Salpicón de res;deshebrada 130,lechuga 80,jitomate 70,rabano 30,aguacate 40,tostada 36,aceite 4,limon 15;Mezcla la carne fría con las verduras, limón, aceite y orégano. Sirve sobre tostadas.
+Bistec a la mexicana con frijoles;res 140,jitomate 110,cebolla 40,poblano 20,frijol 110,tortilla 56,aceite 5;Sella la carne en tiras, agrega jitomate, cebolla y chile, y cocina 8 minutos.
+Bistec en salsa pasilla con nopales;res 140,zsalsaroja 90,nopal 120,papa 80,tortilla 56,aceite 4;Sella la carne, agrega la salsa de pasilla y los nopales, y hierve 10 minutos.
+Bistec con rajas y papa;res 140,poblano 70,papa 130,cebolla 40,tortilla 28,aceite 5;Saltea cebolla y rajas, agrega la carne en tiras y la papa cocida.
+Carne asada con nopales y frijoles;arrachera 130,nopal 120,frijol 100,tortilla 56,guacamole 0,aguacate 25,salsa 50;Asa la carne y los nopales. Sirve con frijoles de olla, aguacate y salsa.
+Tampiqueña ligera;filete 140,tortilla 56,zsalsaroja 60,frijol 80,poblano 40,panela 20,aguacate 25;Asa el filete abierto. Acompaña con una enchilada de queso, rajas y frijoles.
+Fajitas de res con pimiento;res 140,pimiento 100,cebolla 50,tharina 60,frijol 70,salsa 40,aceite 5;Saltea la carne en tiras a fuego alto, retírala, saltea las verduras y mezcla.
+Alambre de pollo con queso;pollo 140,pimiento 70,cebolla 40,oaxaca 30,tortilla 84,salsa 50,aceite 4;Saltea el pollo en cubos con pimiento y cebolla, y funde el queso encima.
+Cecina con nopales y queso fresco;zcecinafresca 150,nopal 130,fresco 20,frijol 100,tortilla 56,zsalsaverde 50;Asa la cecina 2 minutos por lado. Enjuágala antes si está muy salada.
+Tlayuda ligera de tasajo;tostada 48,frijol 90,zcecinafresca 110,oaxaca 35,repollo 60,jitomate 50,aguacate 30;Unta los frijoles en la tostada grande, agrega col, queso, tasajo asado y aguacate.
+Huarache de nopal con bistec;nopal 180,res 130,frijol 100,panela 30,tortilla 56,zsalsaverde 50,aceite 3;Usa las pencas asadas como base y cubre con frijoles, bistec, queso y salsa.
+Huarache de bistec ligero;zmasademaizparasope 100,frijol 60,res 120,lechuga 50,fresco 15,zsalsaroja 50,aceite 3;Cuece la masa en comal sin freír y cubre con frijoles, carne, lechuga y salsa.
+Gorditas de requesón y nopales;zmasademaizparasope 110,ricotta 100,nopal 100,zsalsaverde 60,frijol 60;Cuece las gorditas en comal, ábrelas y rellena con requesón, nopales y frijoles.
+Gorditas de deshebrada;zmasademaizparasope 110,deshebrada 120,zsalsaroja 60,lechuga 50,frijol 50;Cuece las gorditas en comal y rellénalas con carne guisada en salsa roja.
+Enchiladas verdes de pollo ligeras;tortilla 84,pollo 130,zsalsaverde 170,panela 30,cebolla 25,lechuga 50,yogurt 30;Calienta las tortillas en comal en lugar de freírlas, rellena con pollo y baña con salsa.
+Enchiladas rojas de pollo y queso;tortilla 84,pollo 110,zsalsaroja 150,fresco 30,lechuga 60,cebolla 20,frijol 60;Pasa las tortillas por la salsa caliente, rellena con pollo y sirve con queso y lechuga.
+Enchiladas potosinas ligeras;tortilla 84,pollo 100,fresco 30,papa 70,zanahoria 50,zsalsaroja 80,lechuga 50,aceite 5;Rellena las tortillas enchiladas con pollo y queso, dóralas en comal y acompaña con papa y zanahoria.
+Enchiladas mineras ligeras;tortilla 84,pollo 120,papa 80,zanahoria 70,zsalsaroja 90,fresco 15,lechuga 50,aceite 4;Pasa las tortillas por salsa de guajillo, dobla y sirve con papa, zanahoria y pollo.
+Enmoladas de pollo;tortilla 84,pollo 130,zmolepreparado 90,cebolla 20,lechuga 60,fresco 15;Calienta el mole con caldo, baña las tortillas y rellénalas con pollo.
+Pastel azteca ligero;tortilla 84,pollo 120,zsalsaverde 130,poblano 60,elote 40,panela 35,yogurt 30;Arma capas de tortilla, pollo, rajas, salsa y queso, y hornea 20 minutos a 180 °C.
+Pollo en salsa de chile pasilla;pollo 150,zsalsaroja 100,papa 110,ejote 80,tortilla 56,aceite 4;Hierve el pollo en la salsa de pasilla con papa y ejotes 10 minutos.
+Pollo con rajas y elote;pollo 150,poblano 80,elote 70,yogurt 40,arroz 110,cebolla 30,aceite 5;Saltea pollo, cebolla, rajas y elote. Apaga el fuego y mezcla el yogur.
+Pollo con verdolagas en salsa verde;pollo 150,verdolaga 120,zsalsaverde 120,frijol 90,tortilla 56,aceite 4;Hierve el pollo en la salsa verde y agrega las verdolagas los últimos 5 minutos.
+Pollo con calabacitas y elote;pollo 150,calabacita 150,elote 80,jitomate 90,arroz 90,aceite 5;Sofríe jitomate y cebolla, agrega pollo, calabacita y elote, y tapa 12 minutos.
+Pollo en adobo con ensalada de nopales;pollo 150,zadobo 30,nopal 130,jitomate 60,frijol 90,tortilla 56,aceite 4;Marina el pollo en adobo 30 minutos, ásalo y sirve con ensalada de nopales.
+Pollo a la naranja con camote;pollo 150,jugonaranja 80,camote 170,ejote 100,aceite 5;Sella el pollo, agrega jugo de naranja y reduce. Sirve con camote horneado y ejotes.
+Pollo rostizado sin piel con ensalada;muslo 160,papa 150,lechuga 80,jitomate 60,salsa 50,aguacate 30;Compra pollo rostizado, quítale la piel y sirve con papa, ensalada y salsa.
+Mixiote de pollo;muslo 170,chileseco 8,nopal 100,papa 120,cebolla 30,tortilla 28;Marina el pollo en adobo de guajillo, envuélvelo con nopales y cuece al vapor 50 minutos.
+Arroz con pollo a la mexicana;arroz 170,pollo 140,zanahoria 40,chicharo 40,jitomate 80,aceite 6;Dora el arroz, agrega jitomate licuado, caldo, verduras y pollo, y tapa 20 minutos.
+Morisqueta con cerdo;arroz 170,frijol 90,cerdo 110,zsalsaroja 90,fresco 15;Sirve el arroz blanco con frijoles de olla y lomo guisado en salsa roja.
+Lomo en chile pasilla con verdolagas;cerdo 140,verdolaga 120,zsalsaroja 100,frijol 90,tortilla 56,aceite 3;Hierve el lomo cocido en la salsa y agrega las verdolagas al final.
+Asado de boda con lomo;cerdo 140,zsalsaroja 90,arroz 160,zchocolatedemesa 4,lechuga 60,aceite 4;Cocina el lomo en salsa de chile ancho con naranja, laurel y un trozo de chocolate.
+Lomo adobado con piña y arroz;cerdo 150,zadobo 30,pina 70,arroz 130,repollo 60,aceite 3;Marina el lomo en adobo, ásalo y sirve con piña asada y arroz.
+Tacos al pastor caseros;cerdo 140,zadobo 25,pina 50,cebolla 30,tortilla 112,zsalsaverde 40,aceite 3;Marina tiras de lomo en adobo con piña, dóralas a fuego alto y sirve en tortillas.
+Tacos de arrachera con frijoles;arrachera 120,tortilla 84,frijol 90,cebolla 30,nopal 60,salsa 50;Asa la carne, pícala y sirve en tortillas con cebolla asada. Acompaña con frijoles.
+Tacos de bistec con nopales;res 130,tortilla 84,nopal 100,cebolla 30,zsalsaroja 40,frijol 50,aceite 3;Pica el bistec, ásalo con cebolla y sirve en tortillas con nopales y salsa.
+Tacos de lengua con frijoles;zlenguaderes 110,tortilla 84,zsalsaverde 60,cebolla 25,frijol 90,nopal 60;Cuece la lengua hasta que esté suave, pícala y sirve en tortillas con salsa verde.
+Hígado encebollado con papa;higadores 140,cebolla 80,papa 150,tortilla 28,jitomate 60,aceite 6;Sella el hígado en tiras a fuego alto pocos minutos y agrégale la cebolla dorada.
+Discada norteña ligera con frijoles;res 120,jamon 40,pimiento 70,jitomate 70,cebolla 40,frijol 90,tharina 40,aceite 3;Saltea la carne en cubos, agrega jamón y verduras, y cocina hasta reducir.
+Caldillo durangueño;cecina 45,res 60,poblano 70,jitomate 120,papa 130,caldo 250,tharina 40,aceite 4;Guisa jitomate y chile, agrega caldo, papa y carne seca, y hierve 15 minutos.
+Carne con chile y papas;res 140,zsalsaroja 90,papa 130,frijol 60,tharina 40,aceite 4;Sella la carne en cubos, agrega chile colorado y papas, y cocina hasta que espese.
+Lentejas guisadas con plátano y huevo;lenteja 220,platanomacho 50,huevo 100,jitomate 90,zanahoria 50,arroz 80,aceite 4;Guisa las lentejas con jitomate y plátano macho, y sirve con huevo cocido.
+Lentejas con nopales y arroz;lenteja 280,nopal 120,jitomate 90,arroz 130,aguacate 30,aceite 5;Guisa jitomate y cebolla, agrega lentejas y nopales, y hierve 10 minutos.
+Habas guisadas con nopales y queso;haba 260,nopal 120,jitomate 90,panela 60,tortilla 84,aceite 5;Guisa las habas con jitomate y cilantro, agrega los nopales y termina con panela.
+Chiles rellenos de frijol con queso al horno;poblano 130,frijol 160,panela 60,jitomate 120,arroz 110,aceite 4;Rellena los chiles con frijoles y queso, báñalos en caldillo y hornea 12 minutos.
+Tinga de setas con frijoles;zseta 160,frijol 180,jitomate 100,cebolla 50,chipotle 6,tostada 36,tofu 80,aguacate 30;Deshebra las setas, dóralas y guísalas con jitomate y chipotle. Sirve en tostadas con frijoles.
+Picadillo de lenteja con papa;lenteja 260,papa 100,zanahoria 50,jitomate 100,tortilla 84,aceite 6;Guisa las lentejas cocidas con papa, zanahoria y jitomate hasta que queden secas.
+Mole con tofu y arroz;tofu 190,zmolepreparado 80,arroz 140,ejote 100,ajonjoli 3;Dora el tofu en rebanadas, báñalo con el mole y sirve con arroz y ejotes.
+Soya a la mexicana con arroz;soya 45,jitomate 120,cebolla 40,poblano 20,arroz 150,frijol 80,aceite 6;Hidrata la soya, exprímela y guísala con jitomate, cebolla y chile.
+Tortitas de huauzontle al horno;zhuauzontlecocido 150,panela 70,huevo 80,zsalsaroja 100,arroz 120,frijol 60,aceite 4;Rellena los huauzontles con queso, báñalos en huevo y hornea. Sirve con salsa de pasilla.
+Calabacitas con elote, queso y frijoles;calabacita 200,elote 90,panela 90,jitomate 90,frijol 120,tortilla 56,aceite 5;Guisa calabacita, elote y jitomate tapados, y agrega el queso al final.
+Albóndigas de pavo en salsa verde;pavomol 150,zsalsaverde 130,arroz 140,calabacita 80,huevo 15;Forma las albóndigas con huevo y cilantro, y cuécelas en la salsa 20 minutos.
+Ropa vieja con arroz y frijoles;deshebrada 120,pimiento 80,jitomate 90,arroz 120,frijol 80,aceite 4;Saltea pimiento y cebolla, agrega jitomate y la carne deshebrada, y cocina 10 minutos.
+Conejo en chile ajo;conejo 150,zsalsaroja 90,papa 140,nopal 90,tortilla 28,aceite 4;Dora el conejo, agrega salsa de guajillo con ajo y cocina tapado hasta que esté suave.
+Espagueti verde con pollo;pasta 180,poblano 60,pollo 140,yogurt 60,fresco 20,elote 30,aceite 4;Licúa el poblano asado con yogur y queso, y mezcla con la pasta caliente y el pollo.
+Fideo seco con pollo;pasta 170,pollo 130,jitomate 110,chipotle 5,yogurt 30,aguacate 30,fresco 10,aceite 4;Dora el fideo, agrega jitomate con chipotle y cocina hasta que se seque. Sirve con pollo.
+## n
+Caldo de habas con nopales y huevo;haba 200,nopal 80,huevo 100,jitomate 60,tortilla 28,aceite 4,caldov 200;Hierve las habas con jitomate y cilantro, agrega nopales y termina con huevo cocido.
+Sopa de lima con pollo;pollo 130,caldo 300,jitomate 70,tostada 24,zlimadulce 20,aguacate 35,cebolla 20;Hierve el caldo con jitomate, orégano y lima, agrega el pollo y sirve con tostada troceada.
+Sopa de milpa con pollo;pollo 120,elote 90,flordecal 50,calabacita 100,poblano 40,caldo 300,aceite 4,fresco 15;Saltea las verduras, agrega caldo y epazote y hierve 10 minutos. Agrega el pollo al final.
+Sopa de hongos con huevo;champ 180,huevo 150,cebolla 30,caldov 250,tortilla 56,aceite 4;Hierve los hongos con epazote y chile, y deja cuajar los huevos dentro del caldo.
+Sopa de frijol con pollo;frijol 170,pollo 100,jitomate 60,tostada 18,fresco 15,aguacate 25,caldo 150;Licúa los frijoles con jitomate y caldo, hierve y sirve con pollo y tostada troceada.
+Caldo de albóndigas de pollo;zpollomolido 130,zanahoria 70,calabacita 90,papa 90,caldo 300,jitomate 60,tortilla 28;Forma albóndigas pequeñas, cuécelas en el caldo y agrega las verduras.
+Caldo de res ligero;res 120,elote 70,chayote 90,zanahoria 60,repollo 60,caldo 300,tortilla 28;Hierve la carne hasta que esté suave y agrega las verduras de la más dura a la más suave.
+Crema de chayote con pollo;chayote 220,leche 160,pollo 120,papa 60,tostada 12,aceite 4;Licúa el chayote y la papa cocidos con la leche, calienta y sirve con pollo deshebrado.
+Crema de elote con pollo;elote 120,leche 200,pollo 110,poblano 40,cebolla 20,aceite 4;Licúa el elote con leche, calienta sin que hierva fuerte y sirve con pollo y rajas.
+Crema de flor de calabaza con panela;flordecal 120,leche 200,papa 80,panela 80,tostada 12,aceite 4;Saltea la flor con cebolla, licúa con leche y papa, y sirve con cubos de panela.
+Tacos de nopales con panela;tortilla 84,nopal 150,panela 100,jitomate 60,cebolla 20,aguacate 25;Asa los nopales y el panela, pícalos y sírvelos en tortillas con jitomate.
+Tacos de champiñones con queso;tortilla 84,champ 180,oaxaca 60,frijol 60,cebolla 20,zsalsaverde 40,aceite 3;Saltea los champiñones a fuego alto, funde el queso encima y sirve en tortillas.
+Tacos de atún a la mexicana;tortilla 84,atun 130,jitomate 90,cebolla 30,aguacate 35,aceite 3;Guisa jitomate, cebolla y chile, agrega el atún y cocina 4 minutos.
+Tacos de tinga de pollo;tortilla 84,pollo 110,jitomate 90,cebolla 40,chipotle 5,lechuga 40,aguacate 25,aceite 3;Guisa la cebolla con jitomate y chipotle, agrega el pollo y sirve en tortillas.
+Tacos de camarón con col;tortilla 84,camaron 140,repollo 80,yogurt 30,aguacate 30,salsa 40,aceite 4;Saltea los camarones 3 minutos y sirve con col y aderezo de yogur y limón.
+Tacos de rajas con pollo;tortilla 84,pollo 100,poblano 80,elote 30,yogurt 30,cebolla 25,aceite 4;Saltea rajas, cebolla y elote, agrega el pollo y mezcla el yogur fuera del fuego.
+Tacos de huitlacoche con queso;tortilla 84,huitla 110,panela 80,elote 30,cebolla 25,frijol 50,aceite 4;Guisa el huitlacoche con epazote, agrega el queso y sirve en tortillas.
+Tacos de quelites con huevo;tortilla 84,quelite 130,huevo 140,cebolla 25,zsalsaroja 40,aceite 4;Saltea los quelites, agrega el huevo batido y sirve en tortillas.
+Tacos dorados de pollo al horno;tortilla 84,pollo 120,lechuga 60,fresco 15,zsalsaverde 60,yogurt 30,aceite 5;Enrolla los tacos, barnízalos con aceite y hornea 15 minutos a 200 °C.
+Tostadas de ceviche de atún fresco;tostada 36,atunf 130,pepino 70,jitomate 50,aguacate 40,limon 25,zcebollamorada 15;Pica el atún, mézclalo con limón, soya y verduras, y sirve de inmediato.
+Tostadas de camarón con pepino;tostada 36,camaron 140,pepino 80,jitomate 50,aguacate 40,limon 25;Mezcla el camarón cocido con las verduras y limón, y sirve sobre las tostadas.
+Tostadas de pollo con frijol;tostada 36,pollo 100,frijol 70,lechuga 60,fresco 15,jitomate 50,aguacate 25;Unta los frijoles y cubre con pollo, lechuga, jitomate y queso.
+Tostadas de pata ligeras con pollo;tostada 36,pollo 110,lechuga 60,jitomate 50,zanahoria 30,frijol 60,aguacate 25;Marina el pollo deshebrado en vinagre con zanahoria y orégano, y sirve sobre las tostadas.
+Tostadas de salpicón de res;tostada 36,deshebrada 100,lechuga 70,jitomate 60,rabano 20,aguacate 35,limon 15;Mezcla la carne con las verduras, limón y orégano, y sirve fría.
+Tostadas de tinga de zanahoria con panela;tostada 36,zanahoria 140,jitomate 70,chipotle 5,panela 90,frijol 60,aceite 4;Ralla la zanahoria, guísala con jitomate y chipotle, y sirve con frijoles y queso.
+Tostadas de ceviche de soya;tostada 36,soya 35,jitomate 80,pepino 70,limon 35,aguacate 50,zcebollamorada 15;Hidrata la soya en agua con limón, exprímela y mezcla con las verduras.
+Aguachile verde de camarón;camaron 170,pepino 120,limon 50,zcebollamorada 25,tostada 36,aguacate 45;Licúa limón, chile serrano y cilantro. Baña el camarón ya cocido y sirve con pepino.
+Coctel de camarón ligero;camaron 160,jitomate 120,pepino 60,aguacate 45,limon 25,catsup 20,galletasal 18;Mezcla jitomate licuado con limón y poca catsup, y agrega camarón, pepino y aguacate.
+Ensalada de nopales con atún;nopal 180,atun 130,jitomate 70,cebolla 20,aguacate 40,tostada 24;Mezcla los nopales cocidos y fríos con atún, jitomate, cilantro y orégano.
+Ensalada de nopales con panela y frijol;nopal 180,panela 90,frijol 90,jitomate 70,tostada 24,aceite 3;Mezcla todo con limón, cilantro y orégano, y acompaña con tostadas.
+Ensalada de pollo con mango;pollo 130,lechuga 90,mango 100,jicama 60,aguacate 35,pepita 8,limon 15;Mezcla las hojas con la fruta y la jícama, agrega el pollo y aliña con limón.
+Ensalada de camarón con jícama y naranja;camaron 150,lechuga 90,naranja 100,jicama 80,aguacate 40,aceite 4;Mezcla la fruta con la jícama y el camarón cocido, y aliña con limón y chile piquín.
+Ensalada de fajitas de res;res 120,lechuga 110,pimiento 60,elote 50,frijol 60,aguacate 30,salsa 40,aceite 3;Saltea la carne con pimiento y sírvela tibia sobre la lechuga con elote y frijoles.
+Ensalada tibia de habas y queso;haba 190,fresco 45,jitomate 90,zcebollamorada 25,aceite 5,tostada 24,lechuga 50;Mezcla las habas tibias con jitomate, cebolla, limón y cilantro.
+Queso panela asado con verdolagas;panela 120,verdolaga 120,zsalsaverde 100,tortilla 56,frijol 60;Asa el queso por ambos lados y sírvelo sobre las verdolagas cocidas en salsa verde.
+Queso panela en salsa roja con nopales;panela 120,zsalsaroja 100,nopal 130,tortilla 56,frijol 60;Calienta la salsa con los nopales y agrega el queso en cubos los últimos 3 minutos.
+Calabacitas rellenas de atún;calabacita 250,atun 130,jitomate 60,oaxaca 25,mayolight 10,tostada 24;Ahueca las calabacitas cocidas, rellénalas con atún y jitomate, y gratina.
+Calabacitas rellenas de picadillo;calabacita 250,molida 110,jitomate 90,panela 30,papa 60,aceite 3;Rellena las calabacitas con picadillo, cubre con jitomate licuado y hornea 20 minutos.
+Chayotes rellenos de pollo;chayote 250,pollo 110,panela 35,elote 50,jitomate 60,aceite 3;Ahueca los chayotes cocidos, mezcla la pulpa con pollo y elote, rellena y gratina.
+Chile poblano relleno de requesón y elote;poblano 140,ricotta 130,elote 60,jitomate 120,tortilla 28,aceite 3;Rellena los chiles asados con requesón y elote, y báñalos con caldillo caliente.
+Huevos ahogados en caldillo de jitomate;huevo 150,jitomate 180,poblano 40,frijol 90,tortilla 56,aceite 4;Hierve el jitomate licuado con rajas y casca los huevos dentro hasta que cuajen.
+Huevo con nopales en salsa de guajillo;huevo 150,nopal 140,zsalsaroja 90,tortilla 56,frijol 60,aceite 4;Revuelve los huevos con los nopales y deja hervir en la salsa 5 minutos.
+Tortitas de papa y atún al horno;papa 150,atun 110,huevo 50,lechuga 70,jitomate 60,aceite 6;Mezcla la papa machacada con atún y huevo, forma tortitas y hornea o dora con poco aceite.
+Tortitas de espinaca en salsa roja;espinaca 130,huevo 100,panela 50,zsalsaroja 100,avena 20,frijol 70,aceite 5;Mezcla espinaca, huevo, avena y queso. Dora las tortitas y sirve con la salsa.
+Pescado al cilantro con arroz;tilapia 160,zcilantro 15,yogurt 50,arroz 110,calabacita 110,aceite 4;Licúa cilantro, yogur y limón. Cocina el pescado y baña con la salsa fuera del fuego.
+Pescado con ensalada de jícama y piña;tilapia 170,jicama 90,pina 90,pepino 60,tortilla 56,aguacate 35,aceite 3;Asa el pescado con chile y limón, y sirve con la ensalada fresca.
+Pechuga asada con esquites ligeros;pollo 140,elote 130,yogurt 30,fresco 15,lechuga 60,limon 10,aceite 4;Saltea el elote con epazote, mézclalo con yogur, limón, chile y queso, y sirve con el pollo.
+Pechuga con calabaza y pepitas;pollo 140,calabaza 200,pepita 10,lechuga 60,arroz 60,aceite 4;Hornea la calabaza en cubos 25 minutos, asa el pollo y termina con pepitas.
+Molletes de noche con pavo y panela;pan 70,frijol 90,panela 40,jamon 50,jitomate 70,lechuga 40;Unta el pan con frijoles, agrega pavo y queso, y gratina. Sirve con jitomate.
+Quesadillas de tinga;tortilla 84,pollo 90,oaxaca 35,jitomate 70,chipotle 4,lechuga 50,cebolla 20;Rellena las tortillas con tinga y queso, y dora en comal sin aceite.
+Quesadillas de rajas y elote con frijoles;tortilla 84,poblano 70,elote 40,oaxaca 55,frijol 90,salsa 40;Rellena con rajas, elote y queso, dora en comal y acompaña con frijoles de olla.
+Quesadillas de flor y champiñón;tortilla 84,flordecal 60,champ 70,oaxaca 60,frijol 70,zsalsaverde 40;Saltea la flor y los champiñones, rellena con queso y dora en comal.
+Sándwich de pollo con aguacate;pan 70,pollo 110,aguacate 35,jitomate 60,lechuga 40,mostaza 8;Arma el sándwich con pollo deshebrado, aguacate machacado y verduras.
+Torta de pavo con frijoles;bolillo 70,pavo 100,frijol 50,aguacate 30,jitomate 50,lechuga 40;Unta el pan con frijoles y aguacate, y rellena con pavo y verduras.
+Tofu en salsa verde con nopales;tofu 190,zsalsaverde 130,nopal 130,tortilla 56,frijol 60,aceite 4;Dora el tofu en cubos y déjalo hervir en la salsa con los nopales.
+Tacos de garbanzo enchilado;tortilla 84,garbanzo 160,zadobo 20,repollo 70,aguacate 40,tofu 60,aceite 4;Dora los garbanzos y el tofu con adobo, y sirve en tortillas con col y aguacate.
+Tostadas de frijol con setas;tostada 36,frijol 150,zseta 120,aguacate 40,lechuga 50,tofu 60,aceite 4;Dora las setas con ajo y el tofu desmoronado, y sirve sobre las tostadas con frijoles.
+Ensalada de frijol, elote y aguacate;frijol 190,elote 90,aguacate 45,jitomate 90,edamame 70,limon 15;Mezcla todo con limón, cilantro y chile, y deja reposar 10 minutos.
+Caldo de lentejas con espinaca y tofu;lenteja 230,espinaca 80,tofu 90,zanahoria 60,jitomate 70,tortilla 28,aceite 4;Hierve las lentejas con verduras y agrega espinaca y tofu al final.
+## s
+Jícama con limón y queso panela;jicama 180,panela 60,limon 15,cacahuate 8;Corta la jícama y el queso en bastones y agrega limón y chile en polvo.
+Fruta picada con chile, limón y cottage;cottage 120,sandia 100,pina 80,pepino 60,limon 10;Pica la fruta, agrega limón y chile en polvo, y acompaña con el queso.
+Gazpacho moreliano con queso;jicama 80,mango 70,pina 70,fresco 45,limon 10;Pica la fruta muy pequeña y agrega jugo de naranja, limón, queso y chile.
+Yogur con guayaba y pepita;yogurt 180,guayaba 80,pepita 10;Mezcla el yogur con la guayaba picada y agrega las pepitas al servir.
+Yogur con mango y amaranto;yogurt 180,mango 90,amaranto 12;Sirve el yogur con mango en cubos y amaranto.
+Yogur con plátano y cocoa;yogurt 180,platano 70,cocoa 6,nuezcast 8;Mezcla el yogur con la cocoa y agrega plátano en rodajas y nuez.
+Yogur con tejocote y canela;yogurt 180,ztejocote 80,miel 7,almendra 8;Cuece los tejocotes con canela, pélalos y sírvelos fríos con yogur.
+Barra casera de amaranto y proteína;amaranto 25,whey 20,crema 16,miel 7;Mezcla todo con un poco de agua, forma barritas y refrigéralas una hora.
+Alegría con leche;alegria 30,leche 245,whey 10;Acompaña la alegría con la leche. La proteína se puede mezclar en el vaso.
+Elote cocido con limón y panela;elote 150,panela 50,limon 10;Sirve el elote con limón, chile en polvo y queso desmoronado.
+Esquites ligeros;elote 130,yogurt 50,fresco 25,limon 10;Saltea el elote con epazote y mezcla con yogur, limón, queso y chile.
+Nopales con queso fresco y tostada;nopal 130,fresco 45,jitomate 50,tostada 24;Mezcla los nopales con jitomate y queso, y acompaña con tostadas.
+Tostada de frijol con panela;tostada 24,frijol 80,panela 45,salsa 30;Unta los frijoles, agrega el queso y la salsa.
+Tostada de atún con aguacate;tostada 24,atun 80,aguacate 30,jitomate 40;Mezcla el atún con jitomate y limón, y sirve con aguacate.
+Guacamole con jícama y pavo;aguacate 50,jicama 120,jamon 75,jitomate 30,limon 10;Machaca el aguacate con limón y jitomate, y úsalo con jícama y rollitos de pavo.
+Pepino con atún y limón;atun 90,pepino 150,limon 15,cacahuatej 15;Pon el atún con limón y chile sobre rodajas de pepino.
+Camarones con pepino y limón;camaron 100,pepino 120,limon 20,galletasal 18;Mezcla los camarones cocidos con pepino, limón y salsa picante.
+Huevo cocido con pico de gallo;huevo 100,jitomate 80,cebolla 15,tostada 24;Parte los huevos y cúbrelos con pico de gallo.
+Cacahuates con naranja;cacahuate 20,naranja 130,skyr 100;Combina la fruta con los cacahuates naturales y acompaña con el yogur.
+Plátano con crema de cacahuate y leche;platano 90,crema 12,leche 200,whey 10;Unta el plátano con la crema y acompaña con la leche.
+Camote con yogur y canela;camote 120,yogurt 130,nuezcast 8;Hornea el camote con canela y sírvelo con yogur y nuez.
+Manzana con queso Oaxaca;manzana 150,oaxaca 40;Deshebra el queso y acompáñalo con la manzana en rebanadas.
+Ate con queso panela;zate 20,panela 60,manzana 90;Sirve rebanadas delgadas de ate con queso y manzana.
+Gelatina de yogur con fresa;yogurt 170,fresa 100,zgrenetina 5,miel 7;Hidrata la grenetina, mézclala con yogur y fresas, y refrigera 4 horas.
+Agua de chía con limón y queso panela;chia 12,limon 15,panela 60,pera 120;Deja la chía en agua con limón 15 minutos y acompaña con queso y pera.
+Licuado de fresa con proteína;whey 25,leche 200,fresa 120,avena 15;Licúa todo con hielo.
+Licuado de mango con proteína;whey 25,leche 200,mango 90;Licúa todo con hielo.
+Licuado de café con proteína;whey 30,leche 200,cafe 120,platano 50;Licúa el café frío con lo demás y hielo.
+Licuado vegetal de cacahuate;pveg 25,bsoya 243,cacahuatep 0,crema 12,platano 60;Licúa todo con hielo y canela.
+Proteína con agua y una fruta;whey 30,manzana 150;Mezcla la proteína con agua fría en un vaso mezclador y acompaña con la fruta.
+Habas tostadas con naranja;haba 130,naranja 130,pepita 8;Hornea las habas cocidas con sal y limón 25 minutos. Acompaña con naranja.
+Garbanzos enchilados con jícama;garbanzo 110,jicama 120,limon 10,aceite 3;Hornea los garbanzos con chile y limón 25 minutos y acompaña con jícama.
+Edamames con chile y limón;edamame 130,limon 10,mandarina 88;Calienta los edamames y agrégales limón, sal y chile.
+Tofu enchilado con pepino;tofu 120,pepino 130,zsalsasoya 0,soyasalsa 6,limon 10,pina 70;Dora el tofu en cubos con chile y soya, y sirve con pepino y piña.
+Rollitos de pavo con aguacate y mango;jamon 75,aguacate 30,mango 80;Rellena las rebanadas de pavo con tiras de aguacate y mango.

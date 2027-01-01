@@ -18,7 +18,7 @@ def tok(s):
         o.append(w)
     return o
 # --- marcas -------------------------------------------------------------
-JOIN='''kelloggs:kellogs,kellogg,kelloggscornflakes|mccormick:mccormik,mcormick,maccormick|membersmark:membermark,membersmarks,membersmarck,samsclubmembersmark|greatvalue:greatvalues,greatvalu,greatvaluewalmart|nestle:nestlemexico,nestl|lacostena:costena,conservaslacostena,conservaslacostenasadecv|dolores:atundolores|tuny:atuntuny|kirkland:kirklandsignature|extraspecial:extraespecial|bimbo:bimbomexico,grupobimbo|lala:lalamexico,grupolala|philadelphia:filadelfia|hersheys:hershey|lays:lay|cocacola:coca,thecocacolacompany,cocacolacompany,cocacolafemsa|valleyfoods:valleyfood|sabritas:sabrita|quaker:quakeroats,quakerstate|ciel:cielagua|delmonte:delmontefoods|verdevalle:verdevallemr|sanrafael:sanrafel|fud:fudmr|tiarosa:tiarrosa|elyucateco:yucateco|lafina:sallafina|marialta:maralta|nutrioli:nutriolli|santaclara:santaclaramr|starbucks:starbuckscoffee|knorr:knorrsuiza|gamesa:gamesapepsico'''
+JOIN='''marinela:gansito|kelloggs:kellogs,kellogg,kelloggscornflakes|mccormick:mccormik,mcormick,maccormick|membersmark:membermark,membersmarks,membersmarck,samsclubmembersmark|greatvalue:greatvalues,greatvalu,greatvaluewalmart|nestle:nestlemexico,nestl|lacostena:costena,conservaslacostena,conservaslacostenasadecv|dolores:atundolores|tuny:atuntuny|kirkland:kirklandsignature|extraspecial:extraespecial|bimbo:bimbomexico,grupobimbo|lala:lalamexico,grupolala|philadelphia:filadelfia|hersheys:hershey|lays:lay|cocacola:coca,thecocacolacompany,cocacolacompany,cocacolafemsa|valleyfoods:valleyfood|sabritas:sabrita|quaker:quakeroats,quakerstate|ciel:cielagua|delmonte:delmontefoods|verdevalle:verdevallemr|sanrafael:sanrafel|fud:fudmr|tiarosa:tiarrosa|elyucateco:yucateco|lafina:sallafina|marialta:maralta|nutrioli:nutriolli|santaclara:santaclaramr|starbucks:starbuckscoffee|knorr:knorrsuiza|gamesa:gamesapepsico'''
 JOIN={a:g.split(':')[0] for g in JOIN.split('|') for a in g.split(':')[1].split(',')}
 SHOW={'kelloggs':"Kellogg's",'mccormick':'McCormick','membersmark':"Member's Mark",'greatvalue':'Great Value','nestle':'Nestlé','lacostena':'La Costeña','cocacola':'Coca-Cola','fud':'FUD','tiarosa':'Tía Rosa','hersheys':"Hershey's",'lays':"Lay's",'mms':"M&M's",'elyucateco':'El Yucateco','lafina':'La Fina','sanrafael':'San Rafael','verdevalle':'Verde Valle','santaclara':'Santa Clara','lamoderna':'La Moderna','jumex':'Jumex','valleyfoods':'Valley Foods','nescafe':'Nescafé','precissimo':'Precissimo','maralta':'Mar Alta','delmonte':'Del Monte','laltena':'La Alteña','laserenisima':'La Serenísima','danone':'Danone','bachoco':'Bachoco','clamato':'Clamato'}
 NOB=set('sinmarca none na nd marca generico generica unknown desconocida desconocido x nobrand mexico hechoenmexico walmart soriana bodegaaurrera samsclub chedraui lacomer costco'.split())
@@ -222,6 +222,19 @@ for l in open(D+'/tienda3b.txt',encoding='utf8'):
 B3=set(ky(l[3:]) for l in open(D+'/tienda3b.txt',encoding='utf8') if l[:3]=='## ')-{'sanfrancisco','magnifica','sparta','elden','elburst','zapata','quick','dulceria3b','buenatierra','nebraska','sisi','krusty','lancelot'}
 for r in out:
     if r['k'] in B3 and r['b']:r['st']|=1
+# --- proteínas: X-Gear a mano y el resumen mundial por marca -------------------------------
+np=0
+for r in out:
+    if 'xgear' in ky(r['n'])+r['k'] or r['k'] in('similares','farmaciassimilares','drsimi') and re.search('whey|prote|creatin',nz(r['n'])):r['k'],r['b']='xgear','X-Gear'
+out=[r for r in out if not(r['k']=='xgear' and ky(r['n'])in('xgear',''))]
+for fn,mano in(('proteinas_mx.txt',1),('proteinas.txt',0)):
+    have={(r['k'],frozenset(r['t'])) for r in out if r['e']==0}
+    for l in open(D+'/'+fn,encoding='utf8'):
+        l=l.strip()
+        if not l or l[0]=='#':continue
+        x=l.split(';');q=ky(x[0]);q=JOIN.get(q,q);b=next((r['b'] for r in out if r['k']==q and r['b']),x[0]);t=tok(x[1])
+        if not mano and (q,frozenset(t)) in have:continue
+        np+=1;out.append(dict(code='',n=x[1],k=q,b=b,m=[float(v) for v in x[2].split(',')],g=0,pk=int(x[5]) if mano else 0,pc=(x[4] if mano else 'medida',float(x[3])),st=0,pop=30 if mano else -1,cat=[],liq=False,t=t,e=0))
 # --- salida ------------------------------------------------------------------------
 out.sort(key=lambda r:(r['e'],-r['pop'],-bool(r['st']),r['n']))
 bc=collections.Counter(r['b'] for r in out);BR=[x for x,_ in bc.most_common()];bi={b:i for i,b in enumerate(BR)}
@@ -235,6 +248,7 @@ L=[]
 for r in out:
     m=r['m'] or[None]*5
     g=r['pc'][1] if r['pc'] else r['g']
+    if not r['pc'] and(g>=650 or g>=350 and(m[0]or 0)>100):g=0  # es el envase, no una porción
     x=[r['n'].replace('|',' ').replace('\\',' ').replace('`',"'"),bi[r['b']] or '',b36(round(m[0])) if m[0] else ('' if r['e']==2 else '0'),f1(m[1]),f1(m[2]),f1(m[3]),f1(m[4]) if m[4] else '',f1(g) if g else '',U.index(r['pc'][0]) if r['pc'] else '',r['pk'] or '',r['st'] or '',r['e'] or '',b36(int(r['code'])) if r['code'].isdigit() else '']
     L.append('|'.join(map(str,x)).rstrip('|'))
 js=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
@@ -243,4 +257,4 @@ open(D+'/../prod.js','w',encoding='utf8').write('''// Productos de marca que se 
 // Cada renglón: nombre|marca|kcal (base 36)|proteína|carbos|grasa|fibra|gramos por pieza o porción|unidad|gramos del paquete|tiendas|1 estimado, 2 sin datos|código de barras (base 36)
 Prod.load('''+js(BR)+','+js(U)+',`'+'\n'.join(L).replace('${','$ {')+'`);\n')
 S=lambda b:sum(1 for r in out if r['st']&b)
-print(len(raw),'leídos;',len(out),'productos;',len(BR),'marcas;',os.path.getsize(D+'/../prod.js')//1024,'KB');print('con etiqueta',sum(r['e']==0 for r in out),'estimados',sum(r['e']==1 for r in out),'sin datos',sum(r['e']==2 for r in out));print('3B',S(1),'(catálogo',n3,') Walmart',S(2),"Sam's",S(4),'Bodega',S(8),'Soriana',S(16));print(why)
+print(len(raw),'leídos;',len(out),'productos;',len(BR),'marcas;',os.path.getsize(D+'/../prod.js')//1024,'KB');print('con etiqueta',sum(r['e']==0 for r in out),'estimados',sum(r['e']==1 for r in out),'sin datos',sum(r['e']==2 for r in out));print('3B',S(1),'(catálogo',n3,') Walmart',S(2),"Sam's",S(4),'Bodega',S(8),'Soriana',S(16));print('proteínas',np,why)

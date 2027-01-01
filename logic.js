@@ -111,7 +111,9 @@ function portion(m,K,PR){const it=m.i.map(x=>({f:fdBy[x.f],g:x.g})),S=r=>sum(it.
  let a=1,b=1;if(A.k&&B.k){const det=A.k*B.p-A.p*B.k;const x=K-V.k,y=PR-V.p;a=Math.abs(det)>1?cl((x*B.p-y*B.k)/det,.55,1.9):1;b=cl((x-a*A.k)/B.k,.4,2.1);a=cl((x-b*B.k)/A.k,.55,1.9)}else if(A.k)a=cl((K-V.k)/A.k,.5,2);else if(B.k)b=cl((K-V.k)/B.k,.4,2.1);
  const r=it.map(x=>{let g=x.g*(x.f.r=='P'?a:x.f.r=='E'?b:1);if(x.f.ug&&!['balm'].includes(x.f.id)){const s=['tortilla','tostada','huevo','fresa'].includes(x.f.id)?1:.5;g=Math.max(s,rnd(g/x.f.ug,s))*x.f.ug}else g=Math.max(5,rnd(g,TOL.includes(x.f.id)?1:x.g>50?10:5));return{f:x.f,g}});
  return{m,items:r,tot:sum(r.map(x=>nut(x.f,x.g)))}}
-function menu(p,k,T,sw={}){const n=dayNo(k),seen={};return PLAN[p.meals].map(([t,sh],i)=>{const q=mPool(p,t);if(!q.length)return{t,i,none:1};const c=seen[t]=(seen[t]||0)+1;const st=[5,7,3,1].find(z=>z==1||q.length%z);let m=q[(n*st+(c-1)*2+(p.seed||0)+i)%q.length];if(sw[i]&&mlBy[sw[i]]&&mealOk(p,mlBy[sw[i]]))m=mlBy[sw[i]];return{t,i,...portion(m,T.k*sh,T.p*(t=='s'?sh*.9:sh*1.03))}})}
+// las recetas de menus.js entran desde esta fecha, para no cambiar los menús de días anteriores
+const MNEW='2027-01-01';
+function menu(p,k,T,sw={}){const n=dayNo(k),seen={};return PLAN[p.meals].map(([t,sh],i)=>{const q=mPool(p,t).filter(m=>k>=MNEW||m.id[0]!='m');if(!q.length)return{t,i,none:1};const c=seen[t]=(seen[t]||0)+1;const st=[5,7,3,1].find(z=>z==1||q.length%z);let m=q[(n*st+(c-1)*2+(p.seed||0)+i)%q.length];if(sw[i]&&mlBy[sw[i]]&&mealOk(p,mlBy[sw[i]]))m=mlBy[sw[i]];return{t,i,...portion(m,T.k*sh,T.p*(t=='s'?sh*.9:sh*1.03))}})}
 const pl=(n,u)=>`${nf(n,1)} ${u}${n>1?u.endsWith('ón')?'':'s':''}`.replace(/ porción$/,n>1?' porciones':' porción');
 const qty=(f,g)=>f.ug?pl(g/f.ug,f.u):`${nf(g)} g`;
 if(typeof module!='undefined')module.exports={};
