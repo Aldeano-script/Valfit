@@ -14,6 +14,10 @@ App web de entrenamiento y nutrición en español para iPhone, Android y computa
 - Comentarios al terminar cada sesión, que modifican las siguientes
 - Resumen al cerrar cada semana, con puntos a favor, en contra y cómo mejorarlos
 
+### Figuras 3D
+
+`body.js` mueve el cuerpo, `fig3d.js` arma la escena y los aparatos, y `ex3d.js`, `ex2.js`, `abs.js` y `anim.js` tienen las poses. `anim.js` va después de los demás: da animación y máquina propias a ejercicios que antes mostraban la de otro y corrige técnica. Sus miniaturas están en `thumbs5.webp` (`t5` es la posición).
+
 ## Coach
 
 Cambia el entrenamiento de hoy o de la semana según tus molestias, tu cansancio o lo que ya entrenaste, con opción de deshacer. Cita los estudios en los que se apoya. Dentro de Claude usa la cuenta de quien lo abre. Fuera de Claude funciona con reglas propias, o con IA si la persona guarda su clave de la API de Anthropic en Perfil.
@@ -66,7 +70,8 @@ Valfit da orientación general y no sustituye a un médico, nutriólogo o entren
 
 ## Créditos
 
-- Los cuerpos 3D derivan de recursos de [MakeHuman](https://static.makehumancommunity.org) que su comunidad publica bajo CC0, modificados para esta app.
+- Los cuerpos 3D derivan de recursos de [MakeHuman](https://static.makehumancommunity.org) que su comunidad publica bajo CC0, modificados para esta app. La anatomía muscular usa sus formas de musculatura (CC0) más un relieve propio (`relief_m.webp`, `relief_f.webp`).
+- Descripciones cortas y otros nombres de 152 ejercicios (`mk.js`): Exercise data © MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Salen de [exercise-database](https://github.com/movekit-dev/exercise-database), con selección, vocabulario y nombres adaptados. No se usa ningún video, imagen ni instrucción de pago de MoveKit.
 - Animaciones con [three.js](https://threejs.org) (licencia MIT, ver `LICENSE-three.txt`).
 - Valores nutricionales de USDA SR Legacy, tomados de tempo-food-db, de TempoLife ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)), con nombres, porciones y platillos adaptados para esta app.
 - Productos de marca (`prod.js`) de [Open Food Facts](https://mx.openfoodfacts.org), base de datos bajo [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), limpiada y resumida. `prod.js` se comparte bajo esa misma licencia. Los nombres de productos de 3B vienen de su catálogo público, y sus valores son estimados. Las proteínas X-Gear vienen de [x-gear.com.mx](https://x-gear.com.mx).
