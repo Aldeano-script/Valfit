@@ -62,7 +62,7 @@ Antes de publicar cualquier cambio corre `android/version.sh`. Para generar otro
 
 ## Aviso
 
-Valfit da orientación general y no sustituye a un médico, nutriólogo o entrenador. Las fuentes están en la sección Aprende.
+Valfit da orientación general y no sustituye a un médico, nutriólogo o entrenador. Las 272 fuentes están en la sección Aprende, Estudios, con buscador y por temas. La ampliación vive en `estudios.js`.
 
 ## Créditos
 
